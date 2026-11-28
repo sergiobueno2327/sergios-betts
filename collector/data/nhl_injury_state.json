@@ -7,13 +7,6 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
-    "601061:Anaheim Ducks": {
-      "athlete": "Ryan Poehling",
-      "date": "2026-11-25T19:08Z",
-      "id": "601061",
-      "status": "Injured Reserve",
-      "team": "Anaheim Ducks"
-    },
     "598256:Anaheim Ducks": {
       "athlete": "A.J. Greer",
       "date": "2026-11-02T18:46Z",
@@ -63,13 +56,6 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "601162:Carolina Hurricanes": {
-      "athlete": "Nikolaj Ehlers",
-      "date": "2026-11-26T14:08Z",
-      "id": "601162",
-      "status": "Day-To-Day",
-      "team": "Carolina Hurricanes"
-    },
     "601311:Chicago Blackhawks": {
       "athlete": "Patrick Kane",
       "date": "2026-11-27T18:55Z",
@@ -96,13 +82,6 @@
       "date": "2026-11-27T01:27Z",
       "id": "601256",
       "status": "Injured Reserve",
-      "team": "Colorado Avalanche"
-    },
-    "600548:Colorado Avalanche": {
-      "athlete": "Nathan MacKinnon",
-      "date": "2026-11-21T20:30Z",
-      "id": "600548",
-      "status": "Out",
       "team": "Colorado Avalanche"
     },
     "599172:Colorado Avalanche": {
@@ -714,13 +693,6 @@
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
     },
-    "601362:Chicago Blackhawks": {
-      "athlete": "Jordan Greenway",
-      "date": "2026-11-28T01:44Z",
-      "id": "601362",
-      "status": "Day-To-Day",
-      "team": "Chicago Blackhawks"
-    },
     "601482:Colorado Avalanche": {
       "athlete": "Martin Necas",
       "date": "2026-11-28T14:08Z",
@@ -818,6 +790,27 @@
       "id": "601517",
       "status": "Day-To-Day",
       "team": "Chicago Blackhawks"
+    },
+    "601518:Chicago Blackhawks": {
+      "athlete": "Jordan Greenway",
+      "date": "2026-11-28T17:49Z",
+      "id": "601518",
+      "status": "Day-To-Day",
+      "team": "Chicago Blackhawks"
+    },
+    "601535:Colorado Avalanche": {
+      "athlete": "Nathan MacKinnon",
+      "date": "2026-11-28T18:52Z",
+      "id": "601535",
+      "status": "Injured Reserve",
+      "team": "Colorado Avalanche"
+    },
+    "601536:Carolina Hurricanes": {
+      "athlete": "Nikolaj Ehlers",
+      "date": "2026-11-28T19:00Z",
+      "id": "601536",
+      "status": "Out",
+      "team": "Carolina Hurricanes"
     }
   }
 }
