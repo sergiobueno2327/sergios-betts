@@ -21,13 +21,6 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
-    "601313:Boston Bruins": {
-      "athlete": "David Pastrnak",
-      "date": "2026-11-27T19:04Z",
-      "id": "601313",
-      "status": "Day-To-Day",
-      "team": "Boston Bruins"
-    },
     "600944:Boston Bruins": {
       "athlete": "James Hagens",
       "date": "2026-11-24T15:10Z",
@@ -55,13 +48,6 @@
       "id": "595732",
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
-    },
-    "600844:Calgary Flames": {
-      "athlete": "Martin Pospisil",
-      "date": "2026-11-23T16:46Z",
-      "id": "600844",
-      "status": "Out",
-      "team": "Calgary Flames"
     },
     "600238:Calgary Flames": {
       "athlete": "Jonathan Huberdeau",
@@ -235,13 +221,6 @@
       "athlete": "Quinn Hughes",
       "date": "2026-11-26T04:22Z",
       "id": "601102",
-      "status": "Injured Reserve",
-      "team": "Minnesota Wild"
-    },
-    "599998:Minnesota Wild": {
-      "athlete": "Olli Maatta",
-      "date": "2026-11-16T21:33Z",
-      "id": "599998",
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
@@ -630,13 +609,6 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "601032:Vancouver Canucks": {
-      "athlete": "Elias Pettersson",
-      "date": "2026-11-25T16:25Z",
-      "id": "601032",
-      "status": "Out",
-      "team": "Vancouver Canucks"
-    },
     "600514:Vancouver Canucks": {
       "athlete": "Brendan Gallagher",
       "date": "2026-11-21T17:13Z",
@@ -721,13 +693,6 @@
       "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
-    "601343:Toronto Maple Leafs": {
-      "athlete": "Chris Tanev",
-      "date": "2026-11-27T23:09Z",
-      "id": "601343",
-      "status": "Out",
-      "team": "Toronto Maple Leafs"
-    },
     "601345:Tampa Bay Lightning": {
       "athlete": "Victor Hedman",
       "date": "2026-11-27T23:15Z",
@@ -748,13 +713,6 @@
       "id": "601392",
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
-    },
-    "601478:Chicago Blackhawks": {
-      "athlete": "Tyler Bertuzzi",
-      "date": "2026-11-28T14:08Z",
-      "id": "601478",
-      "status": "Day-To-Day",
-      "team": "Chicago Blackhawks"
     },
     "601362:Chicago Blackhawks": {
       "athlete": "Jordan Greenway",
@@ -791,20 +749,6 @@
       "status": "Day-To-Day",
       "team": "New Jersey Devils"
     },
-    "601481:Philadelphia Flyers": {
-      "athlete": "Owen Tippett",
-      "date": "2026-11-28T14:08Z",
-      "id": "601481",
-      "status": "Day-To-Day",
-      "team": "Philadelphia Flyers"
-    },
-    "601370:Seattle Kraken": {
-      "athlete": "Philipp Grubauer",
-      "date": "2026-11-28T03:10Z",
-      "id": "601370",
-      "status": "Day-To-Day",
-      "team": "Seattle Kraken"
-    },
     "601479:Tampa Bay Lightning": {
       "athlete": "Erik Cernak",
       "date": "2026-11-28T14:08Z",
@@ -812,19 +756,68 @@
       "status": "Day-To-Day",
       "team": "Tampa Bay Lightning"
     },
-    "601480:Toronto Maple Leafs": {
+    "601498:Toronto Maple Leafs": {
+      "athlete": "Chris Tanev",
+      "date": "2026-11-28T15:52Z",
+      "id": "601498",
+      "status": "Injured Reserve",
+      "team": "Toronto Maple Leafs"
+    },
+    "601502:Vancouver Canucks": {
+      "athlete": "Elias Pettersson",
+      "date": "2026-11-28T16:05Z",
+      "id": "601502",
+      "status": "Injured Reserve",
+      "team": "Vancouver Canucks"
+    },
+    "601505:Philadelphia Flyers": {
+      "athlete": "Owen Tippett",
+      "date": "2026-11-28T16:21Z",
+      "id": "601505",
+      "status": "Day-To-Day",
+      "team": "Philadelphia Flyers"
+    },
+    "601509:Boston Bruins": {
+      "athlete": "David Pastrnak",
+      "date": "2026-11-28T16:55Z",
+      "id": "601509",
+      "status": "Out",
+      "team": "Boston Bruins"
+    },
+    "601511:Seattle Kraken": {
+      "athlete": "Philipp Grubauer",
+      "date": "2026-11-28T17:09Z",
+      "id": "601511",
+      "status": "Injured Reserve",
+      "team": "Seattle Kraken"
+    },
+    "601514:Calgary Flames": {
+      "athlete": "Brennan Othmann",
+      "date": "2026-11-28T17:26Z",
+      "id": "601514",
+      "status": "Out",
+      "team": "Calgary Flames"
+    },
+    "601515:Toronto Maple Leafs": {
       "athlete": "Jack Roslovic",
-      "date": "2026-11-28T14:08Z",
-      "id": "601480",
+      "date": "2026-11-28T17:35Z",
+      "id": "601515",
       "status": "Day-To-Day",
       "team": "Toronto Maple Leafs"
     },
-    "601484:Toronto Maple Leafs": {
-      "athlete": "Dakota Joshua",
-      "date": "2026-11-28T14:08Z",
-      "id": "601484",
+    "601516:Minnesota Wild": {
+      "athlete": "Olli Maatta",
+      "date": "2026-11-28T17:38Z",
+      "id": "601516",
+      "status": "Injured Reserve",
+      "team": "Minnesota Wild"
+    },
+    "601517:Chicago Blackhawks": {
+      "athlete": "Tyler Bertuzzi",
+      "date": "2026-11-28T17:46Z",
+      "id": "601517",
       "status": "Day-To-Day",
-      "team": "Toronto Maple Leafs"
+      "team": "Chicago Blackhawks"
     }
   }
 }
