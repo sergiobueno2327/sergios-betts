@@ -7,13 +7,6 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
-    "598256:Anaheim Ducks": {
-      "athlete": "A.J. Greer",
-      "date": "2026-11-02T18:46Z",
-      "id": "598256",
-      "status": "Injured Reserve",
-      "team": "Anaheim Ducks"
-    },
     "600944:Boston Bruins": {
       "athlete": "James Hagens",
       "date": "2026-11-24T15:10Z",
@@ -658,13 +651,6 @@
       "status": "Injured Reserve",
       "team": "Winnipeg Jets"
     },
-    "601346:Florida Panthers": {
-      "athlete": "Garnet Hathaway",
-      "date": "2026-11-27T23:19Z",
-      "id": "601346",
-      "status": "Out",
-      "team": "Florida Panthers"
-    },
     "601341:Vancouver Canucks": {
       "athlete": "Filip Chytil",
       "date": "2026-11-27T22:13Z",
@@ -692,13 +678,6 @@
       "id": "601392",
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
-    },
-    "601482:Colorado Avalanche": {
-      "athlete": "Martin Necas",
-      "date": "2026-11-28T14:08Z",
-      "id": "601482",
-      "status": "Day-To-Day",
-      "team": "Colorado Avalanche"
     },
     "601486:Columbus Blue Jackets": {
       "athlete": "Denton Mateychuk",
@@ -811,6 +790,41 @@
       "id": "601536",
       "status": "Out",
       "team": "Carolina Hurricanes"
+    },
+    "601541:Colorado Avalanche": {
+      "athlete": "Martin Necas",
+      "date": "2026-11-28T21:01Z",
+      "id": "601541",
+      "status": "Out",
+      "team": "Colorado Avalanche"
+    },
+    "601537:Anaheim Ducks": {
+      "athlete": "A.J. Greer",
+      "date": "2026-11-28T20:09Z",
+      "id": "601537",
+      "status": "Injured Reserve",
+      "team": "Anaheim Ducks"
+    },
+    "601542:Florida Panthers": {
+      "athlete": "Garnet Hathaway",
+      "date": "2026-11-28T21:05Z",
+      "id": "601542",
+      "status": "Out",
+      "team": "Florida Panthers"
+    },
+    "601544:Tampa Bay Lightning": {
+      "athlete": "Brandon Hagel",
+      "date": "2026-11-28T21:45Z",
+      "id": "601544",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601538:Vegas Golden Knights": {
+      "athlete": "Mark Stone",
+      "date": "2026-11-28T20:34Z",
+      "id": "601538",
+      "status": "Out",
+      "team": "Vegas Golden Knights"
     }
   }
 }
