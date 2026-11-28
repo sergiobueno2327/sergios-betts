@@ -126,13 +126,6 @@
       "status": "Injured Reserve",
       "team": "Detroit Red Wings"
     },
-    "601308:Edmonton Oilers": {
-      "athlete": "Filip Hallander",
-      "date": "2026-11-27T18:45Z",
-      "id": "601308",
-      "status": "Out",
-      "team": "Edmonton Oilers"
-    },
     "601307:Edmonton Oilers": {
       "athlete": "Zach Hyman",
       "date": "2026-11-27T18:38Z",
@@ -658,13 +651,6 @@
       "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
-    "601345:Tampa Bay Lightning": {
-      "athlete": "Victor Hedman",
-      "date": "2026-11-27T23:15Z",
-      "id": "601345",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
     "601487:Buffalo Sabres": {
       "athlete": "Zach Benson",
       "date": "2026-11-28T14:08Z",
@@ -692,20 +678,6 @@
       "id": "601485",
       "status": "Day-To-Day",
       "team": "Detroit Red Wings"
-    },
-    "601483:New Jersey Devils": {
-      "athlete": "Declan Chisholm",
-      "date": "2026-11-28T14:08Z",
-      "id": "601483",
-      "status": "Day-To-Day",
-      "team": "New Jersey Devils"
-    },
-    "601479:Tampa Bay Lightning": {
-      "athlete": "Erik Cernak",
-      "date": "2026-11-28T14:08Z",
-      "id": "601479",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
     },
     "601498:Toronto Maple Leafs": {
       "athlete": "Chris Tanev",
@@ -748,13 +720,6 @@
       "id": "601514",
       "status": "Out",
       "team": "Calgary Flames"
-    },
-    "601515:Toronto Maple Leafs": {
-      "athlete": "Jack Roslovic",
-      "date": "2026-11-28T17:35Z",
-      "id": "601515",
-      "status": "Day-To-Day",
-      "team": "Toronto Maple Leafs"
     },
     "601516:Minnesota Wild": {
       "athlete": "Olli Maatta",
@@ -812,19 +777,47 @@
       "status": "Out",
       "team": "Florida Panthers"
     },
-    "601544:Tampa Bay Lightning": {
-      "athlete": "Brandon Hagel",
-      "date": "2026-11-28T21:45Z",
-      "id": "601544",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
     "601538:Vegas Golden Knights": {
       "athlete": "Mark Stone",
       "date": "2026-11-28T20:34Z",
       "id": "601538",
       "status": "Out",
       "team": "Vegas Golden Knights"
+    },
+    "601543:Pittsburgh Penguins": {
+      "athlete": "Rickard Rakell",
+      "date": "2026-11-28T21:41Z",
+      "id": "601543",
+      "status": "Out",
+      "team": "Pittsburgh Penguins"
+    },
+    "601545:Tampa Bay Lightning": {
+      "athlete": "Brandon Hagel",
+      "date": "2026-11-28T21:48Z",
+      "id": "601545",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601546:Tampa Bay Lightning": {
+      "athlete": "Erik Cernak",
+      "date": "2026-11-28T21:50Z",
+      "id": "601546",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601547:Tampa Bay Lightning": {
+      "athlete": "Victor Hedman",
+      "date": "2026-11-28T21:50Z",
+      "id": "601547",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601553:Edmonton Oilers": {
+      "athlete": "Filip Hallander",
+      "date": "2026-11-28T22:36Z",
+      "id": "601553",
+      "status": "Injured Reserve",
+      "team": "Edmonton Oilers"
     }
   }
 }
