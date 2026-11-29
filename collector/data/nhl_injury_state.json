@@ -867,6 +867,13 @@
       "id": "597009",
       "status": "Injured Reserve",
       "team": "Winnipeg Jets"
+    },
+    "601730:Boston Bruins": {
+      "athlete": "Elias Lindholm",
+      "date": "2026-11-29T23:02Z",
+      "id": "601730",
+      "status": "Out",
+      "team": "Boston Bruins"
     }
   }
 }
