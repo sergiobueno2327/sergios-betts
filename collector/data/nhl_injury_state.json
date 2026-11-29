@@ -280,6 +280,13 @@
       "status": "Injured Reserve",
       "team": "Los Angeles Kings"
     },
+    "601710:Minnesota Wild": {
+      "athlete": "Danila Yurov",
+      "date": "2026-11-29T18:49Z",
+      "id": "601710",
+      "status": "Out",
+      "team": "Minnesota Wild"
+    },
     "601516:Minnesota Wild": {
       "athlete": "Olli Maatta",
       "date": "2026-11-28T17:38Z",
@@ -763,18 +770,18 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
+    "601716:Vancouver Canucks": {
+      "athlete": "Filip Chytil",
+      "date": "2026-11-29T19:50Z",
+      "id": "601716",
+      "status": "Out",
+      "team": "Vancouver Canucks"
+    },
     "601502:Vancouver Canucks": {
       "athlete": "Elias Pettersson",
       "date": "2026-11-28T16:05Z",
       "id": "601502",
       "status": "Injured Reserve",
-      "team": "Vancouver Canucks"
-    },
-    "601341:Vancouver Canucks": {
-      "athlete": "Filip Chytil",
-      "date": "2026-11-27T22:13Z",
-      "id": "601341",
-      "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
     "600514:Vancouver Canucks": {
