@@ -21,13 +21,6 @@
       "status": "Out",
       "team": "Boston Bruins"
     },
-    "600944:Boston Bruins": {
-      "athlete": "James Hagens",
-      "date": "2026-11-24T15:10Z",
-      "id": "600944",
-      "status": "Injured Reserve",
-      "team": "Boston Bruins"
-    },
     "601487:Buffalo Sabres": {
       "athlete": "Zach Benson",
       "date": "2026-11-28T14:08Z",
@@ -301,18 +294,18 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
+    "601717:Montreal Canadiens": {
+      "athlete": "Ivan Demidov",
+      "date": "2026-11-29T20:12Z",
+      "id": "601717",
+      "status": "Injured Reserve",
+      "team": "Montreal Canadiens"
+    },
     "601681:Montreal Canadiens": {
       "athlete": "Kaiden Guhle",
       "date": "2026-11-29T14:03Z",
       "id": "601681",
       "status": "Day-To-Day",
-      "team": "Montreal Canadiens"
-    },
-    "601094:Montreal Canadiens": {
-      "athlete": "Ivan Demidov",
-      "date": "2026-11-26T03:33Z",
-      "id": "601094",
-      "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
     "600938:Montreal Canadiens": {
