@@ -140,13 +140,6 @@
       "status": "Injured Reserve",
       "team": "Edmonton Oilers"
     },
-    "594319:Edmonton Oilers": {
-      "athlete": "Matt Savoie",
-      "date": "2026-10-01T14:05Z",
-      "id": "594319",
-      "status": "Injured Reserve",
-      "team": "Edmonton Oilers"
-    },
     "594179:Edmonton Oilers": {
       "athlete": "Frederik Andersen",
       "date": "2026-09-29T17:53Z",
@@ -672,13 +665,6 @@
       "status": "Day-To-Day",
       "team": "Columbus Blue Jackets"
     },
-    "601485:Detroit Red Wings": {
-      "athlete": "William Wallinder",
-      "date": "2026-11-28T14:08Z",
-      "id": "601485",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
-    },
     "601498:Toronto Maple Leafs": {
       "athlete": "Chris Tanev",
       "date": "2026-11-28T15:52Z",
@@ -692,13 +678,6 @@
       "id": "601502",
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
-    },
-    "601505:Philadelphia Flyers": {
-      "athlete": "Owen Tippett",
-      "date": "2026-11-28T16:21Z",
-      "id": "601505",
-      "status": "Day-To-Day",
-      "team": "Philadelphia Flyers"
     },
     "601509:Boston Bruins": {
       "athlete": "David Pastrnak",
@@ -818,6 +797,41 @@
       "id": "601553",
       "status": "Injured Reserve",
       "team": "Edmonton Oilers"
+    },
+    "601560:Detroit Red Wings": {
+      "athlete": "William Wallinder",
+      "date": "2026-11-28T23:47Z",
+      "id": "601560",
+      "status": "Out",
+      "team": "Detroit Red Wings"
+    },
+    "601565:Philadelphia Flyers": {
+      "athlete": "Owen Tippett",
+      "date": "2026-11-29T00:13Z",
+      "id": "601565",
+      "status": "Out",
+      "team": "Philadelphia Flyers"
+    },
+    "601562:Philadelphia Flyers": {
+      "athlete": "Matvei Michkov",
+      "date": "2026-11-28T23:57Z",
+      "id": "601562",
+      "status": "Out",
+      "team": "Philadelphia Flyers"
+    },
+    "601575:Washington Capitals": {
+      "athlete": "Jakob Chychrun",
+      "date": "2026-11-29T01:34Z",
+      "id": "601575",
+      "status": "Day-To-Day",
+      "team": "Washington Capitals"
+    },
+    "601564:Winnipeg Jets": {
+      "athlete": "Josh Morrissey",
+      "date": "2026-11-29T00:12Z",
+      "id": "601564",
+      "status": "Out",
+      "team": "Winnipeg Jets"
     }
   }
 }
