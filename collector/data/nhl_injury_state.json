@@ -14,13 +14,6 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
-    "601509:Boston Bruins": {
-      "athlete": "David Pastrnak",
-      "date": "2026-11-28T16:55Z",
-      "id": "601509",
-      "status": "Out",
-      "team": "Boston Bruins"
-    },
     "601487:Buffalo Sabres": {
       "athlete": "Zach Benson",
       "date": "2026-11-28T14:08Z",
@@ -84,20 +77,6 @@
       "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
     },
-    "601703:Chicago Blackhawks": {
-      "athlete": "Tyler Bertuzzi",
-      "date": "2026-11-29T17:39Z",
-      "id": "601703",
-      "status": "Out",
-      "team": "Chicago Blackhawks"
-    },
-    "601702:Chicago Blackhawks": {
-      "athlete": "Jordan Greenway",
-      "date": "2026-11-29T17:37Z",
-      "id": "601702",
-      "status": "Out",
-      "team": "Chicago Blackhawks"
-    },
     "601311:Chicago Blackhawks": {
       "athlete": "Patrick Kane",
       "date": "2026-11-27T18:55Z",
@@ -146,13 +125,6 @@
       "id": "597046",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
-    },
-    "601486:Columbus Blue Jackets": {
-      "athlete": "Denton Mateychuk",
-      "date": "2026-11-28T14:08Z",
-      "id": "601486",
-      "status": "Day-To-Day",
-      "team": "Columbus Blue Jackets"
     },
     "601585:Dallas Stars": {
       "athlete": "Roope Hintz",
@@ -272,13 +244,6 @@
       "id": "593688",
       "status": "Injured Reserve",
       "team": "Los Angeles Kings"
-    },
-    "601710:Minnesota Wild": {
-      "athlete": "Danila Yurov",
-      "date": "2026-11-29T18:49Z",
-      "id": "601710",
-      "status": "Out",
-      "team": "Minnesota Wild"
     },
     "601516:Minnesota Wild": {
       "athlete": "Olli Maatta",
@@ -805,13 +770,6 @@
       "status": "Day-To-Day",
       "team": "Vegas Golden Knights"
     },
-    "601575:Washington Capitals": {
-      "athlete": "Jakob Chychrun",
-      "date": "2026-11-29T01:34Z",
-      "id": "601575",
-      "status": "Day-To-Day",
-      "team": "Washington Capitals"
-    },
     "601263:Washington Capitals": {
       "athlete": "Jordan Kyrou",
       "date": "2026-11-27T15:11Z",
@@ -861,13 +819,6 @@
       "status": "Injured Reserve",
       "team": "Winnipeg Jets"
     },
-    "601733:Boston Bruins": {
-      "athlete": "Elias Lindholm",
-      "date": "2026-11-30T00:13Z",
-      "id": "601733",
-      "status": "Day-To-Day",
-      "team": "Boston Bruins"
-    },
     "601734:New York Islanders": {
       "athlete": "Anthony Duclair",
       "date": "2026-11-30T00:38Z",
@@ -875,12 +826,61 @@
       "status": "Injured Reserve",
       "team": "New York Islanders"
     },
-    "601736:Vancouver Canucks": {
+    "601755:Boston Bruins": {
+      "athlete": "Elias Lindholm",
+      "date": "2026-11-30T15:48Z",
+      "id": "601755",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
+    },
+    "601754:Boston Bruins": {
+      "athlete": "David Pastrnak",
+      "date": "2026-11-30T15:43Z",
+      "id": "601754",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
+    },
+    "601750:Chicago Blackhawks": {
+      "athlete": "Tyler Bertuzzi",
+      "date": "2026-11-30T14:03Z",
+      "id": "601750",
+      "status": "Day-To-Day",
+      "team": "Chicago Blackhawks"
+    },
+    "601751:Chicago Blackhawks": {
+      "athlete": "Jordan Greenway",
+      "date": "2026-11-30T14:03Z",
+      "id": "601751",
+      "status": "Day-To-Day",
+      "team": "Chicago Blackhawks"
+    },
+    "601748:Columbus Blue Jackets": {
+      "athlete": "Denton Mateychuk",
+      "date": "2026-11-30T14:01Z",
+      "id": "601748",
+      "status": "Out",
+      "team": "Columbus Blue Jackets"
+    },
+    "601752:Minnesota Wild": {
+      "athlete": "Danila Yurov",
+      "date": "2026-11-30T14:03Z",
+      "id": "601752",
+      "status": "Day-To-Day",
+      "team": "Minnesota Wild"
+    },
+    "601737:Vancouver Canucks": {
       "athlete": "Elias N. Pettersson",
-      "date": "2026-11-30T00:34Z",
-      "id": "601736",
+      "date": "2026-11-30T02:53Z",
+      "id": "601737",
       "status": "Day-To-Day",
       "team": "Vancouver Canucks"
+    },
+    "601749:Washington Capitals": {
+      "athlete": "Jakob Chychrun",
+      "date": "2026-11-30T15:11Z",
+      "id": "601749",
+      "status": "Injured Reserve",
+      "team": "Washington Capitals"
     }
   }
 }
