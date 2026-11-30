@@ -49,13 +49,6 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "601675:Carolina Hurricanes": {
-      "athlete": "Nikolaj Ehlers",
-      "date": "2026-11-29T14:03Z",
-      "id": "601675",
-      "status": "Day-To-Day",
-      "team": "Carolina Hurricanes"
-    },
     "601311:Chicago Blackhawks": {
       "athlete": "Patrick Kane",
       "date": "2026-11-27T18:55Z",
@@ -742,13 +735,6 @@
       "status": "Injured Reserve",
       "team": "Boston Bruins"
     },
-    "601771:Carolina Hurricanes": {
-      "athlete": "Logan Stankoven",
-      "date": "2026-11-30T17:08Z",
-      "id": "601771",
-      "status": "Day-To-Day",
-      "team": "Carolina Hurricanes"
-    },
     "601761:Minnesota Wild": {
       "athlete": "Danila Yurov",
       "date": "2026-11-30T16:28Z",
@@ -802,13 +788,6 @@
       "athlete": "Daniil But",
       "date": "2026-11-30T18:32Z",
       "id": "601782",
-      "status": "Out",
-      "team": "Utah Mammoth"
-    },
-    "601783:Utah Mammoth": {
-      "athlete": "Mikhail Sergachev",
-      "date": "2026-11-30T18:34Z",
-      "id": "601783",
       "status": "Out",
       "team": "Utah Mammoth"
     },
@@ -867,6 +846,27 @@
       "id": "601807",
       "status": "Out",
       "team": "Edmonton Oilers"
+    },
+    "601810:Carolina Hurricanes": {
+      "athlete": "Nikolaj Ehlers",
+      "date": "2026-11-30T23:45Z",
+      "id": "601810",
+      "status": "Out",
+      "team": "Carolina Hurricanes"
+    },
+    "601809:Carolina Hurricanes": {
+      "athlete": "Logan Stankoven",
+      "date": "2026-11-30T23:34Z",
+      "id": "601809",
+      "status": "Out",
+      "team": "Carolina Hurricanes"
+    },
+    "601807:Utah Mammoth": {
+      "athlete": "Mikhail Sergachev",
+      "date": "2026-11-30T23:23Z",
+      "id": "601807",
+      "status": "Injured Reserve",
+      "team": "Utah Mammoth"
     }
   }
 }
