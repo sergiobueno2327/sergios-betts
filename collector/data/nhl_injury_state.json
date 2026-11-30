@@ -175,13 +175,6 @@
       "status": "Injured Reserve",
       "team": "Detroit Red Wings"
     },
-    "601682:Edmonton Oilers": {
-      "athlete": "Colton Dach",
-      "date": "2026-11-29T14:03Z",
-      "id": "601682",
-      "status": "Day-To-Day",
-      "team": "Edmonton Oilers"
-    },
     "601553:Edmonton Oilers": {
       "athlete": "Filip Hallander",
       "date": "2026-11-28T22:36Z",
@@ -350,13 +343,6 @@
       "status": "Injured Reserve",
       "team": "New York Rangers"
     },
-    "600963:New York Rangers": {
-      "athlete": "Pavel Dorofeyev",
-      "date": "2026-11-24T18:03Z",
-      "id": "600963",
-      "status": "Injured Reserve",
-      "team": "New York Rangers"
-    },
     "600504:New York Rangers": {
       "athlete": "Oliver Bjorkstrand",
       "date": "2026-11-21T16:33Z",
@@ -420,13 +406,6 @@
       "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
     },
-    "601683:Philadelphia Flyers": {
-      "athlete": "Matvei Michkov",
-      "date": "2026-11-29T14:03Z",
-      "id": "601683",
-      "status": "Day-To-Day",
-      "team": "Philadelphia Flyers"
-    },
     "595327:Philadelphia Flyers": {
       "athlete": "Nikita Grebenkin",
       "date": "2026-10-10T16:58Z",
@@ -434,24 +413,10 @@
       "status": "Injured Reserve",
       "team": "Philadelphia Flyers"
     },
-    "601672:Pittsburgh Penguins": {
-      "athlete": "Rickard Rakell",
-      "date": "2026-11-29T14:03Z",
-      "id": "601672",
-      "status": "Day-To-Day",
-      "team": "Pittsburgh Penguins"
-    },
     "601090:Pittsburgh Penguins": {
       "athlete": "Egor Chinakhov",
       "date": "2026-11-26T03:11Z",
       "id": "601090",
-      "status": "Injured Reserve",
-      "team": "Pittsburgh Penguins"
-    },
-    "600430:Pittsburgh Penguins": {
-      "athlete": "Bryan Rust",
-      "date": "2026-11-20T16:56Z",
-      "id": "600430",
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
     },
@@ -623,13 +588,6 @@
       "status": "Injured Reserve",
       "team": "Tampa Bay Lightning"
     },
-    "601498:Toronto Maple Leafs": {
-      "athlete": "Chris Tanev",
-      "date": "2026-11-28T15:52Z",
-      "id": "601498",
-      "status": "Injured Reserve",
-      "team": "Toronto Maple Leafs"
-    },
     "600491:Toronto Maple Leafs": {
       "athlete": "Cole McWard",
       "date": "2026-11-21T15:10Z",
@@ -721,13 +679,6 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "601716:Vancouver Canucks": {
-      "athlete": "Filip Chytil",
-      "date": "2026-11-29T19:50Z",
-      "id": "601716",
-      "status": "Out",
-      "team": "Vancouver Canucks"
-    },
     "601502:Vancouver Canucks": {
       "athlete": "Elias Pettersson",
       "date": "2026-11-28T16:05Z",
@@ -784,13 +735,6 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "601674:Winnipeg Jets": {
-      "athlete": "Josh Morrissey",
-      "date": "2026-11-29T14:03Z",
-      "id": "601674",
-      "status": "Day-To-Day",
-      "team": "Winnipeg Jets"
-    },
     "600284:Winnipeg Jets": {
       "athlete": "Dylan DeMelo",
       "date": "2026-11-19T16:39Z",
@@ -826,20 +770,6 @@
       "status": "Injured Reserve",
       "team": "New York Islanders"
     },
-    "601755:Boston Bruins": {
-      "athlete": "Elias Lindholm",
-      "date": "2026-11-30T15:48Z",
-      "id": "601755",
-      "status": "Injured Reserve",
-      "team": "Boston Bruins"
-    },
-    "601754:Boston Bruins": {
-      "athlete": "David Pastrnak",
-      "date": "2026-11-30T15:43Z",
-      "id": "601754",
-      "status": "Injured Reserve",
-      "team": "Boston Bruins"
-    },
     "601750:Chicago Blackhawks": {
       "athlete": "Tyler Bertuzzi",
       "date": "2026-11-30T14:03Z",
@@ -861,13 +791,6 @@
       "status": "Out",
       "team": "Columbus Blue Jackets"
     },
-    "601752:Minnesota Wild": {
-      "athlete": "Danila Yurov",
-      "date": "2026-11-30T14:03Z",
-      "id": "601752",
-      "status": "Day-To-Day",
-      "team": "Minnesota Wild"
-    },
     "601737:Vancouver Canucks": {
       "athlete": "Elias N. Pettersson",
       "date": "2026-11-30T02:53Z",
@@ -881,6 +804,69 @@
       "id": "601749",
       "status": "Injured Reserve",
       "team": "Washington Capitals"
+    },
+    "601753:Boston Bruins": {
+      "athlete": "Elias Lindholm",
+      "date": "2026-11-30T15:55Z",
+      "id": "601753",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
+    },
+    "601752:Boston Bruins": {
+      "athlete": "David Pastrnak",
+      "date": "2026-11-30T15:47Z",
+      "id": "601752",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
+    },
+    "601771:Carolina Hurricanes": {
+      "athlete": "Logan Stankoven",
+      "date": "2026-11-30T17:08Z",
+      "id": "601771",
+      "status": "Day-To-Day",
+      "team": "Carolina Hurricanes"
+    },
+    "601768:Edmonton Oilers": {
+      "athlete": "Colton Dach",
+      "date": "2026-11-30T17:01Z",
+      "id": "601768",
+      "status": "Day-To-Day",
+      "team": "Edmonton Oilers"
+    },
+    "601761:Minnesota Wild": {
+      "athlete": "Danila Yurov",
+      "date": "2026-11-30T16:28Z",
+      "id": "601761",
+      "status": "Out",
+      "team": "Minnesota Wild"
+    },
+    "601764:Pittsburgh Penguins": {
+      "athlete": "Rickard Rakell",
+      "date": "2026-11-30T16:40Z",
+      "id": "601764",
+      "status": "Day-To-Day",
+      "team": "Pittsburgh Penguins"
+    },
+    "601763:Pittsburgh Penguins": {
+      "athlete": "Bryan Rust",
+      "date": "2026-11-30T16:35Z",
+      "id": "601763",
+      "status": "Injured Reserve",
+      "team": "Pittsburgh Penguins"
+    },
+    "601762:Toronto Maple Leafs": {
+      "athlete": "Chris Tanev",
+      "date": "2026-11-30T16:35Z",
+      "id": "601762",
+      "status": "Injured Reserve",
+      "team": "Toronto Maple Leafs"
+    },
+    "601756:Vancouver Canucks": {
+      "athlete": "Filip Chytil",
+      "date": "2026-11-30T16:06Z",
+      "id": "601756",
+      "status": "Injured Reserve",
+      "team": "Vancouver Canucks"
     }
   }
 }
