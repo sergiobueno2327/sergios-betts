@@ -14,13 +14,6 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
-    "601487:Buffalo Sabres": {
-      "athlete": "Zach Benson",
-      "date": "2026-11-28T14:08Z",
-      "id": "601487",
-      "status": "Day-To-Day",
-      "team": "Buffalo Sabres"
-    },
     "601392:Buffalo Sabres": {
       "athlete": "Noah Ostlund",
       "date": "2026-11-28T04:27Z",
@@ -32,13 +25,6 @@
       "athlete": "Tyson Kozak",
       "date": "2026-11-27T19:25Z",
       "id": "601316",
-      "status": "Injured Reserve",
-      "team": "Buffalo Sabres"
-    },
-    "599462:Buffalo Sabres": {
-      "athlete": "Konsta Helenius",
-      "date": "2026-11-12T21:00Z",
-      "id": "599462",
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
     },
@@ -54,13 +40,6 @@
       "date": "2026-11-28T17:26Z",
       "id": "601514",
       "status": "Out",
-      "team": "Calgary Flames"
-    },
-    "600238:Calgary Flames": {
-      "athlete": "Jonathan Huberdeau",
-      "date": "2026-11-19T04:00Z",
-      "id": "600238",
-      "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
     "599020:Calgary Flames": {
@@ -672,13 +651,6 @@
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
     },
-    "601671:Vegas Golden Knights": {
-      "athlete": "Mark Stone",
-      "date": "2026-11-29T14:03Z",
-      "id": "601671",
-      "status": "Day-To-Day",
-      "team": "Vegas Golden Knights"
-    },
     "601263:Washington Capitals": {
       "athlete": "Jordan Kyrou",
       "date": "2026-11-27T15:11Z",
@@ -777,13 +749,6 @@
       "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
     },
-    "601768:Edmonton Oilers": {
-      "athlete": "Colton Dach",
-      "date": "2026-11-30T17:01Z",
-      "id": "601768",
-      "status": "Day-To-Day",
-      "team": "Edmonton Oilers"
-    },
     "601761:Minnesota Wild": {
       "athlete": "Danila Yurov",
       "date": "2026-11-30T16:28Z",
@@ -881,6 +846,27 @@
       "id": "601787",
       "status": "Day-To-Day",
       "team": "San Jose Sharks"
+    },
+    "601794:Buffalo Sabres": {
+      "athlete": "Zach Benson",
+      "date": "2026-11-30T20:29Z",
+      "id": "601794",
+      "status": "Out",
+      "team": "Buffalo Sabres"
+    },
+    "601801:Calgary Flames": {
+      "athlete": "Jonathan Huberdeau",
+      "date": "2026-11-30T20:58Z",
+      "id": "601801",
+      "status": "Injured Reserve",
+      "team": "Calgary Flames"
+    },
+    "601807:Edmonton Oilers": {
+      "athlete": "Colton Dach",
+      "date": "2026-11-30T21:19Z",
+      "id": "601807",
+      "status": "Out",
+      "team": "Edmonton Oilers"
     }
   }
 }
