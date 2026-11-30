@@ -154,13 +154,6 @@
       "status": "Injured Reserve",
       "team": "Dallas Stars"
     },
-    "601680:Detroit Red Wings": {
-      "athlete": "William Wallinder",
-      "date": "2026-11-29T14:03Z",
-      "id": "601680",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
-    },
     "600787:Detroit Red Wings": {
       "athlete": "Sam Montembeault",
       "date": "2026-11-23T02:02Z",
@@ -251,13 +244,6 @@
       "id": "601102",
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
-    },
-    "601717:Montreal Canadiens": {
-      "athlete": "Ivan Demidov",
-      "date": "2026-11-29T20:12Z",
-      "id": "601717",
-      "status": "Injured Reserve",
-      "team": "Montreal Canadiens"
     },
     "601681:Montreal Canadiens": {
       "athlete": "Kaiden Guhle",
@@ -441,13 +427,6 @@
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
     },
-    "601673:San Jose Sharks": {
-      "athlete": "Jacob Trouba",
-      "date": "2026-11-29T14:03Z",
-      "id": "601673",
-      "status": "Day-To-Day",
-      "team": "San Jose Sharks"
-    },
     "600854:San Jose Sharks": {
       "athlete": "Kiefer Sherwood",
       "date": "2026-11-23T17:45Z",
@@ -475,20 +454,6 @@
       "id": "594142",
       "status": "Injured Reserve",
       "team": "San Jose Sharks"
-    },
-    "601607:Seattle Kraken": {
-      "athlete": "Bobby McMann",
-      "date": "2026-11-29T05:09Z",
-      "id": "601607",
-      "status": "Day-To-Day",
-      "team": "Seattle Kraken"
-    },
-    "601606:Seattle Kraken": {
-      "athlete": "Berkly Catton",
-      "date": "2026-11-29T05:07Z",
-      "id": "601606",
-      "status": "Day-To-Day",
-      "team": "Seattle Kraken"
     },
     "601511:Seattle Kraken": {
       "athlete": "Philipp Grubauer",
@@ -636,13 +601,6 @@
       "id": "594164",
       "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
-    },
-    "601581:Utah Mammoth": {
-      "athlete": "Mikhail Sergachev",
-      "date": "2026-11-29T02:41Z",
-      "id": "601581",
-      "status": "Day-To-Day",
-      "team": "Utah Mammoth"
     },
     "601071:Utah Mammoth": {
       "athlete": "Michael Carcone",
@@ -805,13 +763,6 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "601753:Boston Bruins": {
-      "athlete": "Elias Lindholm",
-      "date": "2026-11-30T15:55Z",
-      "id": "601753",
-      "status": "Injured Reserve",
-      "team": "Boston Bruins"
-    },
     "601752:Boston Bruins": {
       "athlete": "David Pastrnak",
       "date": "2026-11-30T15:47Z",
@@ -847,13 +798,6 @@
       "status": "Day-To-Day",
       "team": "Pittsburgh Penguins"
     },
-    "601763:Pittsburgh Penguins": {
-      "athlete": "Bryan Rust",
-      "date": "2026-11-30T16:35Z",
-      "id": "601763",
-      "status": "Injured Reserve",
-      "team": "Pittsburgh Penguins"
-    },
     "601762:Toronto Maple Leafs": {
       "athlete": "Chris Tanev",
       "date": "2026-11-30T16:35Z",
@@ -867,6 +811,76 @@
       "id": "601756",
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
+    },
+    "601792:Montreal Canadiens": {
+      "athlete": "Zack Bolduc",
+      "date": "2026-11-30T19:25Z",
+      "id": "601792",
+      "status": "Out",
+      "team": "Montreal Canadiens"
+    },
+    "601781:Utah Mammoth": {
+      "athlete": "Logan Cooley",
+      "date": "2026-11-30T18:29Z",
+      "id": "601781",
+      "status": "Out",
+      "team": "Utah Mammoth"
+    },
+    "601776:Boston Bruins": {
+      "athlete": "Elias Lindholm",
+      "date": "2026-11-30T17:34Z",
+      "id": "601776",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
+    },
+    "601782:Utah Mammoth": {
+      "athlete": "Daniil But",
+      "date": "2026-11-30T18:32Z",
+      "id": "601782",
+      "status": "Out",
+      "team": "Utah Mammoth"
+    },
+    "601783:Utah Mammoth": {
+      "athlete": "Mikhail Sergachev",
+      "date": "2026-11-30T18:34Z",
+      "id": "601783",
+      "status": "Out",
+      "team": "Utah Mammoth"
+    },
+    "601788:Seattle Kraken": {
+      "athlete": "Bobby McMann",
+      "date": "2026-11-30T19:10Z",
+      "id": "601788",
+      "status": "Injured Reserve",
+      "team": "Seattle Kraken"
+    },
+    "601786:Anaheim Ducks": {
+      "athlete": "Laurent Brossoit",
+      "date": "2026-11-30T18:49Z",
+      "id": "601786",
+      "status": "Day-To-Day",
+      "team": "Anaheim Ducks"
+    },
+    "601789:Seattle Kraken": {
+      "athlete": "Berkly Catton",
+      "date": "2026-11-30T19:10Z",
+      "id": "601789",
+      "status": "Injured Reserve",
+      "team": "Seattle Kraken"
+    },
+    "601778:Detroit Red Wings": {
+      "athlete": "William Wallinder",
+      "date": "2026-11-30T17:48Z",
+      "id": "601778",
+      "status": "Out",
+      "team": "Detroit Red Wings"
+    },
+    "601787:San Jose Sharks": {
+      "athlete": "Jacob Trouba",
+      "date": "2026-11-30T18:52Z",
+      "id": "601787",
+      "status": "Day-To-Day",
+      "team": "San Jose Sharks"
     }
   }
 }
