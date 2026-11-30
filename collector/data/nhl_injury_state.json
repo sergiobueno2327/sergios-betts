@@ -357,13 +357,6 @@
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
     },
-    "601576:New York Islanders": {
-      "athlete": "Anthony Duclair",
-      "date": "2026-11-29T01:46Z",
-      "id": "601576",
-      "status": "Day-To-Day",
-      "team": "New York Islanders"
-    },
     "601266:New York Islanders": {
       "athlete": "Kyle Palmieri",
       "date": "2026-11-27T15:49Z",
@@ -868,12 +861,26 @@
       "status": "Injured Reserve",
       "team": "Winnipeg Jets"
     },
-    "601730:Boston Bruins": {
+    "601733:Boston Bruins": {
       "athlete": "Elias Lindholm",
-      "date": "2026-11-29T23:02Z",
-      "id": "601730",
-      "status": "Out",
+      "date": "2026-11-30T00:13Z",
+      "id": "601733",
+      "status": "Day-To-Day",
       "team": "Boston Bruins"
+    },
+    "601734:New York Islanders": {
+      "athlete": "Anthony Duclair",
+      "date": "2026-11-30T00:38Z",
+      "id": "601734",
+      "status": "Injured Reserve",
+      "team": "New York Islanders"
+    },
+    "601736:Vancouver Canucks": {
+      "athlete": "Elias N. Pettersson",
+      "date": "2026-11-30T00:34Z",
+      "id": "601736",
+      "status": "Day-To-Day",
+      "team": "Vancouver Canucks"
     }
   }
 }
