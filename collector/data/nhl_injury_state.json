@@ -70,13 +70,6 @@
       "status": "Injured Reserve",
       "team": "Chicago Blackhawks"
     },
-    "601678:Colorado Avalanche": {
-      "athlete": "Martin Necas",
-      "date": "2026-11-29T14:03Z",
-      "id": "601678",
-      "status": "Day-To-Day",
-      "team": "Colorado Avalanche"
-    },
     "601535:Colorado Avalanche": {
       "athlete": "Nathan MacKinnon",
       "date": "2026-11-28T18:52Z",
@@ -216,13 +209,6 @@
       "id": "601102",
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
-    },
-    "601681:Montreal Canadiens": {
-      "athlete": "Kaiden Guhle",
-      "date": "2026-11-29T14:03Z",
-      "id": "601681",
-      "status": "Day-To-Day",
-      "team": "Montreal Canadiens"
     },
     "600938:Montreal Canadiens": {
       "athlete": "Mike Matheson",
@@ -686,13 +672,6 @@
       "status": "Injured Reserve",
       "team": "New York Islanders"
     },
-    "601748:Columbus Blue Jackets": {
-      "athlete": "Denton Mateychuk",
-      "date": "2026-11-30T14:01Z",
-      "id": "601748",
-      "status": "Out",
-      "team": "Columbus Blue Jackets"
-    },
     "601737:Vancouver Canucks": {
       "athlete": "Elias N. Pettersson",
       "date": "2026-11-30T02:53Z",
@@ -735,33 +714,12 @@
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
     },
-    "601792:Montreal Canadiens": {
-      "athlete": "Zack Bolduc",
-      "date": "2026-11-30T19:25Z",
-      "id": "601792",
-      "status": "Out",
-      "team": "Montreal Canadiens"
-    },
-    "601781:Utah Mammoth": {
-      "athlete": "Logan Cooley",
-      "date": "2026-11-30T18:29Z",
-      "id": "601781",
-      "status": "Out",
-      "team": "Utah Mammoth"
-    },
     "601776:Boston Bruins": {
       "athlete": "Elias Lindholm",
       "date": "2026-11-30T17:34Z",
       "id": "601776",
       "status": "Injured Reserve",
       "team": "Boston Bruins"
-    },
-    "601782:Utah Mammoth": {
-      "athlete": "Daniil But",
-      "date": "2026-11-30T18:32Z",
-      "id": "601782",
-      "status": "Out",
-      "team": "Utah Mammoth"
     },
     "601788:Seattle Kraken": {
       "athlete": "Bobby McMann",
@@ -819,13 +777,6 @@
       "status": "Out",
       "team": "Edmonton Oilers"
     },
-    "601809:Carolina Hurricanes": {
-      "athlete": "Logan Stankoven",
-      "date": "2026-11-30T23:34Z",
-      "id": "601809",
-      "status": "Out",
-      "team": "Carolina Hurricanes"
-    },
     "601807:Utah Mammoth": {
       "athlete": "Mikhail Sergachev",
       "date": "2026-11-30T23:23Z",
@@ -833,19 +784,68 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "601811:Carolina Hurricanes": {
-      "athlete": "Nikolaj Ehlers",
-      "date": "2026-11-30T23:47Z",
-      "id": "601811",
+    "601844:Utah Mammoth": {
+      "athlete": "Logan Cooley",
+      "date": "2026-12-01T13:59Z",
+      "id": "601844",
+      "status": "Day-To-Day",
+      "team": "Utah Mammoth"
+    },
+    "601840:Chicago Blackhawks": {
+      "athlete": "Tyler Bertuzzi",
+      "date": "2026-12-01T13:59Z",
+      "id": "601840",
+      "status": "Day-To-Day",
+      "team": "Chicago Blackhawks"
+    },
+    "601841:Montreal Canadiens": {
+      "athlete": "Kaiden Guhle",
+      "date": "2026-12-01T13:59Z",
+      "id": "601841",
+      "status": "Day-To-Day",
+      "team": "Montreal Canadiens"
+    },
+    "601848:Colorado Avalanche": {
+      "athlete": "Martin Necas",
+      "date": "2026-12-01T15:36Z",
+      "id": "601848",
       "status": "Out",
+      "team": "Colorado Avalanche"
+    },
+    "601845:Utah Mammoth": {
+      "athlete": "Daniil But",
+      "date": "2026-12-01T13:59Z",
+      "id": "601845",
+      "status": "Day-To-Day",
+      "team": "Utah Mammoth"
+    },
+    "601846:Columbus Blue Jackets": {
+      "athlete": "Denton Mateychuk",
+      "date": "2026-12-01T14:00Z",
+      "id": "601846",
+      "status": "Day-To-Day",
+      "team": "Columbus Blue Jackets"
+    },
+    "601839:Carolina Hurricanes": {
+      "athlete": "Nikolaj Ehlers",
+      "date": "2026-12-01T13:59Z",
+      "id": "601839",
+      "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
     },
-    "601815:Chicago Blackhawks": {
-      "athlete": "Tyler Bertuzzi",
-      "date": "2026-12-01T00:20Z",
-      "id": "601815",
-      "status": "Out",
-      "team": "Chicago Blackhawks"
+    "601843:Carolina Hurricanes": {
+      "athlete": "Logan Stankoven",
+      "date": "2026-12-01T13:59Z",
+      "id": "601843",
+      "status": "Day-To-Day",
+      "team": "Carolina Hurricanes"
+    },
+    "601842:Montreal Canadiens": {
+      "athlete": "Zack Bolduc",
+      "date": "2026-12-01T13:59Z",
+      "id": "601842",
+      "status": "Day-To-Day",
+      "team": "Montreal Canadiens"
     }
   }
 }
