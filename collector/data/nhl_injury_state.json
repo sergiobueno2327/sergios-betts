@@ -1,12 +1,5 @@
 {
   "entries": {
-    "601537:Anaheim Ducks": {
-      "athlete": "A.J. Greer",
-      "date": "2026-11-28T20:09Z",
-      "id": "601537",
-      "status": "Injured Reserve",
-      "team": "Anaheim Ducks"
-    },
     "601287:Anaheim Ducks": {
       "athlete": "Leo Carlsson",
       "date": "2026-11-27T17:05Z",
@@ -84,13 +77,6 @@
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
-    "597046:Colorado Avalanche": {
-      "athlete": "Zachary L'Heureux",
-      "date": "2026-10-23T21:39Z",
-      "id": "597046",
-      "status": "Injured Reserve",
-      "team": "Colorado Avalanche"
-    },
     "601585:Dallas Stars": {
       "athlete": "Roope Hintz",
       "date": "2026-11-29T03:13Z",
@@ -123,13 +109,6 @@
       "athlete": "Sam Montembeault",
       "date": "2026-11-23T02:02Z",
       "id": "600787",
-      "status": "Injured Reserve",
-      "team": "Detroit Red Wings"
-    },
-    "595897:Detroit Red Wings": {
-      "athlete": "Simon Edvinsson",
-      "date": "2026-10-14T15:15Z",
-      "id": "595897",
       "status": "Injured Reserve",
       "team": "Detroit Red Wings"
     },
@@ -427,20 +406,6 @@
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
     },
-    "601297:St. Louis Blues": {
-      "athlete": "Jimmy Snuggerud",
-      "date": "2026-11-27T17:51Z",
-      "id": "601297",
-      "status": "Injured Reserve",
-      "team": "St. Louis Blues"
-    },
-    "600996:St. Louis Blues": {
-      "athlete": "Brandon Carlo",
-      "date": "2026-11-24T22:25Z",
-      "id": "600996",
-      "status": "Injured Reserve",
-      "team": "St. Louis Blues"
-    },
     "595648:St. Louis Blues": {
       "athlete": "Torey Krug",
       "date": "2026-10-13T01:42Z",
@@ -686,13 +651,6 @@
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
     },
-    "601786:Anaheim Ducks": {
-      "athlete": "Laurent Brossoit",
-      "date": "2026-11-30T18:49Z",
-      "id": "601786",
-      "status": "Day-To-Day",
-      "team": "Anaheim Ducks"
-    },
     "601789:Seattle Kraken": {
       "athlete": "Berkly Catton",
       "date": "2026-11-30T19:10Z",
@@ -713,13 +671,6 @@
       "id": "601787",
       "status": "Day-To-Day",
       "team": "San Jose Sharks"
-    },
-    "601794:Buffalo Sabres": {
-      "athlete": "Zach Benson",
-      "date": "2026-11-30T20:29Z",
-      "id": "601794",
-      "status": "Out",
-      "team": "Buffalo Sabres"
     },
     "601807:Edmonton Oilers": {
       "athlete": "Colton Dach",
@@ -847,11 +798,60 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "601866:Detroit Red Wings": {
-      "athlete": "Mason Appleton",
-      "date": "2026-12-01T17:37Z",
+    "601866:Colorado Avalanche": {
+      "athlete": "Zachary L'Heureux",
+      "date": "2026-12-01T17:38Z",
       "id": "601866",
+      "status": "Injured Reserve",
+      "team": "Colorado Avalanche"
+    },
+    "601867:Detroit Red Wings": {
+      "athlete": "Mason Appleton",
+      "date": "2026-12-01T17:39Z",
+      "id": "601867",
       "status": "Out",
+      "team": "Detroit Red Wings"
+    },
+    "601868:Buffalo Sabres": {
+      "athlete": "Zach Benson",
+      "date": "2026-12-01T17:41Z",
+      "id": "601868",
+      "status": "Out",
+      "team": "Buffalo Sabres"
+    },
+    "601874:Anaheim Ducks": {
+      "athlete": "A.J. Greer",
+      "date": "2026-12-01T18:15Z",
+      "id": "601874",
+      "status": "Injured Reserve",
+      "team": "Anaheim Ducks"
+    },
+    "601876:St. Louis Blues": {
+      "athlete": "Jimmy Snuggerud",
+      "date": "2026-12-01T18:18Z",
+      "id": "601876",
+      "status": "Injured Reserve",
+      "team": "St. Louis Blues"
+    },
+    "601877:St. Louis Blues": {
+      "athlete": "Brandon Carlo",
+      "date": "2026-12-01T18:19Z",
+      "id": "601877",
+      "status": "Injured Reserve",
+      "team": "St. Louis Blues"
+    },
+    "601884:Anaheim Ducks": {
+      "athlete": "Roger McQueen",
+      "date": "2026-12-01T18:57Z",
+      "id": "601884",
+      "status": "Out",
+      "team": "Anaheim Ducks"
+    },
+    "601886:Detroit Red Wings": {
+      "athlete": "Simon Edvinsson",
+      "date": "2026-12-01T19:14Z",
+      "id": "601886",
+      "status": "Injured Reserve",
       "team": "Detroit Red Wings"
     }
   }
