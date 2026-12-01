@@ -756,13 +756,6 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "601861:Vancouver Canucks": {
-      "athlete": "Elias N. Pettersson",
-      "date": "2026-12-01T16:42Z",
-      "id": "601861",
-      "status": "Day-To-Day",
-      "team": "Vancouver Canucks"
-    },
     "601863:Calgary Flames": {
       "athlete": "Jonathan Huberdeau",
       "date": "2026-12-01T16:59Z",
@@ -846,6 +839,20 @@
       "id": "601893",
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
+    },
+    "601897:Vancouver Canucks": {
+      "athlete": "Zeev Buium",
+      "date": "2026-12-01T23:30Z",
+      "id": "601897",
+      "status": "Out",
+      "team": "Vancouver Canucks"
+    },
+    "601898:Vancouver Canucks": {
+      "athlete": "Elias N. Pettersson",
+      "date": "2026-12-01T23:34Z",
+      "id": "601898",
+      "status": "Out",
+      "team": "Vancouver Canucks"
     }
   }
 }
