@@ -462,34 +462,6 @@
       "status": "Injured Reserve",
       "team": "St. Louis Blues"
     },
-    "601670:Tampa Bay Lightning": {
-      "athlete": "Victor Hedman",
-      "date": "2026-11-29T14:03Z",
-      "id": "601670",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
-    "601676:Tampa Bay Lightning": {
-      "athlete": "Erik Cernak",
-      "date": "2026-11-29T14:03Z",
-      "id": "601676",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
-    "601679:Tampa Bay Lightning": {
-      "athlete": "Brandon Hagel",
-      "date": "2026-11-29T14:03Z",
-      "id": "601679",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
-    "601579:Tampa Bay Lightning": {
-      "athlete": "Nikita Kucherov",
-      "date": "2026-11-29T02:15Z",
-      "id": "601579",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
     "601317:Tampa Bay Lightning": {
       "athlete": "Pontus Holmberg",
       "date": "2026-11-27T19:34Z",
@@ -630,13 +602,6 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "600948:Washington Capitals": {
-      "athlete": "Rasmus Sandin",
-      "date": "2026-11-24T15:28Z",
-      "id": "600948",
-      "status": "Injured Reserve",
-      "team": "Washington Capitals"
-    },
     "600284:Winnipeg Jets": {
       "athlete": "Dylan DeMelo",
       "date": "2026-11-19T16:39Z",
@@ -671,13 +636,6 @@
       "id": "601734",
       "status": "Injured Reserve",
       "team": "New York Islanders"
-    },
-    "601737:Vancouver Canucks": {
-      "athlete": "Elias N. Pettersson",
-      "date": "2026-11-30T02:53Z",
-      "id": "601737",
-      "status": "Day-To-Day",
-      "team": "Vancouver Canucks"
     },
     "601749:Washington Capitals": {
       "athlete": "Jakob Chychrun",
@@ -763,13 +721,6 @@
       "status": "Out",
       "team": "Buffalo Sabres"
     },
-    "601801:Calgary Flames": {
-      "athlete": "Jonathan Huberdeau",
-      "date": "2026-11-30T20:58Z",
-      "id": "601801",
-      "status": "Injured Reserve",
-      "team": "Calgary Flames"
-    },
     "601807:Edmonton Oilers": {
       "athlete": "Colton Dach",
       "date": "2026-11-30T21:19Z",
@@ -846,6 +797,62 @@
       "id": "601842",
       "status": "Day-To-Day",
       "team": "Montreal Canadiens"
+    },
+    "601854:Tampa Bay Lightning": {
+      "athlete": "Brandon Hagel",
+      "date": "2026-12-01T15:58Z",
+      "id": "601854",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601855:Tampa Bay Lightning": {
+      "athlete": "Nikita Kucherov",
+      "date": "2026-12-01T16:03Z",
+      "id": "601855",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601858:Tampa Bay Lightning": {
+      "athlete": "Victor Hedman",
+      "date": "2026-12-01T16:19Z",
+      "id": "601858",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601859:Tampa Bay Lightning": {
+      "athlete": "Erik Cernak",
+      "date": "2026-12-01T16:26Z",
+      "id": "601859",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "601860:Washington Capitals": {
+      "athlete": "Rasmus Sandin",
+      "date": "2026-12-01T16:33Z",
+      "id": "601860",
+      "status": "Injured Reserve",
+      "team": "Washington Capitals"
+    },
+    "601861:Vancouver Canucks": {
+      "athlete": "Elias N. Pettersson",
+      "date": "2026-12-01T16:42Z",
+      "id": "601861",
+      "status": "Day-To-Day",
+      "team": "Vancouver Canucks"
+    },
+    "601863:Calgary Flames": {
+      "athlete": "Jonathan Huberdeau",
+      "date": "2026-12-01T16:59Z",
+      "id": "601863",
+      "status": "Injured Reserve",
+      "team": "Calgary Flames"
+    },
+    "601866:Detroit Red Wings": {
+      "athlete": "Mason Appleton",
+      "date": "2026-12-01T17:37Z",
+      "id": "601866",
+      "status": "Out",
+      "team": "Detroit Red Wings"
     }
   }
 }
