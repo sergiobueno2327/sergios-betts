@@ -77,13 +77,6 @@
       "status": "Injured Reserve",
       "team": "Edmonton Oilers"
     },
-    "594183:Montreal Canadiens": {
-      "athlete": "Lucas Condotta",
-      "date": "2026-09-29T16:38Z",
-      "id": "594183",
-      "status": "Injured Reserve",
-      "team": "Montreal Canadiens"
-    },
     "594184:New York Rangers": {
       "athlete": "Aidan Thompson",
       "date": "2026-09-29T16:39Z",
@@ -160,13 +153,6 @@
       "id": "595732",
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
-    },
-    "595985:Ottawa Senators": {
-      "athlete": "William Eklund",
-      "date": "2026-10-15T15:24Z",
-      "id": "595985",
-      "status": "Injured Reserve",
-      "team": "Ottawa Senators"
     },
     "596510:New York Islanders": {
       "athlete": "Alexander Romanov",
@@ -595,13 +581,6 @@
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
     },
-    "601789:Seattle Kraken": {
-      "athlete": "Berkly Catton",
-      "date": "2026-11-30T19:10Z",
-      "id": "601789",
-      "status": "Injured Reserve",
-      "team": "Seattle Kraken"
-    },
     "601807:Utah Mammoth": {
       "athlete": "Mikhail Sergachev",
       "date": "2026-11-30T23:23Z",
@@ -860,6 +839,20 @@
       "id": "602011",
       "status": "Out",
       "team": "Columbus Blue Jackets"
+    },
+    "602012:Ottawa Senators": {
+      "athlete": "William Eklund",
+      "date": "2026-12-02T17:56Z",
+      "id": "602012",
+      "status": "Injured Reserve",
+      "team": "Ottawa Senators"
+    },
+    "602031:Seattle Kraken": {
+      "athlete": "Berkly Catton",
+      "date": "2026-12-02T19:01Z",
+      "id": "602031",
+      "status": "Injured Reserve",
+      "team": "Seattle Kraken"
     }
   }
 }
