@@ -595,13 +595,6 @@
       "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
     },
-    "601840:Chicago Blackhawks": {
-      "athlete": "Tyler Bertuzzi",
-      "date": "2026-12-01T13:59Z",
-      "id": "601840",
-      "status": "Day-To-Day",
-      "team": "Chicago Blackhawks"
-    },
     "601844:Utah Mammoth": {
       "athlete": "Logan Cooley",
       "date": "2026-12-01T13:59Z",
@@ -634,13 +627,6 @@
       "athlete": "Nikita Kucherov",
       "date": "2026-12-01T16:03Z",
       "id": "601855",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
-    "601859:Tampa Bay Lightning": {
-      "athlete": "Erik Cernak",
-      "date": "2026-12-01T16:26Z",
-      "id": "601859",
       "status": "Out",
       "team": "Tampa Bay Lightning"
     },
@@ -853,6 +839,20 @@
       "id": "602031",
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
+    },
+    "602034:Chicago Blackhawks": {
+      "athlete": "Tyler Bertuzzi",
+      "date": "2026-12-02T20:19Z",
+      "id": "602034",
+      "status": "Day-To-Day",
+      "team": "Chicago Blackhawks"
+    },
+    "602035:Tampa Bay Lightning": {
+      "athlete": "Erik Cernak",
+      "date": "2026-12-02T20:50Z",
+      "id": "602035",
+      "status": "Injured Reserve",
+      "team": "Tampa Bay Lightning"
     }
   }
 }
