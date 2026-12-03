@@ -91,11 +91,11 @@
    "status": "Injured Reserve",
    "team": "Calgary Flames"
   },
-  "602089:Carolina Hurricanes": {
-   "athlete": "Taylor Hall",
-   "date": "2026-12-03T16:40Z",
-   "id": "602089",
-   "status": "Day-To-Day",
+  "602126:Carolina Hurricanes": {
+   "athlete": "Andrei Svechnikov",
+   "date": "2026-12-03T23:32Z",
+   "id": "602126",
+   "status": "Out",
    "team": "Carolina Hurricanes"
   },
   "602088:Carolina Hurricanes": {
@@ -103,13 +103,6 @@
    "date": "2026-12-03T16:34Z",
    "id": "602088",
    "status": "Out",
-   "team": "Carolina Hurricanes"
-  },
-  "602085:Carolina Hurricanes": {
-   "athlete": "Andrei Svechnikov",
-   "date": "2026-12-03T16:29Z",
-   "id": "602085",
-   "status": "Day-To-Day",
    "team": "Carolina Hurricanes"
   },
   "601311:Chicago Blackhawks": {
@@ -398,6 +391,13 @@
    "id": "596510",
    "status": "Injured Reserve",
    "team": "New York Islanders"
+  },
+  "602127:New York Rangers": {
+   "athlete": "Pavel Dorofeyev",
+   "date": "2026-12-03T23:32Z",
+   "id": "602127",
+   "status": "Out",
+   "team": "New York Rangers"
   },
   "601255:New York Rangers": {
    "athlete": "Gabe Perreault",
