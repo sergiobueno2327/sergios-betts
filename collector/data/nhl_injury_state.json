@@ -791,26 +791,12 @@
       "status": "Out",
       "team": "Montreal Canadiens"
     },
-    "601998:Tampa Bay Lightning": {
-      "athlete": "Anthony Cirelli",
-      "date": "2026-12-02T17:00Z",
-      "id": "601998",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
     "601999:Dallas Stars": {
       "athlete": "Radek Faksa",
       "date": "2026-12-02T17:01Z",
       "id": "601999",
       "status": "Injured Reserve",
       "team": "Dallas Stars"
-    },
-    "602007:St. Louis Blues": {
-      "athlete": "Pavel Buchnevich",
-      "date": "2026-12-02T17:28Z",
-      "id": "602007",
-      "status": "Day-To-Day",
-      "team": "St. Louis Blues"
     },
     "602010:Utah Mammoth": {
       "athlete": "Nate Schmidt",
@@ -852,6 +838,13 @@
       "date": "2026-12-02T20:50Z",
       "id": "602035",
       "status": "Injured Reserve",
+      "team": "Tampa Bay Lightning"
+    },
+    "602036:Tampa Bay Lightning": {
+      "athlete": "Anthony Cirelli",
+      "date": "2026-12-03T00:18Z",
+      "id": "602036",
+      "status": "Out",
       "team": "Tampa Bay Lightning"
     }
   }
