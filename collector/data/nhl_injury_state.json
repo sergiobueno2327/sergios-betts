@@ -7,13 +7,6 @@
    "status": "Day-To-Day",
    "team": "Anaheim Ducks"
   },
-  "601892:Anaheim Ducks": {
-   "athlete": "Leo Carlsson",
-   "date": "2026-12-01T20:07Z",
-   "id": "601892",
-   "status": "Injured Reserve",
-   "team": "Anaheim Ducks"
-  },
   "601874:Anaheim Ducks": {
    "athlete": "A.J. Greer",
    "date": "2026-12-01T18:15Z",
@@ -469,13 +462,6 @@
    "status": "Injured Reserve",
    "team": "Pittsburgh Penguins"
   },
-  "602041:Pittsburgh Penguins": {
-   "athlete": "Connor Dewar",
-   "date": "2026-12-03T02:51Z",
-   "id": "602041",
-   "status": "Day-To-Day",
-   "team": "Pittsburgh Penguins"
-  },
   "601090:Pittsburgh Penguins": {
    "athlete": "Egor Chinakhov",
    "date": "2026-11-26T03:11Z",
@@ -496,13 +482,6 @@
    "id": "593985",
    "status": "Injured Reserve",
    "team": "Pittsburgh Penguins"
-  },
-  "602080:San Jose Sharks": {
-   "athlete": "Kiefer Sherwood",
-   "date": "2026-12-03T16:03Z",
-   "id": "602080",
-   "status": "Injured Reserve",
-   "team": "San Jose Sharks"
   },
   "599913:San Jose Sharks": {
    "athlete": "Igor Chernyshov",
