@@ -21,24 +21,24 @@
    "status": "Injured Reserve",
    "team": "Anaheim Ducks"
   },
-  "601901:Boston Bruins": {
+  "602234:Boston Bruins": {
    "athlete": "Casey Mittelstadt",
-   "date": "2026-12-02T02:07Z",
-   "id": "601901",
+   "date": "2026-12-04T16:56Z",
+   "id": "602234",
    "status": "Day-To-Day",
+   "team": "Boston Bruins"
+  },
+  "602233:Boston Bruins": {
+   "athlete": "David Pastrnak",
+   "date": "2026-12-04T16:55Z",
+   "id": "602233",
+   "status": "Injured Reserve",
    "team": "Boston Bruins"
   },
   "601890:Boston Bruins": {
    "athlete": "Elias Lindholm",
    "date": "2026-12-01T19:48Z",
    "id": "601890",
-   "status": "Injured Reserve",
-   "team": "Boston Bruins"
-  },
-  "601752:Boston Bruins": {
-   "athlete": "David Pastrnak",
-   "date": "2026-11-30T15:47Z",
-   "id": "601752",
    "status": "Injured Reserve",
    "team": "Boston Bruins"
   },
@@ -189,24 +189,24 @@
    "status": "Injured Reserve",
    "team": "Dallas Stars"
   },
+  "602250:Detroit Red Wings": {
+   "athlete": "Michael Rasmussen",
+   "date": "2026-12-04T17:29Z",
+   "id": "602250",
+   "status": "Out",
+   "team": "Detroit Red Wings"
+  },
+  "602246:Detroit Red Wings": {
+   "athlete": "William Wallinder",
+   "date": "2026-12-04T17:22Z",
+   "id": "602246",
+   "status": "Day-To-Day",
+   "team": "Detroit Red Wings"
+  },
   "602218:Detroit Red Wings": {
    "athlete": "Mason Appleton",
    "date": "2026-12-04T14:31Z",
    "id": "602218",
-   "status": "Day-To-Day",
-   "team": "Detroit Red Wings"
-  },
-  "602221:Detroit Red Wings": {
-   "athlete": "William Wallinder",
-   "date": "2026-12-04T14:31Z",
-   "id": "602221",
-   "status": "Day-To-Day",
-   "team": "Detroit Red Wings"
-  },
-  "602135:Detroit Red Wings": {
-   "athlete": "Michael Rasmussen",
-   "date": "2026-12-04T02:02Z",
-   "id": "602135",
    "status": "Day-To-Day",
    "team": "Detroit Red Wings"
   },
@@ -301,11 +301,11 @@
    "status": "Injured Reserve",
    "team": "Minnesota Wild"
   },
-  "602078:Montreal Canadiens": {
+  "602254:Montreal Canadiens": {
    "athlete": "Kaiden Guhle",
-   "date": "2026-12-03T14:28Z",
-   "id": "602078",
-   "status": "Day-To-Day",
+   "date": "2026-12-04T17:38Z",
+   "id": "602254",
+   "status": "Out",
    "team": "Montreal Canadiens"
   },
   "602079:Montreal Canadiens": {
@@ -329,11 +329,18 @@
    "status": "Injured Reserve",
    "team": "Montreal Canadiens"
   },
-  "602214:New Jersey Devils": {
-   "athlete": "Brenden Dillon",
-   "date": "2026-12-04T14:31Z",
-   "id": "602214",
-   "status": "Day-To-Day",
+  "602237:New Jersey Devils": {
+   "athlete": "Jesper Bratt",
+   "date": "2026-12-04T17:07Z",
+   "id": "602237",
+   "status": "Injured Reserve",
+   "team": "New Jersey Devils"
+  },
+  "602236:New Jersey Devils": {
+   "athlete": "Johnathan Kovacevic",
+   "date": "2026-12-04T17:06Z",
+   "id": "602236",
+   "status": "Injured Reserve",
    "team": "New Jersey Devils"
   },
   "602140:New Jersey Devils": {
@@ -343,24 +350,10 @@
    "status": "Out",
    "team": "New Jersey Devils"
   },
-  "602103:New Jersey Devils": {
-   "athlete": "Jesper Bratt",
-   "date": "2026-12-03T17:39Z",
-   "id": "602103",
-   "status": "Out",
-   "team": "New Jersey Devils"
-  },
   "600052:New Jersey Devils": {
    "athlete": "Anthony Mantha",
    "date": "2026-11-17T18:07Z",
    "id": "600052",
-   "status": "Injured Reserve",
-   "team": "New Jersey Devils"
-  },
-  "600044:New Jersey Devils": {
-   "athlete": "Johnathan Kovacevic",
-   "date": "2026-11-17T17:39Z",
-   "id": "600044",
    "status": "Injured Reserve",
    "team": "New Jersey Devils"
   },
@@ -391,6 +384,13 @@
    "id": "596510",
    "status": "Injured Reserve",
    "team": "New York Islanders"
+  },
+  "602239:New York Rangers": {
+   "athlete": "Adam Fox",
+   "date": "2026-12-04T17:11Z",
+   "id": "602239",
+   "status": "Day-To-Day",
+   "team": "New York Rangers"
   },
   "602220:New York Rangers": {
    "athlete": "Pavel Dorofeyev",
@@ -462,6 +462,13 @@
    "status": "Injured Reserve",
    "team": "Philadelphia Flyers"
   },
+  "602226:Pittsburgh Penguins": {
+   "athlete": "Elmer Soderblom",
+   "date": "2026-12-04T16:08Z",
+   "id": "602226",
+   "status": "Injured Reserve",
+   "team": "Pittsburgh Penguins"
+  },
   "602041:Pittsburgh Penguins": {
    "athlete": "Connor Dewar",
    "date": "2026-12-03T02:51Z",
@@ -480,13 +487,6 @@
    "athlete": "Nick Robertson",
    "date": "2026-11-20T16:08Z",
    "id": "600416",
-   "status": "Injured Reserve",
-   "team": "Pittsburgh Penguins"
-  },
-  "598232:Pittsburgh Penguins": {
-   "athlete": "Elmer Soderblom",
-   "date": "2026-11-02T15:52Z",
-   "id": "598232",
    "status": "Injured Reserve",
    "team": "Pittsburgh Penguins"
   },
@@ -543,13 +543,6 @@
    "athlete": "Philipp Grubauer",
    "date": "2026-11-28T17:09Z",
    "id": "601511",
-   "status": "Injured Reserve",
-   "team": "Seattle Kraken"
-  },
-  "600307:Seattle Kraken": {
-   "athlete": "Jake O'Brien",
-   "date": "2026-11-19T20:30Z",
-   "id": "600307",
    "status": "Injured Reserve",
    "team": "Seattle Kraken"
   },
