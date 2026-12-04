@@ -42,13 +42,6 @@
    "status": "Injured Reserve",
    "team": "Boston Bruins"
   },
-  "602105:Buffalo Sabres": {
-   "athlete": "Zach Benson",
-   "date": "2026-12-03T18:07Z",
-   "id": "602105",
-   "status": "Day-To-Day",
-   "team": "Buffalo Sabres"
-  },
   "601392:Buffalo Sabres": {
    "athlete": "Noah Ostlund",
    "date": "2026-11-28T04:27Z",
@@ -70,11 +63,11 @@
    "status": "Injured Reserve",
    "team": "Buffalo Sabres"
   },
-  "601974:Calgary Flames": {
+  "602131:Calgary Flames": {
    "athlete": "Brennan Othmann",
-   "date": "2026-12-02T14:12Z",
-   "id": "601974",
-   "status": "Day-To-Day",
+   "date": "2026-12-04T00:43Z",
+   "id": "602131",
+   "status": "Out",
    "team": "Calgary Flames"
   },
   "601863:Calgary Flames": {
@@ -131,13 +124,6 @@
    "date": "2026-12-03T17:35Z",
    "id": "602102",
    "status": "Out",
-   "team": "Colorado Avalanche"
-  },
-  "602101:Colorado Avalanche": {
-   "athlete": "Mackenzie Blackwood",
-   "date": "2026-12-03T17:29Z",
-   "id": "602101",
-   "status": "Day-To-Day",
    "team": "Colorado Avalanche"
   },
   "601866:Colorado Avalanche": {
@@ -203,6 +189,13 @@
    "status": "Injured Reserve",
    "team": "Dallas Stars"
   },
+  "602134:Detroit Red Wings": {
+   "athlete": "Simon Edvinsson",
+   "date": "2026-12-04T01:17Z",
+   "id": "602134",
+   "status": "Injured Reserve",
+   "team": "Detroit Red Wings"
+  },
   "602093:Detroit Red Wings": {
    "athlete": "William Wallinder",
    "date": "2026-12-03T16:48Z",
@@ -215,13 +208,6 @@
    "date": "2026-12-03T16:45Z",
    "id": "602091",
    "status": "Out",
-   "team": "Detroit Red Wings"
-  },
-  "601886:Detroit Red Wings": {
-   "athlete": "Simon Edvinsson",
-   "date": "2026-12-01T19:14Z",
-   "id": "601886",
-   "status": "Injured Reserve",
    "team": "Detroit Red Wings"
   },
   "600787:Detroit Red Wings": {
