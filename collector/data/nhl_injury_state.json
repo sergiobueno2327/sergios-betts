@@ -770,11 +770,11 @@
    "status": "Injured Reserve",
    "team": "Vancouver Canucks"
   },
-  "602213:Vegas Golden Knights": {
+  "602287:Vegas Golden Knights": {
    "athlete": "Mark Stone",
-   "date": "2026-12-04T14:31Z",
-   "id": "602213",
-   "status": "Day-To-Day",
+   "date": "2026-12-04T21:08Z",
+   "id": "602287",
+   "status": "Out",
    "team": "Vegas Golden Knights"
   },
   "601860:Washington Capitals": {
@@ -798,17 +798,17 @@
    "status": "Injured Reserve",
    "team": "Washington Capitals"
   },
+  "602288:Winnipeg Jets": {
+   "athlete": "Isak Rosen",
+   "date": "2026-12-04T21:12Z",
+   "id": "602288",
+   "status": "Injured Reserve",
+   "team": "Winnipeg Jets"
+  },
   "600284:Winnipeg Jets": {
    "athlete": "Dylan DeMelo",
    "date": "2026-11-19T16:39Z",
    "id": "600284",
-   "status": "Injured Reserve",
-   "team": "Winnipeg Jets"
-  },
-  "600022:Winnipeg Jets": {
-   "athlete": "Isak Rosen",
-   "date": "2026-11-17T15:15Z",
-   "id": "600022",
    "status": "Injured Reserve",
    "team": "Winnipeg Jets"
   },
