@@ -63,11 +63,11 @@
    "status": "Injured Reserve",
    "team": "Buffalo Sabres"
   },
-  "602131:Calgary Flames": {
+  "602223:Calgary Flames": {
    "athlete": "Brennan Othmann",
-   "date": "2026-12-04T00:43Z",
-   "id": "602131",
-   "status": "Out",
+   "date": "2026-12-04T14:31Z",
+   "id": "602223",
+   "status": "Day-To-Day",
    "team": "Calgary Flames"
   },
   "601863:Calgary Flames": {
@@ -84,18 +84,18 @@
    "status": "Injured Reserve",
    "team": "Calgary Flames"
   },
-  "602126:Carolina Hurricanes": {
-   "athlete": "Andrei Svechnikov",
-   "date": "2026-12-03T23:32Z",
-   "id": "602126",
-   "status": "Out",
+  "602216:Carolina Hurricanes": {
+   "athlete": "Nikolaj Ehlers",
+   "date": "2026-12-04T14:31Z",
+   "id": "602216",
+   "status": "Day-To-Day",
    "team": "Carolina Hurricanes"
   },
-  "602088:Carolina Hurricanes": {
-   "athlete": "Nikolaj Ehlers",
-   "date": "2026-12-03T16:34Z",
-   "id": "602088",
-   "status": "Out",
+  "602219:Carolina Hurricanes": {
+   "athlete": "Andrei Svechnikov",
+   "date": "2026-12-04T14:31Z",
+   "id": "602219",
+   "status": "Day-To-Day",
    "team": "Carolina Hurricanes"
   },
   "601311:Chicago Blackhawks": {
@@ -119,11 +119,11 @@
    "status": "Injured Reserve",
    "team": "Chicago Blackhawks"
   },
-  "602102:Colorado Avalanche": {
+  "602222:Colorado Avalanche": {
    "athlete": "Fedor Svechkov",
-   "date": "2026-12-03T17:35Z",
-   "id": "602102",
-   "status": "Out",
+   "date": "2026-12-04T14:31Z",
+   "id": "602222",
+   "status": "Day-To-Day",
    "team": "Colorado Avalanche"
   },
   "601866:Colorado Avalanche": {
@@ -154,11 +154,11 @@
    "status": "Injured Reserve",
    "team": "Colorado Avalanche"
   },
-  "602011:Columbus Blue Jackets": {
+  "602224:Columbus Blue Jackets": {
    "athlete": "Denton Mateychuk",
-   "date": "2026-12-02T17:40Z",
-   "id": "602011",
-   "status": "Out",
+   "date": "2026-12-04T14:31Z",
+   "id": "602224",
+   "status": "Day-To-Day",
    "team": "Columbus Blue Jackets"
   },
   "601999:Dallas Stars": {
@@ -189,25 +189,32 @@
    "status": "Injured Reserve",
    "team": "Dallas Stars"
   },
+  "602218:Detroit Red Wings": {
+   "athlete": "Mason Appleton",
+   "date": "2026-12-04T14:31Z",
+   "id": "602218",
+   "status": "Day-To-Day",
+   "team": "Detroit Red Wings"
+  },
+  "602221:Detroit Red Wings": {
+   "athlete": "William Wallinder",
+   "date": "2026-12-04T14:31Z",
+   "id": "602221",
+   "status": "Day-To-Day",
+   "team": "Detroit Red Wings"
+  },
+  "602135:Detroit Red Wings": {
+   "athlete": "Michael Rasmussen",
+   "date": "2026-12-04T02:02Z",
+   "id": "602135",
+   "status": "Day-To-Day",
+   "team": "Detroit Red Wings"
+  },
   "602134:Detroit Red Wings": {
    "athlete": "Simon Edvinsson",
    "date": "2026-12-04T01:17Z",
    "id": "602134",
    "status": "Injured Reserve",
-   "team": "Detroit Red Wings"
-  },
-  "602093:Detroit Red Wings": {
-   "athlete": "William Wallinder",
-   "date": "2026-12-03T16:48Z",
-   "id": "602093",
-   "status": "Out",
-   "team": "Detroit Red Wings"
-  },
-  "602091:Detroit Red Wings": {
-   "athlete": "Mason Appleton",
-   "date": "2026-12-03T16:45Z",
-   "id": "602091",
-   "status": "Out",
    "team": "Detroit Red Wings"
   },
   "600787:Detroit Red Wings": {
@@ -322,18 +329,25 @@
    "status": "Injured Reserve",
    "team": "Montreal Canadiens"
   },
+  "602214:New Jersey Devils": {
+   "athlete": "Brenden Dillon",
+   "date": "2026-12-04T14:31Z",
+   "id": "602214",
+   "status": "Day-To-Day",
+   "team": "New Jersey Devils"
+  },
+  "602140:New Jersey Devils": {
+   "athlete": "Amadeus Lombardi",
+   "date": "2026-12-04T03:02Z",
+   "id": "602140",
+   "status": "Out",
+   "team": "New Jersey Devils"
+  },
   "602103:New Jersey Devils": {
    "athlete": "Jesper Bratt",
    "date": "2026-12-03T17:39Z",
    "id": "602103",
    "status": "Out",
-   "team": "New Jersey Devils"
-  },
-  "601252:New Jersey Devils": {
-   "athlete": "Brenden Dillon",
-   "date": "2026-11-26T19:20Z",
-   "id": "601252",
-   "status": "Suspension",
    "team": "New Jersey Devils"
   },
   "600052:New Jersey Devils": {
@@ -350,6 +364,13 @@
    "status": "Injured Reserve",
    "team": "New Jersey Devils"
   },
+  "602225:New York Islanders": {
+   "athlete": "Ryan Pulock",
+   "date": "2026-12-04T14:51Z",
+   "id": "602225",
+   "status": "Out",
+   "team": "New York Islanders"
+  },
   "601734:New York Islanders": {
    "athlete": "Anthony Duclair",
    "date": "2026-11-30T00:38Z",
@@ -364,13 +385,6 @@
    "status": "Injured Reserve",
    "team": "New York Islanders"
   },
-  "600956:New York Islanders": {
-   "athlete": "Ryan Pulock",
-   "date": "2026-11-24T17:11Z",
-   "id": "600956",
-   "status": "Out",
-   "team": "New York Islanders"
-  },
   "596510:New York Islanders": {
    "athlete": "Alexander Romanov",
    "date": "2026-10-19T13:56Z",
@@ -378,11 +392,11 @@
    "status": "Injured Reserve",
    "team": "New York Islanders"
   },
-  "602127:New York Rangers": {
+  "602220:New York Rangers": {
    "athlete": "Pavel Dorofeyev",
-   "date": "2026-12-03T23:32Z",
-   "id": "602127",
-   "status": "Out",
+   "date": "2026-12-04T14:31Z",
+   "id": "602220",
+   "status": "Day-To-Day",
    "team": "New York Rangers"
   },
   "601255:New York Rangers": {
@@ -679,10 +693,10 @@
    "status": "Injured Reserve",
    "team": "Toronto Maple Leafs"
   },
-  "602080:Utah Mammoth": {
-   "athlete": "Daniil But",
-   "date": "2026-12-03T14:28Z",
-   "id": "602080",
+  "602217:Utah Mammoth": {
+   "athlete": "Kailer Yamamoto",
+   "date": "2026-12-04T14:31Z",
+   "id": "602217",
    "status": "Day-To-Day",
    "team": "Utah Mammoth"
   },
@@ -783,6 +797,13 @@
    "id": "594095",
    "status": "Injured Reserve",
    "team": "Vancouver Canucks"
+  },
+  "602213:Vegas Golden Knights": {
+   "athlete": "Mark Stone",
+   "date": "2026-12-04T14:31Z",
+   "id": "602213",
+   "status": "Day-To-Day",
+   "team": "Vegas Golden Knights"
   },
   "601860:Washington Capitals": {
    "athlete": "Rasmus Sandin",
