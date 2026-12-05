@@ -168,20 +168,6 @@
    "status": "Out",
    "team": "Detroit Red Wings"
   },
-  "602246:Detroit Red Wings": {
-   "athlete": "William Wallinder",
-   "date": "2026-12-04T17:22Z",
-   "id": "602246",
-   "status": "Day-To-Day",
-   "team": "Detroit Red Wings"
-  },
-  "602134:Detroit Red Wings": {
-   "athlete": "Simon Edvinsson",
-   "date": "2026-12-04T01:17Z",
-   "id": "602134",
-   "status": "Injured Reserve",
-   "team": "Detroit Red Wings"
-  },
   "600787:Detroit Red Wings": {
    "athlete": "Sam Montembeault",
    "date": "2026-11-23T02:02Z",
@@ -252,25 +238,11 @@
    "status": "Injured Reserve",
    "team": "Minnesota Wild"
   },
-  "601516:Minnesota Wild": {
-   "athlete": "Olli Maatta",
-   "date": "2026-11-28T17:38Z",
-   "id": "601516",
-   "status": "Injured Reserve",
-   "team": "Minnesota Wild"
-  },
   "602254:Montreal Canadiens": {
    "athlete": "Kaiden Guhle",
    "date": "2026-12-04T17:38Z",
    "id": "602254",
    "status": "Out",
-   "team": "Montreal Canadiens"
-  },
-  "602079:Montreal Canadiens": {
-   "athlete": "Zack Bolduc",
-   "date": "2026-12-03T14:28Z",
-   "id": "602079",
-   "status": "Day-To-Day",
    "team": "Montreal Canadiens"
   },
   "600938:Montreal Canadiens": {
@@ -299,13 +271,6 @@
    "date": "2026-12-04T17:06Z",
    "id": "602236",
    "status": "Injured Reserve",
-   "team": "New Jersey Devils"
-  },
-  "602140:New Jersey Devils": {
-   "athlete": "Amadeus Lombardi",
-   "date": "2026-12-04T03:02Z",
-   "id": "602140",
-   "status": "Out",
    "team": "New Jersey Devils"
   },
   "600052:New Jersey Devils": {
@@ -347,13 +312,6 @@
    "athlete": "Adam Fox",
    "date": "2026-12-04T17:11Z",
    "id": "602239",
-   "status": "Day-To-Day",
-   "team": "New York Rangers"
-  },
-  "602220:New York Rangers": {
-   "athlete": "Pavel Dorofeyev",
-   "date": "2026-12-04T14:31Z",
-   "id": "602220",
    "status": "Day-To-Day",
    "team": "New York Rangers"
   },
@@ -825,6 +783,48 @@
    "id": "602381",
    "status": "Day-To-Day",
    "team": "Toronto Maple Leafs"
+  },
+  "602391:Detroit Red Wings": {
+   "athlete": "William Wallinder",
+   "date": "2026-12-05T18:01Z",
+   "id": "602391",
+   "status": "Out",
+   "team": "Detroit Red Wings"
+  },
+  "602390:Detroit Red Wings": {
+   "athlete": "Simon Edvinsson",
+   "date": "2026-12-05T17:56Z",
+   "id": "602390",
+   "status": "Injured Reserve",
+   "team": "Detroit Red Wings"
+  },
+  "602389:Minnesota Wild": {
+   "athlete": "Olli Maatta",
+   "date": "2026-12-05T17:50Z",
+   "id": "602389",
+   "status": "Injured Reserve",
+   "team": "Minnesota Wild"
+  },
+  "602388:Montreal Canadiens": {
+   "athlete": "Zack Bolduc",
+   "date": "2026-12-05T17:46Z",
+   "id": "602388",
+   "status": "Out",
+   "team": "Montreal Canadiens"
+  },
+  "602402:New Jersey Devils": {
+   "athlete": "Amadeus Lombardi",
+   "date": "2026-12-05T19:20Z",
+   "id": "602402",
+   "status": "Out",
+   "team": "New Jersey Devils"
+  },
+  "602397:New York Rangers": {
+   "athlete": "Pavel Dorofeyev",
+   "date": "2026-12-05T18:27Z",
+   "id": "602397",
+   "status": "Injured Reserve",
+   "team": "New York Rangers"
   }
  }
 }
