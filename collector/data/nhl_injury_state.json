@@ -14,13 +14,6 @@
    "status": "Injured Reserve",
    "team": "Boston Bruins"
   },
-  "602297:Buffalo Sabres": {
-   "athlete": "Mattias Samuelsson",
-   "date": "2026-12-05T01:34Z",
-   "id": "602297",
-   "status": "Out",
-   "team": "Buffalo Sabres"
-  },
   "601392:Buffalo Sabres": {
    "athlete": "Noah Ostlund",
    "date": "2026-11-28T04:27Z",
@@ -105,25 +98,11 @@
    "status": "Injured Reserve",
    "team": "Chicago Blackhawks"
   },
-  "602222:Colorado Avalanche": {
-   "athlete": "Fedor Svechkov",
-   "date": "2026-12-04T14:31Z",
-   "id": "602222",
-   "status": "Day-To-Day",
-   "team": "Colorado Avalanche"
-  },
   "601866:Colorado Avalanche": {
    "athlete": "Zachary L'Heureux",
    "date": "2026-12-01T17:38Z",
    "id": "601866",
    "status": "Injured Reserve",
-   "team": "Colorado Avalanche"
-  },
-  "601848:Colorado Avalanche": {
-   "athlete": "Martin Necas",
-   "date": "2026-12-01T15:36Z",
-   "id": "601848",
-   "status": "Out",
    "team": "Colorado Avalanche"
   },
   "601535:Colorado Avalanche": {
@@ -364,20 +343,6 @@
    "status": "Injured Reserve",
    "team": "New York Islanders"
   },
-  "602397:New York Rangers": {
-   "athlete": "Pavel Dorofeyev",
-   "date": "2026-12-05T18:27Z",
-   "id": "602397",
-   "status": "Injured Reserve",
-   "team": "New York Rangers"
-  },
-  "602239:New York Rangers": {
-   "athlete": "Adam Fox",
-   "date": "2026-12-04T17:11Z",
-   "id": "602239",
-   "status": "Day-To-Day",
-   "team": "New York Rangers"
-  },
   "601255:New York Rangers": {
    "athlete": "Gabe Perreault",
    "date": "2026-11-26T19:38Z",
@@ -609,13 +574,6 @@
    "status": "Injured Reserve",
    "team": "Tampa Bay Lightning"
   },
-  "602381:Toronto Maple Leafs": {
-   "athlete": "Gavin McKenna",
-   "date": "2026-12-05T17:13Z",
-   "id": "602381",
-   "status": "Day-To-Day",
-   "team": "Toronto Maple Leafs"
-  },
   "601762:Toronto Maple Leafs": {
    "athlete": "Chris Tanev",
    "date": "2026-11-30T16:35Z",
@@ -818,6 +776,69 @@
    "id": "597009",
    "status": "Injured Reserve",
    "team": "Winnipeg Jets"
+  },
+  "602422:Buffalo Sabres": {
+   "athlete": "Mattias Samuelsson",
+   "date": "2026-12-05T22:30Z",
+   "id": "602422",
+   "status": "Injured Reserve",
+   "team": "Buffalo Sabres"
+  },
+  "602431:Colorado Avalanche": {
+   "athlete": "Fedor Svechkov",
+   "date": "2026-12-05T23:39Z",
+   "id": "602431",
+   "status": "Out",
+   "team": "Colorado Avalanche"
+  },
+  "602415:Colorado Avalanche": {
+   "athlete": "Mackenzie Blackwood",
+   "date": "2026-12-05T22:05Z",
+   "id": "602415",
+   "status": "Out",
+   "team": "Colorado Avalanche"
+  },
+  "602428:New Jersey Devils": {
+   "athlete": "Brett Pesce",
+   "date": "2026-12-05T23:25Z",
+   "id": "602428",
+   "status": "Day-To-Day",
+   "team": "New Jersey Devils"
+  },
+  "602430:New York Rangers": {
+   "athlete": "Adam Fox",
+   "date": "2026-12-05T23:32Z",
+   "id": "602430",
+   "status": "Out",
+   "team": "New York Rangers"
+  },
+  "602412:New York Rangers": {
+   "athlete": "Pavel Dorofeyev",
+   "date": "2026-12-05T21:53Z",
+   "id": "602412",
+   "status": "Injured Reserve",
+   "team": "New York Rangers"
+  },
+  "602420:Philadelphia Flyers": {
+   "athlete": "Dan Vladar",
+   "date": "2026-12-05T22:20Z",
+   "id": "602420",
+   "status": "Injured Reserve",
+   "team": "Philadelphia Flyers"
+  },
+  "602432:Toronto Maple Leafs": {
+   "athlete": "Gavin McKenna",
+   "date": "2026-12-05T23:42Z",
+   "id": "602432",
+   "status": "Out",
+   "team": "Toronto Maple Leafs"
+  },
+  "602429:Vegas Golden Knights": {
+   "athlete": "Nic Dowd",
+   "date": "2026-12-05T23:32Z",
+   "id": "602429",
+   "status": "Out",
+   "team": "Vegas Golden Knights"
   }
  }
 }
