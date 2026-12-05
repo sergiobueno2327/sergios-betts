@@ -35,6 +35,13 @@
    "status": "Injured Reserve",
    "team": "Boston Bruins"
   },
+  "602297:Buffalo Sabres": {
+   "athlete": "Mattias Samuelsson",
+   "date": "2026-12-05T01:34Z",
+   "id": "602297",
+   "status": "Out",
+   "team": "Buffalo Sabres"
+  },
   "601392:Buffalo Sabres": {
    "athlete": "Noah Ostlund",
    "date": "2026-11-28T04:27Z",
@@ -531,6 +538,13 @@
    "id": "597280",
    "status": "Injured Reserve",
    "team": "Seattle Kraken"
+  },
+  "602293:St. Louis Blues": {
+   "athlete": "Pavel Buchnevich",
+   "date": "2026-12-04T23:50Z",
+   "id": "602293",
+   "status": "Out",
+   "team": "St. Louis Blues"
   },
   "595648:St. Louis Blues": {
    "athlete": "Torey Krug",
