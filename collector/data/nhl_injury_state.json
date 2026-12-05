@@ -1,9 +1,9 @@
 {
  "entries": {
-  "601978:Anaheim Ducks": {
+  "602362:Anaheim Ducks": {
    "athlete": "Roger McQueen",
-   "date": "2026-12-02T14:12Z",
-   "id": "601978",
+   "date": "2026-12-05T15:31Z",
+   "id": "602362",
    "status": "Day-To-Day",
    "team": "Anaheim Ducks"
   },
@@ -98,6 +98,13 @@
    "status": "Day-To-Day",
    "team": "Carolina Hurricanes"
   },
+  "602309:Chicago Blackhawks": {
+   "athlete": "Kevin Korchinski",
+   "date": "2026-12-05T04:05Z",
+   "id": "602309",
+   "status": "Out",
+   "team": "Chicago Blackhawks"
+  },
   "601311:Chicago Blackhawks": {
    "athlete": "Patrick Kane",
    "date": "2026-11-27T18:55Z",
@@ -189,6 +196,13 @@
    "status": "Injured Reserve",
    "team": "Dallas Stars"
   },
+  "602305:Detroit Red Wings": {
+   "athlete": "Mason Appleton",
+   "date": "2026-12-05T03:26Z",
+   "id": "602305",
+   "status": "Injured Reserve",
+   "team": "Detroit Red Wings"
+  },
   "602250:Detroit Red Wings": {
    "athlete": "Michael Rasmussen",
    "date": "2026-12-04T17:29Z",
@@ -200,13 +214,6 @@
    "athlete": "William Wallinder",
    "date": "2026-12-04T17:22Z",
    "id": "602246",
-   "status": "Day-To-Day",
-   "team": "Detroit Red Wings"
-  },
-  "602218:Detroit Red Wings": {
-   "athlete": "Mason Appleton",
-   "date": "2026-12-04T14:31Z",
-   "id": "602218",
    "status": "Day-To-Day",
    "team": "Detroit Red Wings"
   },
@@ -539,11 +546,11 @@
    "status": "Injured Reserve",
    "team": "Seattle Kraken"
   },
-  "602293:St. Louis Blues": {
+  "602361:St. Louis Blues": {
    "athlete": "Pavel Buchnevich",
-   "date": "2026-12-04T23:50Z",
-   "id": "602293",
-   "status": "Out",
+   "date": "2026-12-05T15:31Z",
+   "id": "602361",
+   "status": "Day-To-Day",
    "team": "St. Louis Blues"
   },
   "595648:St. Louis Blues": {
@@ -747,13 +754,6 @@
    "date": "2026-12-03T18:29Z",
    "id": "602107",
    "status": "Injured Reserve",
-   "team": "Vancouver Canucks"
-  },
-  "601975:Vancouver Canucks": {
-   "athlete": "Elias N. Pettersson",
-   "date": "2026-12-02T14:12Z",
-   "id": "601975",
-   "status": "Day-To-Day",
    "team": "Vancouver Canucks"
   },
   "600514:Vancouver Canucks": {
