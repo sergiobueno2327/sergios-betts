@@ -826,19 +826,40 @@
    "status": "Injured Reserve",
    "team": "Philadelphia Flyers"
   },
-  "602432:Toronto Maple Leafs": {
-   "athlete": "Gavin McKenna",
-   "date": "2026-12-05T23:42Z",
-   "id": "602432",
-   "status": "Out",
-   "team": "Toronto Maple Leafs"
-  },
   "602429:Vegas Golden Knights": {
    "athlete": "Nic Dowd",
    "date": "2026-12-05T23:32Z",
    "id": "602429",
    "status": "Out",
    "team": "Vegas Golden Knights"
+  },
+  "602439:Minnesota Wild": {
+   "athlete": "Yakov Trenin",
+   "date": "2026-12-06T00:32Z",
+   "id": "602439",
+   "status": "Out",
+   "team": "Minnesota Wild"
+  },
+  "602446:Ottawa Senators": {
+   "athlete": "Warren Foegele",
+   "date": "2026-12-06T01:19Z",
+   "id": "602446",
+   "status": "Day-To-Day",
+   "team": "Ottawa Senators"
+  },
+  "602454:Tampa Bay Lightning": {
+   "athlete": "Emil Lilleberg",
+   "date": "2026-12-06T01:44Z",
+   "id": "602454",
+   "status": "Day-To-Day",
+   "team": "Tampa Bay Lightning"
+  },
+  "602435:Toronto Maple Leafs": {
+   "athlete": "Gavin McKenna",
+   "date": "2026-12-05T23:44Z",
+   "id": "602435",
+   "status": "Out",
+   "team": "Toronto Maple Leafs"
   }
  }
 }
