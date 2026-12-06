@@ -182,13 +182,6 @@
    "status": "Day-To-Day",
    "team": "Detroit Red Wings"
   },
-  "602390:Detroit Red Wings": {
-   "athlete": "Simon Edvinsson",
-   "date": "2026-12-05T17:56Z",
-   "id": "602390",
-   "status": "Injured Reserve",
-   "team": "Detroit Red Wings"
-  },
   "602305:Detroit Red Wings": {
    "athlete": "Mason Appleton",
    "date": "2026-12-05T03:26Z",
@@ -426,13 +419,6 @@
    "id": "594156",
    "status": "Injured Reserve",
    "team": "New York Rangers"
-  },
-  "602465:Ottawa Senators": {
-   "athlete": "Warren Foegele",
-   "date": "2026-12-06T03:14Z",
-   "id": "602465",
-   "status": "Out",
-   "team": "Ottawa Senators"
   },
   "602012:Ottawa Senators": {
    "athlete": "William Eklund",
@@ -888,6 +874,20 @@
    "id": "602593",
    "status": "Out",
    "team": "St. Louis Blues"
+  },
+  "602599:Montreal Canadiens": {
+   "athlete": "Ivan Demidov",
+   "date": "2026-12-06T23:33Z",
+   "id": "602599",
+   "status": "Out",
+   "team": "Montreal Canadiens"
+  },
+  "602595:Ottawa Senators": {
+   "athlete": "Warren Foegele",
+   "date": "2026-12-06T22:16Z",
+   "id": "602595",
+   "status": "Out",
+   "team": "Ottawa Senators"
   }
  }
 }
