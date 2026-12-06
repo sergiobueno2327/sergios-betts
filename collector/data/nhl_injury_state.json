@@ -1,12 +1,5 @@
 {
  "entries": {
-  "601874:Anaheim Ducks": {
-   "athlete": "A.J. Greer",
-   "date": "2026-12-01T18:15Z",
-   "id": "601874",
-   "status": "Injured Reserve",
-   "team": "Anaheim Ducks"
-  },
   "601890:Boston Bruins": {
    "athlete": "Elias Lindholm",
    "date": "2026-12-01T19:48Z",
@@ -238,13 +231,6 @@
    "status": "Injured Reserve",
    "team": "Edmonton Oilers"
   },
-  "594178:Edmonton Oilers": {
-   "athlete": "Mattias Janmark",
-   "date": "2026-09-29T17:52Z",
-   "id": "594178",
-   "status": "Injured Reserve",
-   "team": "Edmonton Oilers"
-  },
   "601542:Florida Panthers": {
    "athlete": "Garnet Hathaway",
    "date": "2026-11-28T21:05Z",
@@ -314,13 +300,6 @@
    "id": "599873",
    "status": "Injured Reserve",
    "team": "Montreal Canadiens"
-  },
-  "602547:Nashville Predators": {
-   "athlete": "Nino Niederreiter",
-   "date": "2026-12-06T13:46Z",
-   "id": "602547",
-   "status": "Day-To-Day",
-   "team": "Nashville Predators"
   },
   "602428:New Jersey Devils": {
    "athlete": "Brett Pesce",
@@ -559,13 +538,6 @@
    "id": "597280",
    "status": "Injured Reserve",
    "team": "Seattle Kraken"
-  },
-  "602361:St. Louis Blues": {
-   "athlete": "Pavel Buchnevich",
-   "date": "2026-12-05T15:31Z",
-   "id": "602361",
-   "status": "Day-To-Day",
-   "team": "St. Louis Blues"
   },
   "595648:St. Louis Blues": {
    "athlete": "Torey Krug",
@@ -888,6 +860,34 @@
    "id": "602581",
    "status": "Out",
    "team": "Pittsburgh Penguins"
+  },
+  "602591:Edmonton Oilers": {
+   "athlete": "Mattias Janmark",
+   "date": "2026-12-06T20:47Z",
+   "id": "602591",
+   "status": "Injured Reserve",
+   "team": "Edmonton Oilers"
+  },
+  "602594:Nashville Predators": {
+   "athlete": "Nino Niederreiter",
+   "date": "2026-12-06T21:18Z",
+   "id": "602594",
+   "status": "Out",
+   "team": "Nashville Predators"
+  },
+  "602589:San Jose Sharks": {
+   "athlete": "Mason Marchment",
+   "date": "2026-12-06T20:00Z",
+   "id": "602589",
+   "status": "Out",
+   "team": "San Jose Sharks"
+  },
+  "602593:St. Louis Blues": {
+   "athlete": "Pavel Buchnevich",
+   "date": "2026-12-06T20:56Z",
+   "id": "602593",
+   "status": "Out",
+   "team": "St. Louis Blues"
   }
  }
 }
