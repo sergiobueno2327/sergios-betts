@@ -874,6 +874,20 @@
    "id": "597009",
    "status": "Injured Reserve",
    "team": "Winnipeg Jets"
+  },
+  "602576:New York Islanders": {
+   "athlete": "Logan Stanley",
+   "date": "2026-12-06T17:45Z",
+   "id": "602576",
+   "status": "Day-To-Day",
+   "team": "New York Islanders"
+  },
+  "602581:Pittsburgh Penguins": {
+   "athlete": "Hendrix Lapierre",
+   "date": "2026-12-06T18:14Z",
+   "id": "602581",
+   "status": "Out",
+   "team": "Pittsburgh Penguins"
   }
  }
 }
