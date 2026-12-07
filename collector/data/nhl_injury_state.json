@@ -427,13 +427,6 @@
    "status": "Injured Reserve",
    "team": "Utah Mammoth"
   },
-  "601860:Washington Capitals": {
-   "athlete": "Rasmus Sandin",
-   "date": "2026-12-01T16:33Z",
-   "id": "601860",
-   "status": "Injured Reserve",
-   "team": "Washington Capitals"
-  },
   "601863:Calgary Flames": {
    "athlete": "Jonathan Huberdeau",
    "date": "2026-12-01T16:59Z",
@@ -672,40 +665,12 @@
    "status": "Day-To-Day",
    "team": "Buffalo Sabres"
   },
-  "602667:Montreal Canadiens": {
-   "athlete": "Ivan Demidov",
-   "date": "2026-12-07T14:11Z",
-   "id": "602667",
-   "status": "Day-To-Day",
-   "team": "Montreal Canadiens"
-  },
-  "602665:Montreal Canadiens": {
-   "athlete": "Kaiden Guhle",
-   "date": "2026-12-07T14:11Z",
-   "id": "602665",
-   "status": "Day-To-Day",
-   "team": "Montreal Canadiens"
-  },
   "602661:Nashville Predators": {
    "athlete": "Nino Niederreiter",
    "date": "2026-12-07T14:11Z",
    "id": "602661",
    "status": "Day-To-Day",
    "team": "Nashville Predators"
-  },
-  "602664:Pittsburgh Penguins": {
-   "athlete": "Hendrix Lapierre",
-   "date": "2026-12-07T14:11Z",
-   "id": "602664",
-   "status": "Day-To-Day",
-   "team": "Pittsburgh Penguins"
-  },
-  "602663:San Jose Sharks": {
-   "athlete": "Mason Marchment",
-   "date": "2026-12-07T14:11Z",
-   "id": "602663",
-   "status": "Day-To-Day",
-   "team": "San Jose Sharks"
   },
   "602662:St. Louis Blues": {
    "athlete": "Pavel Buchnevich",
@@ -714,12 +679,40 @@
    "status": "Day-To-Day",
    "team": "St. Louis Blues"
   },
-  "602689:Chicago Blackhawks": {
-   "athlete": "Patrick Kane",
-   "date": "2026-12-07T17:37Z",
-   "id": "602689",
+  "602663:San Jose Sharks": {
+   "athlete": "Mason Marchment",
+   "date": "2026-12-07T14:11Z",
+   "id": "602663",
+   "status": "Day-To-Day",
+   "team": "San Jose Sharks"
+  },
+  "602664:Pittsburgh Penguins": {
+   "athlete": "Hendrix Lapierre",
+   "date": "2026-12-07T14:11Z",
+   "id": "602664",
+   "status": "Day-To-Day",
+   "team": "Pittsburgh Penguins"
+  },
+  "602665:Montreal Canadiens": {
+   "athlete": "Kaiden Guhle",
+   "date": "2026-12-07T14:11Z",
+   "id": "602665",
+   "status": "Day-To-Day",
+   "team": "Montreal Canadiens"
+  },
+  "602667:Montreal Canadiens": {
+   "athlete": "Ivan Demidov",
+   "date": "2026-12-07T14:11Z",
+   "id": "602667",
+   "status": "Day-To-Day",
+   "team": "Montreal Canadiens"
+  },
+  "602668:Tampa Bay Lightning": {
+   "athlete": "Emil Lilleberg",
+   "date": "2026-12-07T15:54Z",
+   "id": "602668",
    "status": "Injured Reserve",
-   "team": "Chicago Blackhawks"
+   "team": "Tampa Bay Lightning"
   },
   "602672:Chicago Blackhawks": {
    "athlete": "Kevin Korchinski",
@@ -728,26 +721,12 @@
    "status": "Out",
    "team": "Chicago Blackhawks"
   },
-  "602690:Colorado Avalanche": {
-   "athlete": "Fedor Svechkov",
-   "date": "2026-12-07T17:39Z",
-   "id": "602690",
+  "602675:Tampa Bay Lightning": {
+   "athlete": "Nikita Kucherov",
+   "date": "2026-12-07T16:37Z",
+   "id": "602675",
    "status": "Out",
-   "team": "Colorado Avalanche"
-  },
-  "602686:Detroit Red Wings": {
-   "athlete": "Michael Rasmussen",
-   "date": "2026-12-07T17:30Z",
-   "id": "602686",
-   "status": "Out",
-   "team": "Detroit Red Wings"
-  },
-  "602687:Florida Panthers": {
-   "athlete": "Garnet Hathaway",
-   "date": "2026-12-07T17:30Z",
-   "id": "602687",
-   "status": "Out",
-   "team": "Florida Panthers"
+   "team": "Tampa Bay Lightning"
   },
   "602676:New Jersey Devils": {
    "athlete": "Brett Pesce",
@@ -755,20 +734,6 @@
    "id": "602676",
    "status": "Out",
    "team": "New Jersey Devils"
-  },
-  "602680:New York Islanders": {
-   "athlete": "Logan Stanley",
-   "date": "2026-12-07T16:53Z",
-   "id": "602680",
-   "status": "Out",
-   "team": "New York Islanders"
-  },
-  "602679:Philadelphia Flyers": {
-   "athlete": "Dan Vladar",
-   "date": "2026-12-07T16:44Z",
-   "id": "602679",
-   "status": "Injured Reserve",
-   "team": "Philadelphia Flyers"
   },
   "602677:Tampa Bay Lightning": {
    "athlete": "Anthony Cirelli",
@@ -784,33 +749,61 @@
    "status": "Out",
    "team": "Tampa Bay Lightning"
   },
-  "602675:Tampa Bay Lightning": {
-   "athlete": "Nikita Kucherov",
-   "date": "2026-12-07T16:37Z",
-   "id": "602675",
+  "602679:Philadelphia Flyers": {
+   "athlete": "Dan Vladar",
+   "date": "2026-12-07T16:44Z",
+   "id": "602679",
+   "status": "Injured Reserve",
+   "team": "Philadelphia Flyers"
+  },
+  "602680:New York Islanders": {
+   "athlete": "Logan Stanley",
+   "date": "2026-12-07T16:53Z",
+   "id": "602680",
    "status": "Out",
-   "team": "Tampa Bay Lightning"
+   "team": "New York Islanders"
   },
-  "602668:Tampa Bay Lightning": {
-   "athlete": "Emil Lilleberg",
-   "date": "2026-12-07T15:54Z",
-   "id": "602668",
+  "602686:Detroit Red Wings": {
+   "athlete": "Michael Rasmussen",
+   "date": "2026-12-07T17:30Z",
+   "id": "602686",
+   "status": "Out",
+   "team": "Detroit Red Wings"
+  },
+  "602687:Florida Panthers": {
+   "athlete": "Garnet Hathaway",
+   "date": "2026-12-07T17:30Z",
+   "id": "602687",
+   "status": "Out",
+   "team": "Florida Panthers"
+  },
+  "602689:Chicago Blackhawks": {
+   "athlete": "Patrick Kane",
+   "date": "2026-12-07T17:37Z",
+   "id": "602689",
    "status": "Injured Reserve",
-   "team": "Tampa Bay Lightning"
-  },
-  "602716:Calgary Flames": {
-   "athlete": "Brennan Othmann",
-   "date": "2026-12-07T19:33Z",
-   "id": "602716",
-   "status": "Injured Reserve",
-   "team": "Calgary Flames"
-  },
-  "602698:Chicago Blackhawks": {
-   "athlete": "Ryan Greene",
-   "date": "2026-12-07T18:27Z",
-   "id": "602698",
-   "status": "Day-To-Day",
    "team": "Chicago Blackhawks"
+  },
+  "602690:Colorado Avalanche": {
+   "athlete": "Fedor Svechkov",
+   "date": "2026-12-07T17:39Z",
+   "id": "602690",
+   "status": "Out",
+   "team": "Colorado Avalanche"
+  },
+  "602692:St. Louis Blues": {
+   "athlete": "Dillon Dube",
+   "date": "2026-12-07T18:05Z",
+   "id": "602692",
+   "status": "Injured Reserve",
+   "team": "St. Louis Blues"
+  },
+  "602693:St. Louis Blues": {
+   "athlete": "Tyler Tucker",
+   "date": "2026-12-07T18:08Z",
+   "id": "602693",
+   "status": "Injured Reserve",
+   "team": "St. Louis Blues"
   },
   "602696:Chicago Blackhawks": {
    "athlete": "Bowen Byram",
@@ -819,10 +812,17 @@
    "status": "Injured Reserve",
    "team": "Chicago Blackhawks"
   },
-  "602702:Dallas Stars": {
-   "athlete": "Radek Faksa",
-   "date": "2026-12-07T18:34Z",
-   "id": "602702",
+  "602698:Chicago Blackhawks": {
+   "athlete": "Ryan Greene",
+   "date": "2026-12-07T18:27Z",
+   "id": "602698",
+   "status": "Day-To-Day",
+   "team": "Chicago Blackhawks"
+  },
+  "602700:Dallas Stars": {
+   "athlete": "Lian Bichsel",
+   "date": "2026-12-07T18:32Z",
+   "id": "602700",
    "status": "Injured Reserve",
    "team": "Dallas Stars"
   },
@@ -833,31 +833,24 @@
    "status": "Injured Reserve",
    "team": "Dallas Stars"
   },
-  "602700:Dallas Stars": {
-   "athlete": "Lian Bichsel",
-   "date": "2026-12-07T18:32Z",
-   "id": "602700",
+  "602702:Dallas Stars": {
+   "athlete": "Radek Faksa",
+   "date": "2026-12-07T18:34Z",
+   "id": "602702",
    "status": "Injured Reserve",
    "team": "Dallas Stars"
   },
-  "602693:St. Louis Blues": {
-   "athlete": "Tyler Tucker",
-   "date": "2026-12-07T18:08Z",
-   "id": "602693",
+  "602703:Vancouver Canucks": {
+   "athlete": "Zeev Buium",
+   "date": "2026-12-07T18:39Z",
+   "id": "602703",
    "status": "Injured Reserve",
-   "team": "St. Louis Blues"
+   "team": "Vancouver Canucks"
   },
-  "602692:St. Louis Blues": {
-   "athlete": "Dillon Dube",
-   "date": "2026-12-07T18:05Z",
-   "id": "602692",
-   "status": "Injured Reserve",
-   "team": "St. Louis Blues"
-  },
-  "602710:Vancouver Canucks": {
-   "athlete": "Elias Pettersson",
-   "date": "2026-12-07T18:50Z",
-   "id": "602710",
+  "602704:Vancouver Canucks": {
+   "athlete": "Brendan Gallagher",
+   "date": "2026-12-07T18:39Z",
+   "id": "602704",
    "status": "Injured Reserve",
    "team": "Vancouver Canucks"
   },
@@ -868,19 +861,19 @@
    "status": "Out",
    "team": "Vancouver Canucks"
   },
-  "602704:Vancouver Canucks": {
-   "athlete": "Brendan Gallagher",
-   "date": "2026-12-07T18:39Z",
-   "id": "602704",
+  "602710:Vancouver Canucks": {
+   "athlete": "Elias Pettersson",
+   "date": "2026-12-07T18:50Z",
+   "id": "602710",
    "status": "Injured Reserve",
    "team": "Vancouver Canucks"
   },
-  "602703:Vancouver Canucks": {
-   "athlete": "Zeev Buium",
-   "date": "2026-12-07T18:39Z",
-   "id": "602703",
+  "602716:Calgary Flames": {
+   "athlete": "Brennan Othmann",
+   "date": "2026-12-07T19:33Z",
+   "id": "602716",
    "status": "Injured Reserve",
-   "team": "Vancouver Canucks"
+   "team": "Calgary Flames"
   }
  }
 }
