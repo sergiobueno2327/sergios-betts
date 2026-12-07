@@ -679,13 +679,6 @@
    "status": "Day-To-Day",
    "team": "New Jersey Devils"
   },
-  "602464:Tampa Bay Lightning": {
-   "athlete": "Emil Lilleberg",
-   "date": "2026-12-06T03:11Z",
-   "id": "602464",
-   "status": "Out",
-   "team": "Tampa Bay Lightning"
-  },
   "602548:Vegas Golden Knights": {
    "athlete": "Mark Stone",
    "date": "2026-12-06T13:46Z",
@@ -805,26 +798,12 @@
    "status": "Day-To-Day",
    "team": "Toronto Maple Leafs"
   },
-  "602567:Montreal Canadiens": {
-   "athlete": "Kaiden Guhle",
-   "date": "2026-12-06T16:21Z",
-   "id": "602567",
-   "status": "Out",
-   "team": "Montreal Canadiens"
-  },
   "602573:New York Islanders": {
    "athlete": "Ryan Pulock",
    "date": "2026-12-06T16:59Z",
    "id": "602573",
    "status": "Out",
    "team": "New York Islanders"
-  },
-  "602574:Chicago Blackhawks": {
-   "athlete": "Ryan Greene",
-   "date": "2026-12-06T17:02Z",
-   "id": "602574",
-   "status": "Out",
-   "team": "Chicago Blackhawks"
   },
   "602576:New York Islanders": {
    "athlete": "Logan Stanley",
@@ -833,40 +812,12 @@
    "status": "Day-To-Day",
    "team": "New York Islanders"
   },
-  "602581:Pittsburgh Penguins": {
-   "athlete": "Hendrix Lapierre",
-   "date": "2026-12-06T18:14Z",
-   "id": "602581",
-   "status": "Out",
-   "team": "Pittsburgh Penguins"
-  },
-  "602589:San Jose Sharks": {
-   "athlete": "Mason Marchment",
-   "date": "2026-12-06T20:00Z",
-   "id": "602589",
-   "status": "Out",
-   "team": "San Jose Sharks"
-  },
   "602591:Edmonton Oilers": {
    "athlete": "Mattias Janmark",
    "date": "2026-12-06T20:47Z",
    "id": "602591",
    "status": "Injured Reserve",
    "team": "Edmonton Oilers"
-  },
-  "602593:St. Louis Blues": {
-   "athlete": "Pavel Buchnevich",
-   "date": "2026-12-06T20:56Z",
-   "id": "602593",
-   "status": "Out",
-   "team": "St. Louis Blues"
-  },
-  "602594:Nashville Predators": {
-   "athlete": "Nino Niederreiter",
-   "date": "2026-12-06T21:18Z",
-   "id": "602594",
-   "status": "Out",
-   "team": "Nashville Predators"
   },
   "602595:Ottawa Senators": {
    "athlete": "Warren Foegele",
@@ -882,12 +833,75 @@
    "status": "Out",
    "team": "Montreal Canadiens"
   },
-  "602604:Montreal Canadiens": {
+  "602620:Anaheim Ducks": {
+   "athlete": "Tim Washe",
+   "date": "2026-12-07T03:56Z",
+   "id": "602620",
+   "status": "Day-To-Day",
+   "team": "Anaheim Ducks"
+  },
+  "602621:Buffalo Sabres": {
+   "athlete": "Josh Norris",
+   "date": "2026-12-07T04:06Z",
+   "id": "602621",
+   "status": "Day-To-Day",
+   "team": "Buffalo Sabres"
+  },
+  "602666:Chicago Blackhawks": {
+   "athlete": "Ryan Greene",
+   "date": "2026-12-07T14:11Z",
+   "id": "602666",
+   "status": "Day-To-Day",
+   "team": "Chicago Blackhawks"
+  },
+  "602667:Montreal Canadiens": {
    "athlete": "Ivan Demidov",
-   "date": "2026-12-07T00:11Z",
-   "id": "602604",
-   "status": "Out",
+   "date": "2026-12-07T14:11Z",
+   "id": "602667",
+   "status": "Day-To-Day",
    "team": "Montreal Canadiens"
+  },
+  "602665:Montreal Canadiens": {
+   "athlete": "Kaiden Guhle",
+   "date": "2026-12-07T14:11Z",
+   "id": "602665",
+   "status": "Day-To-Day",
+   "team": "Montreal Canadiens"
+  },
+  "602661:Nashville Predators": {
+   "athlete": "Nino Niederreiter",
+   "date": "2026-12-07T14:11Z",
+   "id": "602661",
+   "status": "Day-To-Day",
+   "team": "Nashville Predators"
+  },
+  "602664:Pittsburgh Penguins": {
+   "athlete": "Hendrix Lapierre",
+   "date": "2026-12-07T14:11Z",
+   "id": "602664",
+   "status": "Day-To-Day",
+   "team": "Pittsburgh Penguins"
+  },
+  "602663:San Jose Sharks": {
+   "athlete": "Mason Marchment",
+   "date": "2026-12-07T14:11Z",
+   "id": "602663",
+   "status": "Day-To-Day",
+   "team": "San Jose Sharks"
+  },
+  "602662:St. Louis Blues": {
+   "athlete": "Pavel Buchnevich",
+   "date": "2026-12-07T14:11Z",
+   "id": "602662",
+   "status": "Day-To-Day",
+   "team": "St. Louis Blues"
+  },
+  "602663:Tampa Bay Lightning": {
+   "athlete": "Emil Lilleberg",
+   "date": "2026-12-07T15:36Z",
+   "id": "602663",
+   "status": "Out",
+   "team": "Tampa Bay Lightning"
   }
  }
 }
