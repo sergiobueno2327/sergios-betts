@@ -119,11 +119,11 @@
    "status": "Injured Reserve",
    "team": "Chicago Blackhawks"
   },
-  "602690:Colorado Avalanche": {
+  "602736:Colorado Avalanche": {
    "athlete": "Fedor Svechkov",
-   "date": "2026-12-07T17:39Z",
-   "id": "602690",
-   "status": "Out",
+   "date": "2026-12-08T14:11Z",
+   "id": "602736",
+   "status": "Day-To-Day",
    "team": "Colorado Avalanche"
   },
   "602415:Colorado Avalanche": {
@@ -322,11 +322,18 @@
    "status": "Day-To-Day",
    "team": "Nashville Predators"
   },
-  "602676:New Jersey Devils": {
+  "602730:New Jersey Devils": {
    "athlete": "Brett Pesce",
-   "date": "2026-12-07T16:37Z",
-   "id": "602676",
-   "status": "Out",
+   "date": "2026-12-08T14:11Z",
+   "id": "602730",
+   "status": "Day-To-Day",
+   "team": "New Jersey Devils"
+  },
+  "602734:New Jersey Devils": {
+   "athlete": "Cody Glass",
+   "date": "2026-12-08T14:11Z",
+   "id": "602734",
+   "status": "Day-To-Day",
    "team": "New Jersey Devils"
   },
   "602402:New Jersey Devils": {
@@ -357,18 +364,18 @@
    "status": "Injured Reserve",
    "team": "New Jersey Devils"
   },
-  "602680:New York Islanders": {
-   "athlete": "Logan Stanley",
-   "date": "2026-12-07T16:53Z",
-   "id": "602680",
-   "status": "Out",
+  "602729:New York Islanders": {
+   "athlete": "Ryan Pulock",
+   "date": "2026-12-08T14:11Z",
+   "id": "602729",
+   "status": "Day-To-Day",
    "team": "New York Islanders"
   },
-  "602573:New York Islanders": {
-   "athlete": "Ryan Pulock",
-   "date": "2026-12-06T16:59Z",
-   "id": "602573",
-   "status": "Out",
+  "602733:New York Islanders": {
+   "athlete": "Logan Stanley",
+   "date": "2026-12-08T14:11Z",
+   "id": "602733",
+   "status": "Day-To-Day",
    "team": "New York Islanders"
   },
   "601734:New York Islanders": {
@@ -391,6 +398,13 @@
    "id": "596510",
    "status": "Injured Reserve",
    "team": "New York Islanders"
+  },
+  "602735:New York Rangers": {
+   "athlete": "Eeli Tolvanen",
+   "date": "2026-12-08T14:11Z",
+   "id": "602735",
+   "status": "Day-To-Day",
+   "team": "New York Rangers"
   },
   "602412:New York Rangers": {
    "athlete": "Pavel Dorofeyev",
@@ -602,25 +616,25 @@
    "status": "Injured Reserve",
    "team": "St. Louis Blues"
   },
-  "602677:Tampa Bay Lightning": {
-   "athlete": "Anthony Cirelli",
-   "date": "2026-12-07T16:40Z",
-   "id": "602677",
-   "status": "Out",
-   "team": "Tampa Bay Lightning"
-  },
-  "602678:Tampa Bay Lightning": {
-   "athlete": "Sam O'Reilly",
-   "date": "2026-12-07T16:40Z",
-   "id": "602678",
-   "status": "Out",
-   "team": "Tampa Bay Lightning"
-  },
-  "602675:Tampa Bay Lightning": {
+  "602728:Tampa Bay Lightning": {
    "athlete": "Nikita Kucherov",
-   "date": "2026-12-07T16:37Z",
-   "id": "602675",
-   "status": "Out",
+   "date": "2026-12-08T14:11Z",
+   "id": "602728",
+   "status": "Day-To-Day",
+   "team": "Tampa Bay Lightning"
+  },
+  "602732:Tampa Bay Lightning": {
+   "athlete": "Anthony Cirelli",
+   "date": "2026-12-08T14:11Z",
+   "id": "602732",
+   "status": "Day-To-Day",
+   "team": "Tampa Bay Lightning"
+  },
+  "602737:Tampa Bay Lightning": {
+   "athlete": "Sam O'Reilly",
+   "date": "2026-12-08T14:11Z",
+   "id": "602737",
+   "status": "Day-To-Day",
    "team": "Tampa Bay Lightning"
   },
   "602668:Tampa Bay Lightning": {
@@ -658,11 +672,18 @@
    "status": "Injured Reserve",
    "team": "Tampa Bay Lightning"
   },
-  "602566:Toronto Maple Leafs": {
-   "athlete": "Gavin McKenna",
-   "date": "2026-12-06T13:46Z",
-   "id": "602566",
+  "602736:Toronto Maple Leafs": {
+   "athlete": "Oliver Ekman-Larsson",
+   "date": "2026-12-08T15:45Z",
+   "id": "602736",
    "status": "Day-To-Day",
+   "team": "Toronto Maple Leafs"
+  },
+  "602738:Toronto Maple Leafs": {
+   "athlete": "Gavin McKenna",
+   "date": "2026-12-08T15:43Z",
+   "id": "602738",
+   "status": "Injured Reserve",
    "team": "Toronto Maple Leafs"
   },
   "601762:Toronto Maple Leafs": {
@@ -770,18 +791,18 @@
    "status": "Injured Reserve",
    "team": "Utah Mammoth"
   },
+  "602731:Vancouver Canucks": {
+   "athlete": "Jake DeBrusk",
+   "date": "2026-12-08T14:11Z",
+   "id": "602731",
+   "status": "Day-To-Day",
+   "team": "Vancouver Canucks"
+  },
   "602710:Vancouver Canucks": {
    "athlete": "Elias Pettersson",
    "date": "2026-12-07T18:50Z",
    "id": "602710",
    "status": "Injured Reserve",
-   "team": "Vancouver Canucks"
-  },
-  "602708:Vancouver Canucks": {
-   "athlete": "Jake DeBrusk",
-   "date": "2026-12-07T18:44Z",
-   "id": "602708",
-   "status": "Out",
    "team": "Vancouver Canucks"
   },
   "602704:Vancouver Canucks": {
