@@ -14,10 +14,10 @@
       "status": "Injured Reserve",
       "team": "Boston Bruins"
     },
-    "602621:Buffalo Sabres": {
+    "602779:Buffalo Sabres": {
       "athlete": "Josh Norris",
-      "date": "2026-12-07T04:06Z",
-      "id": "602621",
+      "date": "2026-12-08T18:20Z",
+      "id": "602779",
       "status": "Day-To-Day",
       "team": "Buffalo Sabres"
     },
@@ -119,6 +119,13 @@
       "status": "Injured Reserve",
       "team": "Chicago Blackhawks"
     },
+    "602795:Colorado Avalanche": {
+      "athlete": "Zachary L'Heureux",
+      "date": "2026-12-08T18:51Z",
+      "id": "602795",
+      "status": "Injured Reserve",
+      "team": "Colorado Avalanche"
+    },
     "602736:Colorado Avalanche": {
       "athlete": "Fedor Svechkov",
       "date": "2026-12-08T14:11Z",
@@ -131,13 +138,6 @@
       "date": "2026-12-05T22:05Z",
       "id": "602415",
       "status": "Out",
-      "team": "Colorado Avalanche"
-    },
-    "601866:Colorado Avalanche": {
-      "athlete": "Zachary L'Heureux",
-      "date": "2026-12-01T17:38Z",
-      "id": "601866",
-      "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
     "601535:Colorado Avalanche": {
@@ -153,6 +153,13 @@
       "id": "599172",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
+    },
+    "602790:Dallas Stars": {
+      "athlete": "Kyle Capobianco",
+      "date": "2026-12-08T18:41Z",
+      "id": "602790",
+      "status": "Injured Reserve",
+      "team": "Dallas Stars"
     },
     "602702:Dallas Stars": {
       "athlete": "Radek Faksa",
@@ -172,13 +179,6 @@
       "athlete": "Lian Bichsel",
       "date": "2026-12-07T18:32Z",
       "id": "602700",
-      "status": "Injured Reserve",
-      "team": "Dallas Stars"
-    },
-    "599661:Dallas Stars": {
-      "athlete": "Kyle Capobianco",
-      "date": "2026-11-14T15:14Z",
-      "id": "599661",
       "status": "Injured Reserve",
       "team": "Dallas Stars"
     },
@@ -259,11 +259,18 @@
       "status": "Injured Reserve",
       "team": "Los Angeles Kings"
     },
-    "602769:Minnesota Wild": {
+    "602793:Minnesota Wild": {
       "athlete": "Yakov Trenin",
-      "date": "2026-12-08T17:42Z",
-      "id": "602769",
-      "status": "Out",
+      "date": "2026-12-08T18:48Z",
+      "id": "602793",
+      "status": "Injured Reserve",
+      "team": "Minnesota Wild"
+    },
+    "602774:Minnesota Wild": {
+      "athlete": "Danila Yurov",
+      "date": "2026-12-08T17:52Z",
+      "id": "602774",
+      "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
     "602389:Minnesota Wild": {
@@ -273,24 +280,17 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
-    "602081:Minnesota Wild": {
-      "athlete": "Danila Yurov",
-      "date": "2026-12-03T16:14Z",
-      "id": "602081",
-      "status": "Injured Reserve",
-      "team": "Minnesota Wild"
+    "602773:Montreal Canadiens": {
+      "athlete": "Kaiden Guhle",
+      "date": "2026-12-08T17:50Z",
+      "id": "602773",
+      "status": "Day-To-Day",
+      "team": "Montreal Canadiens"
     },
     "602766:Montreal Canadiens": {
       "athlete": "Ivan Demidov",
       "date": "2026-12-08T17:27Z",
       "id": "602766",
-      "status": "Day-To-Day",
-      "team": "Montreal Canadiens"
-    },
-    "602665:Montreal Canadiens": {
-      "athlete": "Kaiden Guhle",
-      "date": "2026-12-07T14:11Z",
-      "id": "602665",
       "status": "Day-To-Day",
       "team": "Montreal Canadiens"
     },
@@ -315,24 +315,24 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
-    "602661:Nashville Predators": {
-      "athlete": "Nino Niederreiter",
-      "date": "2026-12-07T14:11Z",
-      "id": "602661",
-      "status": "Day-To-Day",
-      "team": "Nashville Predators"
-    },
-    "602730:New Jersey Devils": {
-      "athlete": "Brett Pesce",
-      "date": "2026-12-08T14:11Z",
-      "id": "602730",
-      "status": "Day-To-Day",
+    "602783:New Jersey Devils": {
+      "athlete": "Cody Glass",
+      "date": "2026-12-08T18:28Z",
+      "id": "602783",
+      "status": "Out",
       "team": "New Jersey Devils"
     },
-    "602734:New Jersey Devils": {
-      "athlete": "Cody Glass",
-      "date": "2026-12-08T14:11Z",
-      "id": "602734",
+    "602777:New Jersey Devils": {
+      "athlete": "Brett Pesce",
+      "date": "2026-12-08T18:17Z",
+      "id": "602777",
+      "status": "Out",
+      "team": "New Jersey Devils"
+    },
+    "602776:New Jersey Devils": {
+      "athlete": "Evan Rodrigues",
+      "date": "2026-12-08T18:03Z",
+      "id": "602776",
       "status": "Day-To-Day",
       "team": "New Jersey Devils"
     },
@@ -399,11 +399,11 @@
       "status": "Injured Reserve",
       "team": "New York Islanders"
     },
-    "602735:New York Rangers": {
+    "602794:New York Rangers": {
       "athlete": "Eeli Tolvanen",
-      "date": "2026-12-08T14:11Z",
-      "id": "602735",
-      "status": "Day-To-Day",
+      "date": "2026-12-08T18:50Z",
+      "id": "602794",
+      "status": "Injured Reserve",
       "team": "New York Rangers"
     },
     "602412:New York Rangers": {
@@ -846,20 +846,6 @@
       "id": "594095",
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
-    },
-    "602548:Vegas Golden Knights": {
-      "athlete": "Mark Stone",
-      "date": "2026-12-06T13:46Z",
-      "id": "602548",
-      "status": "Day-To-Day",
-      "team": "Vegas Golden Knights"
-    },
-    "602551:Vegas Golden Knights": {
-      "athlete": "Nic Dowd",
-      "date": "2026-12-06T13:46Z",
-      "id": "602551",
-      "status": "Day-To-Day",
-      "team": "Vegas Golden Knights"
     },
     "601749:Washington Capitals": {
       "athlete": "Jakob Chychrun",
