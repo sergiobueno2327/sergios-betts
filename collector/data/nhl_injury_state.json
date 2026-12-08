@@ -1,10 +1,10 @@
 {
   "entries": {
-    "602620:Anaheim Ducks": {
+    "602835:Anaheim Ducks": {
       "athlete": "Tim Washe",
-      "date": "2026-12-07T03:56Z",
-      "id": "602620",
-      "status": "Day-To-Day",
+      "date": "2026-12-08T23:38Z",
+      "id": "602835",
+      "status": "Out",
       "team": "Anaheim Ducks"
     },
     "601890:Boston Bruins": {
@@ -70,18 +70,11 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "602550:Carolina Hurricanes": {
+    "602825:Carolina Hurricanes": {
       "athlete": "Nikolaj Ehlers",
-      "date": "2026-12-06T13:46Z",
-      "id": "602550",
-      "status": "Day-To-Day",
-      "team": "Carolina Hurricanes"
-    },
-    "602559:Carolina Hurricanes": {
-      "athlete": "Andrei Svechnikov",
-      "date": "2026-12-06T13:46Z",
-      "id": "602559",
-      "status": "Day-To-Day",
+      "date": "2026-12-08T22:17Z",
+      "id": "602825",
+      "status": "Out",
       "team": "Carolina Hurricanes"
     },
     "602746:Chicago Blackhawks": {
@@ -273,17 +266,17 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
+    "602832:Montreal Canadiens": {
+      "athlete": "Ivan Demidov",
+      "date": "2026-12-08T23:32Z",
+      "id": "602832",
+      "status": "Out",
+      "team": "Montreal Canadiens"
+    },
     "602773:Montreal Canadiens": {
       "athlete": "Kaiden Guhle",
       "date": "2026-12-08T17:50Z",
       "id": "602773",
-      "status": "Day-To-Day",
-      "team": "Montreal Canadiens"
-    },
-    "602766:Montreal Canadiens": {
-      "athlete": "Ivan Demidov",
-      "date": "2026-12-08T17:27Z",
-      "id": "602766",
       "status": "Day-To-Day",
       "team": "Montreal Canadiens"
     },
@@ -308,17 +301,24 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
+    "602828:New Jersey Devils": {
+      "athlete": "Brett Pesce",
+      "date": "2026-12-08T22:28Z",
+      "id": "602828",
+      "status": "Injured Reserve",
+      "team": "New Jersey Devils"
+    },
+    "602827:New Jersey Devils": {
+      "athlete": "Amadeus Lombardi",
+      "date": "2026-12-08T22:23Z",
+      "id": "602827",
+      "status": "Injured Reserve",
+      "team": "New Jersey Devils"
+    },
     "602783:New Jersey Devils": {
       "athlete": "Cody Glass",
       "date": "2026-12-08T18:28Z",
       "id": "602783",
-      "status": "Out",
-      "team": "New Jersey Devils"
-    },
-    "602777:New Jersey Devils": {
-      "athlete": "Brett Pesce",
-      "date": "2026-12-08T18:17Z",
-      "id": "602777",
       "status": "Out",
       "team": "New Jersey Devils"
     },
@@ -327,13 +327,6 @@
       "date": "2026-12-08T18:03Z",
       "id": "602776",
       "status": "Day-To-Day",
-      "team": "New Jersey Devils"
-    },
-    "602402:New Jersey Devils": {
-      "athlete": "Amadeus Lombardi",
-      "date": "2026-12-05T19:20Z",
-      "id": "602402",
-      "status": "Out",
       "team": "New Jersey Devils"
     },
     "602237:New Jersey Devils": {
@@ -482,6 +475,13 @@
       "id": "602012",
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
+    },
+    "602831:Philadelphia Flyers": {
+      "athlete": "Porter Martone",
+      "date": "2026-12-08T23:27Z",
+      "id": "602831",
+      "status": "Out",
+      "team": "Philadelphia Flyers"
     },
     "602679:Philadelphia Flyers": {
       "athlete": "Dan Vladar",
@@ -846,6 +846,13 @@
       "id": "601263",
       "status": "Injured Reserve",
       "team": "Washington Capitals"
+    },
+    "602833:Winnipeg Jets": {
+      "athlete": "Alex Iafallo",
+      "date": "2026-12-08T23:36Z",
+      "id": "602833",
+      "status": "Out",
+      "team": "Winnipeg Jets"
     },
     "600284:Winnipeg Jets": {
       "athlete": "Dylan DeMelo",
