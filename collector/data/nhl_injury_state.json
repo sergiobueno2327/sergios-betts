@@ -1,11 +1,18 @@
 {
   "entries": {
-    "602835:Anaheim Ducks": {
+    "602996:Anaheim Ducks": {
       "athlete": "Tim Washe",
-      "date": "2026-12-08T23:38Z",
-      "id": "602835",
-      "status": "Out",
+      "date": "2026-12-09T21:09Z",
+      "id": "602996",
+      "status": "Injured Reserve",
       "team": "Anaheim Ducks"
+    },
+    "602998:Boston Bruins": {
+      "athlete": "David Pastrnak",
+      "date": "2026-12-09T21:36Z",
+      "id": "602998",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
     },
     "601890:Boston Bruins": {
       "athlete": "Elias Lindholm",
