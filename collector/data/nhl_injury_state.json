@@ -105,18 +105,18 @@
       "status": "Injured Reserve",
       "team": "Chicago Blackhawks"
     },
+    "602842:Colorado Avalanche": {
+      "athlete": "Fedor Svechkov",
+      "date": "2026-12-09T00:47Z",
+      "id": "602842",
+      "status": "Out",
+      "team": "Colorado Avalanche"
+    },
     "602795:Colorado Avalanche": {
       "athlete": "Zachary L'Heureux",
       "date": "2026-12-08T18:51Z",
       "id": "602795",
       "status": "Injured Reserve",
-      "team": "Colorado Avalanche"
-    },
-    "602736:Colorado Avalanche": {
-      "athlete": "Fedor Svechkov",
-      "date": "2026-12-08T14:11Z",
-      "id": "602736",
-      "status": "Day-To-Day",
       "team": "Colorado Avalanche"
     },
     "602415:Colorado Avalanche": {
@@ -273,13 +273,6 @@
       "status": "Out",
       "team": "Montreal Canadiens"
     },
-    "602773:Montreal Canadiens": {
-      "athlete": "Kaiden Guhle",
-      "date": "2026-12-08T17:50Z",
-      "id": "602773",
-      "status": "Day-To-Day",
-      "team": "Montreal Canadiens"
-    },
     "602601:Montreal Canadiens": {
       "athlete": "Zack Bolduc",
       "date": "2026-12-06T23:44Z",
@@ -300,6 +293,13 @@
       "id": "599873",
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
+    },
+    "602841:Nashville Predators": {
+      "athlete": "Mavrik Bourque",
+      "date": "2026-12-09T00:33Z",
+      "id": "602841",
+      "status": "Out",
+      "team": "Nashville Predators"
     },
     "602828:New Jersey Devils": {
       "athlete": "Brett Pesce",
@@ -496,13 +496,6 @@
       "id": "595327",
       "status": "Injured Reserve",
       "team": "Philadelphia Flyers"
-    },
-    "602763:Pittsburgh Penguins": {
-      "athlete": "Hendrix Lapierre",
-      "date": "2026-12-08T17:21Z",
-      "id": "602763",
-      "status": "Day-To-Day",
-      "team": "Pittsburgh Penguins"
     },
     "602226:Pittsburgh Penguins": {
       "athlete": "Elmer Soderblom",
@@ -847,10 +840,10 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "602833:Winnipeg Jets": {
+    "602834:Winnipeg Jets": {
       "athlete": "Alex Iafallo",
       "date": "2026-12-08T23:36Z",
-      "id": "602833",
+      "id": "602834",
       "status": "Out",
       "team": "Winnipeg Jets"
     },
