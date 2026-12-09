@@ -56,17 +56,17 @@
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
     },
+    "603002:Calgary Flames": {
+      "athlete": "Jonathan Huberdeau",
+      "date": "2026-12-09T23:29Z",
+      "id": "603002",
+      "status": "Injured Reserve",
+      "team": "Calgary Flames"
+    },
     "602716:Calgary Flames": {
       "athlete": "Brennan Othmann",
       "date": "2026-12-07T19:33Z",
       "id": "602716",
-      "status": "Injured Reserve",
-      "team": "Calgary Flames"
-    },
-    "601863:Calgary Flames": {
-      "athlete": "Jonathan Huberdeau",
-      "date": "2026-12-01T16:59Z",
-      "id": "601863",
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
