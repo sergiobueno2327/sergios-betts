@@ -112,6 +112,20 @@
       "status": "Injured Reserve",
       "team": "Chicago Blackhawks"
     },
+    "602943:Colorado Avalanche": {
+      "athlete": "Scott Wedgewood",
+      "date": "2026-12-09T16:04Z",
+      "id": "602943",
+      "status": "Day-To-Day",
+      "team": "Colorado Avalanche"
+    },
+    "602941:Colorado Avalanche": {
+      "athlete": "Nathan MacKinnon",
+      "date": "2026-12-09T16:02Z",
+      "id": "602941",
+      "status": "Injured Reserve",
+      "team": "Colorado Avalanche"
+    },
     "602909:Colorado Avalanche": {
       "athlete": "Fedor Svechkov",
       "date": "2026-12-09T14:33Z",
@@ -138,13 +152,6 @@
       "date": "2026-12-05T22:05Z",
       "id": "602415",
       "status": "Out",
-      "team": "Colorado Avalanche"
-    },
-    "601535:Colorado Avalanche": {
-      "athlete": "Nathan MacKinnon",
-      "date": "2026-11-28T18:52Z",
-      "id": "601535",
-      "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
     "602790:Dallas Stars": {
@@ -315,6 +322,20 @@
       "status": "Day-To-Day",
       "team": "Nashville Predators"
     },
+    "602957:New Jersey Devils": {
+      "athlete": "Evan Rodrigues",
+      "date": "2026-12-09T16:41Z",
+      "id": "602957",
+      "status": "Out",
+      "team": "New Jersey Devils"
+    },
+    "602954:New Jersey Devils": {
+      "athlete": "Cody Glass",
+      "date": "2026-12-09T16:34Z",
+      "id": "602954",
+      "status": "Out",
+      "team": "New Jersey Devils"
+    },
     "602828:New Jersey Devils": {
       "athlete": "Brett Pesce",
       "date": "2026-12-08T22:28Z",
@@ -327,20 +348,6 @@
       "date": "2026-12-08T22:23Z",
       "id": "602827",
       "status": "Injured Reserve",
-      "team": "New Jersey Devils"
-    },
-    "602783:New Jersey Devils": {
-      "athlete": "Cody Glass",
-      "date": "2026-12-08T18:28Z",
-      "id": "602783",
-      "status": "Out",
-      "team": "New Jersey Devils"
-    },
-    "602776:New Jersey Devils": {
-      "athlete": "Evan Rodrigues",
-      "date": "2026-12-08T18:03Z",
-      "id": "602776",
-      "status": "Day-To-Day",
       "team": "New Jersey Devils"
     },
     "602237:New Jersey Devils": {
@@ -363,6 +370,13 @@
       "id": "600052",
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
+    },
+    "602931:New York Islanders": {
+      "athlete": "Adam Pelech",
+      "date": "2026-12-09T15:49Z",
+      "id": "602931",
+      "status": "Day-To-Day",
+      "team": "New York Islanders"
     },
     "602729:New York Islanders": {
       "athlete": "Ryan Pulock",
@@ -609,18 +623,18 @@
       "status": "Injured Reserve",
       "team": "St. Louis Blues"
     },
-    "602728:Tampa Bay Lightning": {
+    "602964:Tampa Bay Lightning": {
       "athlete": "Nikita Kucherov",
-      "date": "2026-12-08T14:11Z",
-      "id": "602728",
-      "status": "Day-To-Day",
+      "date": "2026-12-09T17:31Z",
+      "id": "602964",
+      "status": "Out",
       "team": "Tampa Bay Lightning"
     },
-    "602732:Tampa Bay Lightning": {
+    "602965:Tampa Bay Lightning": {
       "athlete": "Anthony Cirelli",
-      "date": "2026-12-08T14:11Z",
-      "id": "602732",
-      "status": "Day-To-Day",
+      "date": "2026-12-09T17:31Z",
+      "id": "602965",
+      "status": "Out",
       "team": "Tampa Bay Lightning"
     },
     "602737:Tampa Bay Lightning": {
@@ -641,13 +655,6 @@
       "athlete": "Brandon Hagel",
       "date": "2026-12-05T16:12Z",
       "id": "602369",
-      "status": "Injured Reserve",
-      "team": "Tampa Bay Lightning"
-    },
-    "602035:Tampa Bay Lightning": {
-      "athlete": "Erik Cernak",
-      "date": "2026-12-02T20:50Z",
-      "id": "602035",
       "status": "Injured Reserve",
       "team": "Tampa Bay Lightning"
     },
