@@ -70,11 +70,18 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "602825:Carolina Hurricanes": {
+    "602850:Carolina Hurricanes": {
       "athlete": "Nikolaj Ehlers",
-      "date": "2026-12-08T22:17Z",
-      "id": "602825",
-      "status": "Out",
+      "date": "2026-12-09T04:08Z",
+      "id": "602850",
+      "status": "Day-To-Day",
+      "team": "Carolina Hurricanes"
+    },
+    "602846:Carolina Hurricanes": {
+      "athlete": "William Carrier",
+      "date": "2026-12-09T03:37Z",
+      "id": "602846",
+      "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
     },
     "602746:Chicago Blackhawks": {
@@ -105,11 +112,18 @@
       "status": "Injured Reserve",
       "team": "Chicago Blackhawks"
     },
-    "602842:Colorado Avalanche": {
+    "602909:Colorado Avalanche": {
       "athlete": "Fedor Svechkov",
-      "date": "2026-12-09T00:47Z",
-      "id": "602842",
-      "status": "Out",
+      "date": "2026-12-09T14:33Z",
+      "id": "602909",
+      "status": "Day-To-Day",
+      "team": "Colorado Avalanche"
+    },
+    "602843:Colorado Avalanche": {
+      "athlete": "Josh Manson",
+      "date": "2026-12-09T01:59Z",
+      "id": "602843",
+      "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
     "602795:Colorado Avalanche": {
@@ -130,13 +144,6 @@
       "athlete": "Nathan MacKinnon",
       "date": "2026-11-28T18:52Z",
       "id": "601535",
-      "status": "Injured Reserve",
-      "team": "Colorado Avalanche"
-    },
-    "599172:Colorado Avalanche": {
-      "athlete": "Josh Manson",
-      "date": "2026-11-09T22:18Z",
-      "id": "599172",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
@@ -224,6 +231,13 @@
       "status": "Injured Reserve",
       "team": "Edmonton Oilers"
     },
+    "602845:Florida Panthers": {
+      "athlete": "Lars Eller",
+      "date": "2026-12-09T03:22Z",
+      "id": "602845",
+      "status": "Day-To-Day",
+      "team": "Florida Panthers"
+    },
     "602687:Florida Panthers": {
       "athlete": "Garnet Hathaway",
       "date": "2026-12-07T17:30Z",
@@ -266,11 +280,11 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
-    "602832:Montreal Canadiens": {
+    "602848:Montreal Canadiens": {
       "athlete": "Ivan Demidov",
-      "date": "2026-12-08T23:32Z",
-      "id": "602832",
-      "status": "Out",
+      "date": "2026-12-09T04:07Z",
+      "id": "602848",
+      "status": "Day-To-Day",
       "team": "Montreal Canadiens"
     },
     "602601:Montreal Canadiens": {
@@ -294,11 +308,11 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
-    "602841:Nashville Predators": {
+    "602847:Nashville Predators": {
       "athlete": "Mavrik Bourque",
-      "date": "2026-12-09T00:33Z",
-      "id": "602841",
-      "status": "Out",
+      "date": "2026-12-09T04:04Z",
+      "id": "602847",
+      "status": "Day-To-Day",
       "team": "Nashville Predators"
     },
     "602828:New Jersey Devils": {
@@ -354,13 +368,6 @@
       "athlete": "Ryan Pulock",
       "date": "2026-12-08T14:11Z",
       "id": "602729",
-      "status": "Day-To-Day",
-      "team": "New York Islanders"
-    },
-    "602733:New York Islanders": {
-      "athlete": "Logan Stanley",
-      "date": "2026-12-08T14:11Z",
-      "id": "602733",
       "status": "Day-To-Day",
       "team": "New York Islanders"
     },
@@ -455,11 +462,11 @@
       "status": "Injured Reserve",
       "team": "New York Rangers"
     },
-    "602745:Ottawa Senators": {
+    "602908:Ottawa Senators": {
       "athlete": "Artem Zub",
-      "date": "2026-12-08T16:50Z",
-      "id": "602745",
-      "status": "Out",
+      "date": "2026-12-09T14:33Z",
+      "id": "602908",
+      "status": "Day-To-Day",
       "team": "Ottawa Senators"
     },
     "602718:Ottawa Senators": {
@@ -476,11 +483,11 @@
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
     },
-    "602831:Philadelphia Flyers": {
+    "602849:Philadelphia Flyers": {
       "athlete": "Porter Martone",
-      "date": "2026-12-08T23:27Z",
-      "id": "602831",
-      "status": "Out",
+      "date": "2026-12-09T04:07Z",
+      "id": "602849",
+      "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
     },
     "602679:Philadelphia Flyers": {
@@ -525,11 +532,11 @@
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
     },
-    "602807:San Jose Sharks": {
+    "602906:San Jose Sharks": {
       "athlete": "Mason Marchment",
-      "date": "2026-12-08T20:02Z",
-      "id": "602807",
-      "status": "Out",
+      "date": "2026-12-09T14:32Z",
+      "id": "602906",
+      "status": "Day-To-Day",
       "team": "San Jose Sharks"
     },
     "599913:San Jose Sharks": {
@@ -552,6 +559,13 @@
       "id": "594142",
       "status": "Injured Reserve",
       "team": "San Jose Sharks"
+    },
+    "602847:Seattle Kraken": {
+      "athlete": "Mackie Samoskevich",
+      "date": "2026-12-09T04:11Z",
+      "id": "602847",
+      "status": "Day-To-Day",
+      "team": "Seattle Kraken"
     },
     "602031:Seattle Kraken": {
       "athlete": "Berkly Catton",
@@ -840,11 +854,11 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "602834:Winnipeg Jets": {
+    "602906:Winnipeg Jets": {
       "athlete": "Alex Iafallo",
-      "date": "2026-12-08T23:36Z",
-      "id": "602834",
-      "status": "Out",
+      "date": "2026-12-09T14:33Z",
+      "id": "602906",
+      "status": "Day-To-Day",
       "team": "Winnipeg Jets"
     },
     "600284:Winnipeg Jets": {
