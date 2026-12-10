@@ -343,13 +343,6 @@
       "status": "Day-To-Day",
       "team": "Montreal Canadiens"
     },
-    "602847:Nashville Predators": {
-      "athlete": "Mavrik Bourque",
-      "date": "2026-12-09T04:04Z",
-      "id": "602847",
-      "status": "Day-To-Day",
-      "team": "Nashville Predators"
-    },
     "603080:New Jersey Devils": {
       "athlete": "Evan Rodrigues",
       "date": "2026-12-10T18:18Z",
@@ -536,13 +529,6 @@
       "athlete": "Egor Chinakhov",
       "date": "2026-11-26T03:11Z",
       "id": "601090",
-      "status": "Injured Reserve",
-      "team": "Pittsburgh Penguins"
-    },
-    "600416:Pittsburgh Penguins": {
-      "athlete": "Nick Robertson",
-      "date": "2026-11-20T16:08Z",
-      "id": "600416",
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
     },
