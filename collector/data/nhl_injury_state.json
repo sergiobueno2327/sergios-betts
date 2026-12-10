@@ -679,18 +679,18 @@
       "status": "Injured Reserve",
       "team": "Tampa Bay Lightning"
     },
+    "603003:Toronto Maple Leafs": {
+      "athlete": "Oliver Ekman-Larsson",
+      "date": "2026-12-10T00:18Z",
+      "id": "603003",
+      "status": "Out",
+      "team": "Toronto Maple Leafs"
+    },
     "602770:Toronto Maple Leafs": {
       "athlete": "Cole McWard",
       "date": "2026-12-08T17:43Z",
       "id": "602770",
       "status": "Injured Reserve",
-      "team": "Toronto Maple Leafs"
-    },
-    "602736:Toronto Maple Leafs": {
-      "athlete": "Oliver Ekman-Larsson",
-      "date": "2026-12-08T15:45Z",
-      "id": "602736",
-      "status": "Day-To-Day",
       "team": "Toronto Maple Leafs"
     },
     "602738:Toronto Maple Leafs": {
