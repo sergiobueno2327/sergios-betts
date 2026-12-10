@@ -168,13 +168,6 @@
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
     },
-    "599873:Montreal Canadiens": {
-      "athlete": "Chris Kreider",
-      "date": "2026-11-15T18:04Z",
-      "id": "599873",
-      "status": "Injured Reserve",
-      "team": "Montreal Canadiens"
-    },
     "599912:San Jose Sharks": {
       "athlete": "Quentin Musty",
       "date": "2026-11-15T23:51Z",
@@ -202,13 +195,6 @@
       "id": "600278",
       "status": "Injured Reserve",
       "team": "Florida Panthers"
-    },
-    "600284:Winnipeg Jets": {
-      "athlete": "Dylan DeMelo",
-      "date": "2026-11-19T16:39Z",
-      "id": "600284",
-      "status": "Injured Reserve",
-      "team": "Winnipeg Jets"
     },
     "600416:Pittsburgh Penguins": {
       "athlete": "Nick Robertson",
@@ -258,13 +244,6 @@
       "id": "600894",
       "status": "Injured Reserve",
       "team": "Chicago Blackhawks"
-    },
-    "600938:Montreal Canadiens": {
-      "athlete": "Mike Matheson",
-      "date": "2026-11-24T14:59Z",
-      "id": "600938",
-      "status": "Injured Reserve",
-      "team": "Montreal Canadiens"
     },
     "600949:Tampa Bay Lightning": {
       "athlete": "Conor Geekie",
@@ -525,13 +504,6 @@
       "status": "Injured Reserve",
       "team": "St. Louis Blues"
     },
-    "602693:St. Louis Blues": {
-      "athlete": "Tyler Tucker",
-      "date": "2026-12-07T18:08Z",
-      "id": "602693",
-      "status": "Injured Reserve",
-      "team": "St. Louis Blues"
-    },
     "602696:Chicago Blackhawks": {
       "athlete": "Bowen Byram",
       "date": "2026-12-07T18:26Z",
@@ -602,13 +574,6 @@
       "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
-    "602737:Tampa Bay Lightning": {
-      "athlete": "Sam O'Reilly",
-      "date": "2026-12-08T14:11Z",
-      "id": "602737",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
     "602738:Toronto Maple Leafs": {
       "athlete": "Gavin McKenna",
       "date": "2026-12-08T15:43Z",
@@ -636,13 +601,6 @@
       "id": "602774",
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
-    },
-    "602779:Buffalo Sabres": {
-      "athlete": "Josh Norris",
-      "date": "2026-12-08T18:20Z",
-      "id": "602779",
-      "status": "Day-To-Day",
-      "team": "Buffalo Sabres"
     },
     "602790:Dallas Stars": {
       "athlete": "Kyle Capobianco",
@@ -693,13 +651,6 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "602815:New York Rangers": {
-      "athlete": "Mika Zibanejad",
-      "date": "2026-12-08T20:33Z",
-      "id": "602815",
-      "status": "Injured Reserve",
-      "team": "New York Rangers"
-    },
     "602827:New Jersey Devils": {
       "athlete": "Amadeus Lombardi",
       "date": "2026-12-08T22:23Z",
@@ -721,13 +672,6 @@
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
-    "602845:Florida Panthers": {
-      "athlete": "Lars Eller",
-      "date": "2026-12-09T03:22Z",
-      "id": "602845",
-      "status": "Day-To-Day",
-      "team": "Florida Panthers"
-    },
     "602846:Carolina Hurricanes": {
       "athlete": "William Carrier",
       "date": "2026-12-09T03:37Z",
@@ -741,13 +685,6 @@
       "id": "602847",
       "status": "Day-To-Day",
       "team": "Nashville Predators"
-    },
-    "602847:Seattle Kraken": {
-      "athlete": "Mackie Samoskevich",
-      "date": "2026-12-09T04:11Z",
-      "id": "602847",
-      "status": "Day-To-Day",
-      "team": "Seattle Kraken"
     },
     "602848:Montreal Canadiens": {
       "athlete": "Ivan Demidov",
@@ -769,13 +706,6 @@
       "id": "602850",
       "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
-    },
-    "602906:Winnipeg Jets": {
-      "athlete": "Alex Iafallo",
-      "date": "2026-12-09T14:33Z",
-      "id": "602906",
-      "status": "Day-To-Day",
-      "team": "Winnipeg Jets"
     },
     "602909:Colorado Avalanche": {
       "athlete": "Fedor Svechkov",
@@ -854,12 +784,96 @@
       "status": "Out",
       "team": "Toronto Maple Leafs"
     },
-    "603041:New York Islanders": {
+    "603049:Tampa Bay Lightning": {
+      "athlete": "Sam O'Reilly",
+      "date": "2026-12-10T15:44Z",
+      "id": "603049",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "603050:Florida Panthers": {
+      "athlete": "Lars Eller",
+      "date": "2026-12-10T15:51Z",
+      "id": "603050",
+      "status": "Out",
+      "team": "Florida Panthers"
+    },
+    "603054:New York Islanders": {
       "athlete": "Ryan Pulock",
-      "date": "2026-12-10T14:15Z",
-      "id": "603041",
+      "date": "2026-12-10T16:19Z",
+      "id": "603054",
       "status": "Out",
       "team": "New York Islanders"
+    },
+    "603055:Montreal Canadiens": {
+      "athlete": "David Reinbacher",
+      "date": "2026-12-10T16:21Z",
+      "id": "603055",
+      "status": "Out",
+      "team": "Montreal Canadiens"
+    },
+    "603057:Winnipeg Jets": {
+      "athlete": "Dylan DeMelo",
+      "date": "2026-12-10T16:38Z",
+      "id": "603057",
+      "status": "Injured Reserve",
+      "team": "Winnipeg Jets"
+    },
+    "603058:Winnipeg Jets": {
+      "athlete": "Alex Iafallo",
+      "date": "2026-12-10T16:40Z",
+      "id": "603058",
+      "status": "Out",
+      "team": "Winnipeg Jets"
+    },
+    "603063:Minnesota Wild": {
+      "athlete": "Jonas Brodin",
+      "date": "2026-12-10T16:50Z",
+      "id": "603063",
+      "status": "Out",
+      "team": "Minnesota Wild"
+    },
+    "603065:Buffalo Sabres": {
+      "athlete": "Josh Norris",
+      "date": "2026-12-10T16:53Z",
+      "id": "603065",
+      "status": "Out",
+      "team": "Buffalo Sabres"
+    },
+    "603066:Seattle Kraken": {
+      "athlete": "Mackie Samoskevich",
+      "date": "2026-12-10T17:02Z",
+      "id": "603066",
+      "status": "Injured Reserve",
+      "team": "Seattle Kraken"
+    },
+    "603067:Montreal Canadiens": {
+      "athlete": "Chris Kreider",
+      "date": "2026-12-10T17:02Z",
+      "id": "603067",
+      "status": "Injured Reserve",
+      "team": "Montreal Canadiens"
+    },
+    "603069:St. Louis Blues": {
+      "athlete": "Tyler Tucker",
+      "date": "2026-12-10T17:10Z",
+      "id": "603069",
+      "status": "Injured Reserve",
+      "team": "St. Louis Blues"
+    },
+    "603071:Boston Bruins": {
+      "athlete": "Tanner Jeannot",
+      "date": "2026-12-10T17:14Z",
+      "id": "603071",
+      "status": "Out",
+      "team": "Boston Bruins"
+    },
+    "603072:Boston Bruins": {
+      "athlete": "Will Borgen",
+      "date": "2026-12-10T17:16Z",
+      "id": "603072",
+      "status": "Out",
+      "team": "Boston Bruins"
     }
   }
 }
