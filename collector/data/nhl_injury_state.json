@@ -105,13 +105,6 @@
       "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
     },
-    "602846:Carolina Hurricanes": {
-      "athlete": "William Carrier",
-      "date": "2026-12-09T03:37Z",
-      "id": "602846",
-      "status": "Day-To-Day",
-      "team": "Carolina Hurricanes"
-    },
     "602746:Chicago Blackhawks": {
       "athlete": "Kevin Korchinski",
       "date": "2026-12-08T16:57Z",
@@ -322,6 +315,20 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
+    "603215:Montreal Canadiens": {
+      "athlete": "Kaiden Guhle",
+      "date": "2026-12-11T17:15Z",
+      "id": "603215",
+      "status": "Out",
+      "team": "Montreal Canadiens"
+    },
+    "603212:Montreal Canadiens": {
+      "athlete": "Alexandre Texier",
+      "date": "2026-12-11T16:33Z",
+      "id": "603212",
+      "status": "Day-To-Day",
+      "team": "Montreal Canadiens"
+    },
     "603210:Montreal Canadiens": {
       "athlete": "David Reinbacher",
       "date": "2026-12-11T14:28Z",
@@ -333,13 +340,6 @@
       "athlete": "Ivan Demidov",
       "date": "2026-12-11T14:28Z",
       "id": "603211",
-      "status": "Day-To-Day",
-      "team": "Montreal Canadiens"
-    },
-    "603107:Montreal Canadiens": {
-      "athlete": "Kaiden Guhle",
-      "date": "2026-12-11T02:03Z",
-      "id": "603107",
       "status": "Day-To-Day",
       "team": "Montreal Canadiens"
     },
@@ -378,13 +378,6 @@
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
     },
-    "602827:New Jersey Devils": {
-      "athlete": "Amadeus Lombardi",
-      "date": "2026-12-08T22:23Z",
-      "id": "602827",
-      "status": "Injured Reserve",
-      "team": "New Jersey Devils"
-    },
     "602237:New Jersey Devils": {
       "athlete": "Jesper Bratt",
       "date": "2026-12-04T17:07Z",
@@ -396,13 +389,6 @@
       "athlete": "Johnathan Kovacevic",
       "date": "2026-12-04T17:06Z",
       "id": "602236",
-      "status": "Injured Reserve",
-      "team": "New Jersey Devils"
-    },
-    "600052:New Jersey Devils": {
-      "athlete": "Anthony Mantha",
-      "date": "2026-11-17T18:07Z",
-      "id": "600052",
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
     },
@@ -511,10 +497,10 @@
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
     },
-    "602849:Philadelphia Flyers": {
+    "603207:Philadelphia Flyers": {
       "athlete": "Porter Martone",
-      "date": "2026-12-09T04:07Z",
-      "id": "602849",
+      "date": "2026-12-11T15:39Z",
+      "id": "603207",
       "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
     },
@@ -684,13 +670,6 @@
       "date": "2026-12-10T18:18Z",
       "id": "603079",
       "status": "Day-To-Day",
-      "team": "Toronto Maple Leafs"
-    },
-    "602770:Toronto Maple Leafs": {
-      "athlete": "Cole McWard",
-      "date": "2026-12-08T17:43Z",
-      "id": "602770",
-      "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
     },
     "602738:Toronto Maple Leafs": {
