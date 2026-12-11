@@ -14,6 +14,13 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
+    "603101:Boston Bruins": {
+      "athlete": "Nikita Zadorov",
+      "date": "2026-12-11T01:18Z",
+      "id": "603101",
+      "status": "Day-To-Day",
+      "team": "Boston Bruins"
+    },
     "603072:Boston Bruins": {
       "athlete": "Will Borgen",
       "date": "2026-12-10T17:16Z",
@@ -308,6 +315,13 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
+    "603097:Montreal Canadiens": {
+      "athlete": "Ivan Demidov",
+      "date": "2026-12-10T23:50Z",
+      "id": "603097",
+      "status": "Out",
+      "team": "Montreal Canadiens"
+    },
     "603080:Montreal Canadiens": {
       "athlete": "Zack Bolduc",
       "date": "2026-12-10T18:48Z",
@@ -327,13 +341,6 @@
       "date": "2026-12-10T16:21Z",
       "id": "603055",
       "status": "Out",
-      "team": "Montreal Canadiens"
-    },
-    "602848:Montreal Canadiens": {
-      "athlete": "Ivan Demidov",
-      "date": "2026-12-09T04:07Z",
-      "id": "602848",
-      "status": "Day-To-Day",
       "team": "Montreal Canadiens"
     },
     "603080:New Jersey Devils": {
@@ -602,11 +609,11 @@
       "status": "Injured Reserve",
       "team": "St. Louis Blues"
     },
-    "603049:Tampa Bay Lightning": {
+    "603100:Tampa Bay Lightning": {
       "athlete": "Sam O'Reilly",
-      "date": "2026-12-10T15:44Z",
-      "id": "603049",
-      "status": "Out",
+      "date": "2026-12-11T00:36Z",
+      "id": "603100",
+      "status": "Injured Reserve",
       "team": "Tampa Bay Lightning"
     },
     "602964:Tampa Bay Lightning": {
@@ -721,27 +728,6 @@
       "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
     },
-    "602810:Utah Mammoth": {
-      "athlete": "Nick Schmaltz",
-      "date": "2026-12-08T20:18Z",
-      "id": "602810",
-      "status": "Injured Reserve",
-      "team": "Utah Mammoth"
-    },
-    "602809:Utah Mammoth": {
-      "athlete": "John Marino",
-      "date": "2026-12-08T20:17Z",
-      "id": "602809",
-      "status": "Injured Reserve",
-      "team": "Utah Mammoth"
-    },
-    "602808:Utah Mammoth": {
-      "athlete": "Kailer Yamamoto",
-      "date": "2026-12-08T20:14Z",
-      "id": "602808",
-      "status": "Day-To-Day",
-      "team": "Utah Mammoth"
-    },
     "601807:Utah Mammoth": {
       "athlete": "Mikhail Sergachev",
       "date": "2026-11-30T23:23Z",
@@ -763,11 +749,11 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "602731:Vancouver Canucks": {
+    "603104:Vancouver Canucks": {
       "athlete": "Jake DeBrusk",
-      "date": "2026-12-08T14:11Z",
-      "id": "602731",
-      "status": "Day-To-Day",
+      "date": "2026-12-11T01:41Z",
+      "id": "603104",
+      "status": "Out",
       "team": "Vancouver Canucks"
     },
     "602710:Vancouver Canucks": {
