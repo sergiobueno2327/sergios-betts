@@ -14,25 +14,25 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
+    "603205:Boston Bruins": {
+      "athlete": "Will Borgen",
+      "date": "2026-12-11T14:28Z",
+      "id": "603205",
+      "status": "Day-To-Day",
+      "team": "Boston Bruins"
+    },
+    "603209:Boston Bruins": {
+      "athlete": "Tanner Jeannot",
+      "date": "2026-12-11T14:28Z",
+      "id": "603209",
+      "status": "Day-To-Day",
+      "team": "Boston Bruins"
+    },
     "603101:Boston Bruins": {
       "athlete": "Nikita Zadorov",
       "date": "2026-12-11T01:18Z",
       "id": "603101",
       "status": "Day-To-Day",
-      "team": "Boston Bruins"
-    },
-    "603072:Boston Bruins": {
-      "athlete": "Will Borgen",
-      "date": "2026-12-10T17:16Z",
-      "id": "603072",
-      "status": "Out",
-      "team": "Boston Bruins"
-    },
-    "603071:Boston Bruins": {
-      "athlete": "Tanner Jeannot",
-      "date": "2026-12-10T17:14Z",
-      "id": "603071",
-      "status": "Out",
       "team": "Boston Bruins"
     },
     "602998:Boston Bruins": {
@@ -49,11 +49,11 @@
       "status": "Injured Reserve",
       "team": "Boston Bruins"
     },
-    "603065:Buffalo Sabres": {
+    "603208:Buffalo Sabres": {
       "athlete": "Josh Norris",
-      "date": "2026-12-10T16:53Z",
-      "id": "603065",
-      "status": "Out",
+      "date": "2026-12-11T14:28Z",
+      "id": "603208",
+      "status": "Day-To-Day",
       "team": "Buffalo Sabres"
     },
     "602422:Buffalo Sabres": {
@@ -224,6 +224,13 @@
       "status": "Injured Reserve",
       "team": "Detroit Red Wings"
     },
+    "603115:Edmonton Oilers": {
+      "athlete": "Connor Murphy",
+      "date": "2026-12-11T03:51Z",
+      "id": "603115",
+      "status": "Day-To-Day",
+      "team": "Edmonton Oilers"
+    },
     "602591:Edmonton Oilers": {
       "athlete": "Mattias Janmark",
       "date": "2026-12-06T20:47Z",
@@ -259,18 +266,18 @@
       "status": "Injured Reserve",
       "team": "Edmonton Oilers"
     },
-    "603050:Florida Panthers": {
+    "603201:Florida Panthers": {
       "athlete": "Lars Eller",
-      "date": "2026-12-10T15:51Z",
-      "id": "603050",
-      "status": "Out",
+      "date": "2026-12-11T14:28Z",
+      "id": "603201",
+      "status": "Day-To-Day",
       "team": "Florida Panthers"
     },
-    "602687:Florida Panthers": {
+    "603203:Florida Panthers": {
       "athlete": "Garnet Hathaway",
-      "date": "2026-12-07T17:30Z",
-      "id": "602687",
-      "status": "Out",
+      "date": "2026-12-11T14:28Z",
+      "id": "603203",
+      "status": "Day-To-Day",
       "team": "Florida Panthers"
     },
     "600278:Florida Panthers": {
@@ -287,11 +294,18 @@
       "status": "Injured Reserve",
       "team": "Los Angeles Kings"
     },
-    "603063:Minnesota Wild": {
+    "603113:Minnesota Wild": {
       "athlete": "Jonas Brodin",
-      "date": "2026-12-10T16:50Z",
-      "id": "603063",
+      "date": "2026-12-11T03:34Z",
+      "id": "603113",
       "status": "Out",
+      "team": "Minnesota Wild"
+    },
+    "603112:Minnesota Wild": {
+      "athlete": "Olli Maatta",
+      "date": "2026-12-11T03:32Z",
+      "id": "603112",
+      "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
     "602793:Minnesota Wild": {
@@ -308,18 +322,25 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
-    "602389:Minnesota Wild": {
-      "athlete": "Olli Maatta",
-      "date": "2026-12-05T17:50Z",
-      "id": "602389",
-      "status": "Injured Reserve",
-      "team": "Minnesota Wild"
+    "603210:Montreal Canadiens": {
+      "athlete": "David Reinbacher",
+      "date": "2026-12-11T14:28Z",
+      "id": "603210",
+      "status": "Day-To-Day",
+      "team": "Montreal Canadiens"
     },
-    "603097:Montreal Canadiens": {
+    "603211:Montreal Canadiens": {
       "athlete": "Ivan Demidov",
-      "date": "2026-12-10T23:50Z",
-      "id": "603097",
-      "status": "Out",
+      "date": "2026-12-11T14:28Z",
+      "id": "603211",
+      "status": "Day-To-Day",
+      "team": "Montreal Canadiens"
+    },
+    "603107:Montreal Canadiens": {
+      "athlete": "Kaiden Guhle",
+      "date": "2026-12-11T02:03Z",
+      "id": "603107",
+      "status": "Day-To-Day",
       "team": "Montreal Canadiens"
     },
     "603080:Montreal Canadiens": {
@@ -334,13 +355,6 @@
       "date": "2026-12-10T17:02Z",
       "id": "603067",
       "status": "Injured Reserve",
-      "team": "Montreal Canadiens"
-    },
-    "603055:Montreal Canadiens": {
-      "athlete": "David Reinbacher",
-      "date": "2026-12-10T16:21Z",
-      "id": "603055",
-      "status": "Out",
       "team": "Montreal Canadiens"
     },
     "603080:New Jersey Devils": {
@@ -588,6 +602,13 @@
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
     },
+    "603108:St. Louis Blues": {
+      "athlete": "Robert Thomas",
+      "date": "2026-12-11T03:00Z",
+      "id": "603108",
+      "status": "Day-To-Day",
+      "team": "St. Louis Blues"
+    },
     "603069:St. Louis Blues": {
       "athlete": "Tyler Tucker",
       "date": "2026-12-10T17:10Z",
@@ -609,25 +630,25 @@
       "status": "Injured Reserve",
       "team": "St. Louis Blues"
     },
+    "603202:Tampa Bay Lightning": {
+      "athlete": "Nikita Kucherov",
+      "date": "2026-12-11T14:28Z",
+      "id": "603202",
+      "status": "Day-To-Day",
+      "team": "Tampa Bay Lightning"
+    },
+    "603206:Tampa Bay Lightning": {
+      "athlete": "Anthony Cirelli",
+      "date": "2026-12-11T14:28Z",
+      "id": "603206",
+      "status": "Day-To-Day",
+      "team": "Tampa Bay Lightning"
+    },
     "603100:Tampa Bay Lightning": {
       "athlete": "Sam O'Reilly",
       "date": "2026-12-11T00:36Z",
       "id": "603100",
       "status": "Injured Reserve",
-      "team": "Tampa Bay Lightning"
-    },
-    "602964:Tampa Bay Lightning": {
-      "athlete": "Nikita Kucherov",
-      "date": "2026-12-09T17:31Z",
-      "id": "602964",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
-    "602965:Tampa Bay Lightning": {
-      "athlete": "Anthony Cirelli",
-      "date": "2026-12-09T17:31Z",
-      "id": "602965",
-      "status": "Out",
       "team": "Tampa Bay Lightning"
     },
     "602668:Tampa Bay Lightning": {
@@ -749,11 +770,11 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "603104:Vancouver Canucks": {
+    "603204:Vancouver Canucks": {
       "athlete": "Jake DeBrusk",
-      "date": "2026-12-11T01:41Z",
-      "id": "603104",
-      "status": "Out",
+      "date": "2026-12-11T14:28Z",
+      "id": "603204",
+      "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
     "602710:Vancouver Canucks": {
@@ -805,6 +826,13 @@
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
     },
+    "603109:Vegas Golden Knights": {
+      "athlete": "Tomas Hertl",
+      "date": "2026-12-11T03:02Z",
+      "id": "603109",
+      "status": "Day-To-Day",
+      "team": "Vegas Golden Knights"
+    },
     "601749:Washington Capitals": {
       "athlete": "Jakob Chychrun",
       "date": "2026-11-30T15:11Z",
@@ -819,11 +847,18 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "603058:Winnipeg Jets": {
+    "603207:Winnipeg Jets": {
       "athlete": "Alex Iafallo",
-      "date": "2026-12-10T16:40Z",
-      "id": "603058",
-      "status": "Out",
+      "date": "2026-12-11T14:28Z",
+      "id": "603207",
+      "status": "Day-To-Day",
+      "team": "Winnipeg Jets"
+    },
+    "603114:Winnipeg Jets": {
+      "athlete": "Mario Ferraro",
+      "date": "2026-12-11T03:50Z",
+      "id": "603114",
+      "status": "Day-To-Day",
       "team": "Winnipeg Jets"
     },
     "603057:Winnipeg Jets": {
