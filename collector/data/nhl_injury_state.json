@@ -497,11 +497,11 @@
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
     },
-    "603207:Philadelphia Flyers": {
+    "603243:Philadelphia Flyers": {
       "athlete": "Porter Martone",
-      "date": "2026-12-11T15:39Z",
-      "id": "603207",
-      "status": "Day-To-Day",
+      "date": "2026-12-11T20:09Z",
+      "id": "603243",
+      "status": "Out",
       "team": "Philadelphia Flyers"
     },
     "602679:Philadelphia Flyers": {
@@ -546,10 +546,10 @@
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
     },
-    "599913:San Jose Sharks": {
+    "603244:San Jose Sharks": {
       "athlete": "Igor Chernyshov",
-      "date": "2026-11-15T23:51Z",
-      "id": "599913",
+      "date": "2026-12-11T20:16Z",
+      "id": "603244",
       "status": "Injured Reserve",
       "team": "San Jose Sharks"
     },
@@ -677,13 +677,6 @@
       "date": "2026-12-10T18:18Z",
       "id": "603079",
       "status": "Day-To-Day",
-      "team": "Toronto Maple Leafs"
-    },
-    "602738:Toronto Maple Leafs": {
-      "athlete": "Gavin McKenna",
-      "date": "2026-12-08T15:43Z",
-      "id": "602738",
-      "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
     },
     "601762:Toronto Maple Leafs": {
