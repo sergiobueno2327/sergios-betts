@@ -98,11 +98,11 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "602850:Carolina Hurricanes": {
+    "603246:Carolina Hurricanes": {
       "athlete": "Nikolaj Ehlers",
-      "date": "2026-12-09T04:08Z",
-      "id": "602850",
-      "status": "Day-To-Day",
+      "date": "2026-12-11T21:54Z",
+      "id": "603246",
+      "status": "Out",
       "team": "Carolina Hurricanes"
     },
     "603233:Chicago Blackhawks": {
@@ -357,25 +357,25 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
+    "603251:New Jersey Devils": {
+      "athlete": "Brett Pesce",
+      "date": "2026-12-11T22:30Z",
+      "id": "603251",
+      "status": "Injured Reserve",
+      "team": "New Jersey Devils"
+    },
+    "603250:New Jersey Devils": {
+      "athlete": "Cody Glass",
+      "date": "2026-12-11T22:28Z",
+      "id": "603250",
+      "status": "Injured Reserve",
+      "team": "New Jersey Devils"
+    },
     "603219:New Jersey Devils": {
       "athlete": "Evan Rodrigues",
       "date": "2026-12-11T17:44Z",
       "id": "603219",
       "status": "Out",
-      "team": "New Jersey Devils"
-    },
-    "602954:New Jersey Devils": {
-      "athlete": "Cody Glass",
-      "date": "2026-12-09T16:34Z",
-      "id": "602954",
-      "status": "Out",
-      "team": "New Jersey Devils"
-    },
-    "602828:New Jersey Devils": {
-      "athlete": "Brett Pesce",
-      "date": "2026-12-08T22:28Z",
-      "id": "602828",
-      "status": "Injured Reserve",
       "team": "New Jersey Devils"
     },
     "602237:New Jersey Devils": {
@@ -595,10 +595,10 @@
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
     },
-    "603108:St. Louis Blues": {
+    "603248:St. Louis Blues": {
       "athlete": "Robert Thomas",
-      "date": "2026-12-11T03:00Z",
-      "id": "603108",
+      "date": "2026-12-11T22:08Z",
+      "id": "603248",
       "status": "Day-To-Day",
       "team": "St. Louis Blues"
     },
