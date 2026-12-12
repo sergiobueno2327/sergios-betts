@@ -280,13 +280,6 @@
       "status": "Injured Reserve",
       "team": "Florida Panthers"
     },
-    "600881:Los Angeles Kings": {
-      "athlete": "Erik Gustafsson",
-      "date": "2026-11-23T22:00Z",
-      "id": "600881",
-      "status": "Injured Reserve",
-      "team": "Los Angeles Kings"
-    },
     "603236:Minnesota Wild": {
       "athlete": "Nick Foligno",
       "date": "2026-12-11T19:08Z",
@@ -578,13 +571,6 @@
       "athlete": "Berkly Catton",
       "date": "2026-12-02T19:01Z",
       "id": "602031",
-      "status": "Injured Reserve",
-      "team": "Seattle Kraken"
-    },
-    "601511:Seattle Kraken": {
-      "athlete": "Philipp Grubauer",
-      "date": "2026-11-28T17:09Z",
-      "id": "601511",
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
     },
