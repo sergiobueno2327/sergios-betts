@@ -504,13 +504,6 @@
    "status": "Injured Reserve",
    "team": "Chicago Blackhawks"
   },
-  "602790:Dallas Stars": {
-   "athlete": "Kyle Capobianco",
-   "date": "2026-12-08T18:41Z",
-   "id": "602790",
-   "status": "Injured Reserve",
-   "team": "Dallas Stars"
-  },
   "602793:Minnesota Wild": {
    "athlete": "Yakov Trenin",
    "date": "2026-12-08T18:48Z",
@@ -518,24 +511,10 @@
    "status": "Injured Reserve",
    "team": "Minnesota Wild"
   },
-  "602795:Colorado Avalanche": {
-   "athlete": "Zachary L'Heureux",
-   "date": "2026-12-08T18:51Z",
-   "id": "602795",
-   "status": "Injured Reserve",
-   "team": "Colorado Avalanche"
-  },
   "602843:Colorado Avalanche": {
    "athlete": "Josh Manson",
    "date": "2026-12-09T01:59Z",
    "id": "602843",
-   "status": "Injured Reserve",
-   "team": "Colorado Avalanche"
-  },
-  "602941:Colorado Avalanche": {
-   "athlete": "Nathan MacKinnon",
-   "date": "2026-12-09T16:02Z",
-   "id": "602941",
    "status": "Injured Reserve",
    "team": "Colorado Avalanche"
   },
@@ -630,33 +609,12 @@
    "status": "Injured Reserve",
    "team": "Tampa Bay Lightning"
   },
-  "603109:Vegas Golden Knights": {
-   "athlete": "Tomas Hertl",
-   "date": "2026-12-11T03:02Z",
-   "id": "603109",
-   "status": "Day-To-Day",
-   "team": "Vegas Golden Knights"
-  },
-  "603112:Minnesota Wild": {
-   "athlete": "Olli Maatta",
-   "date": "2026-12-11T03:32Z",
-   "id": "603112",
-   "status": "Injured Reserve",
-   "team": "Minnesota Wild"
-  },
   "603113:Minnesota Wild": {
    "athlete": "Jonas Brodin",
    "date": "2026-12-11T03:34Z",
    "id": "603113",
    "status": "Out",
    "team": "Minnesota Wild"
-  },
-  "603115:Edmonton Oilers": {
-   "athlete": "Connor Murphy",
-   "date": "2026-12-11T03:51Z",
-   "id": "603115",
-   "status": "Day-To-Day",
-   "team": "Edmonton Oilers"
   },
   "603204:Vancouver Canucks": {
    "athlete": "Jake DeBrusk",
@@ -671,27 +629,6 @@
    "id": "603207",
    "status": "Day-To-Day",
    "team": "Winnipeg Jets"
-  },
-  "603208:Buffalo Sabres": {
-   "athlete": "Josh Norris",
-   "date": "2026-12-11T14:28Z",
-   "id": "603208",
-   "status": "Day-To-Day",
-   "team": "Buffalo Sabres"
-  },
-  "603210:Montreal Canadiens": {
-   "athlete": "David Reinbacher",
-   "date": "2026-12-11T14:28Z",
-   "id": "603210",
-   "status": "Day-To-Day",
-   "team": "Montreal Canadiens"
-  },
-  "603212:Montreal Canadiens": {
-   "athlete": "Alexandre Texier",
-   "date": "2026-12-11T16:33Z",
-   "id": "603212",
-   "status": "Day-To-Day",
-   "team": "Montreal Canadiens"
   },
   "603219:New Jersey Devils": {
    "athlete": "Evan Rodrigues",
@@ -741,13 +678,6 @@
    "id": "603244",
    "status": "Injured Reserve",
    "team": "San Jose Sharks"
-  },
-  "603248:St. Louis Blues": {
-   "athlete": "Robert Thomas",
-   "date": "2026-12-11T22:08Z",
-   "id": "603248",
-   "status": "Day-To-Day",
-   "team": "St. Louis Blues"
   },
   "603250:New Jersey Devils": {
    "athlete": "Cody Glass",
@@ -811,6 +741,41 @@
    "id": "603335",
    "status": "Out",
    "team": "Florida Panthers"
+  },
+  "603340:Colorado Avalanche": {
+   "athlete": "Zachary L'Heureux",
+   "date": "2026-12-12T17:58Z",
+   "id": "603340",
+   "status": "Injured Reserve",
+   "team": "Colorado Avalanche"
+  },
+  "603341:Dallas Stars": {
+   "athlete": "Kyle Capobianco",
+   "date": "2026-12-12T18:08Z",
+   "id": "603341",
+   "status": "Injured Reserve",
+   "team": "Dallas Stars"
+  },
+  "603349:St. Louis Blues": {
+   "athlete": "Robert Thomas",
+   "date": "2026-12-12T18:36Z",
+   "id": "603349",
+   "status": "Out",
+   "team": "St. Louis Blues"
+  },
+  "603350:Minnesota Wild": {
+   "athlete": "Kirill Kaprizov",
+   "date": "2026-12-12T18:39Z",
+   "id": "603350",
+   "status": "Injured Reserve",
+   "team": "Minnesota Wild"
+  },
+  "603351:Colorado Avalanche": {
+   "athlete": "Nathan MacKinnon",
+   "date": "2026-12-12T18:52Z",
+   "id": "603351",
+   "status": "Injured Reserve",
+   "team": "Colorado Avalanche"
   }
  }
 }
