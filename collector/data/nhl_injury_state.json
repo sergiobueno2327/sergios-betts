@@ -567,13 +567,6 @@
       "status": "Injured Reserve",
       "team": "New York Rangers"
     },
-    "603079:Toronto Maple Leafs": {
-      "athlete": "Oliver Ekman-Larsson",
-      "date": "2026-12-10T18:18Z",
-      "id": "603079",
-      "status": "Day-To-Day",
-      "team": "Toronto Maple Leafs"
-    },
     "603083:Anaheim Ducks": {
       "athlete": "Troy Terry",
       "date": "2026-12-10T19:18Z",
@@ -672,26 +665,12 @@
       "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
     },
-    "603308:Boston Bruins": {
-      "athlete": "Nikita Zadorov",
-      "date": "2026-12-12T15:07Z",
-      "id": "603308",
-      "status": "Out",
-      "team": "Boston Bruins"
-    },
     "603324:Montreal Canadiens": {
       "athlete": "Kaiden Guhle",
       "date": "2026-12-12T16:15Z",
       "id": "603324",
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
-    },
-    "603327:Chicago Blackhawks": {
-      "athlete": "Tyler Bertuzzi",
-      "date": "2026-12-12T16:37Z",
-      "id": "603327",
-      "status": "Day-To-Day",
-      "team": "Chicago Blackhawks"
     },
     "603335:Florida Panthers": {
       "athlete": "Lars Eller",
@@ -769,6 +748,27 @@
       "id": "603371",
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
+    },
+    "603383:Boston Bruins": {
+      "athlete": "Nikita Zadorov",
+      "date": "2026-12-12T22:18Z",
+      "id": "603383",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
+    },
+    "603390:Detroit Red Wings": {
+      "athlete": "John Gibson",
+      "date": "2026-12-12T23:34Z",
+      "id": "603390",
+      "status": "Out",
+      "team": "Detroit Red Wings"
+    },
+    "603392:Toronto Maple Leafs": {
+      "athlete": "Oliver Ekman-Larsson",
+      "date": "2026-12-12T23:47Z",
+      "id": "603392",
+      "status": "Out",
+      "team": "Toronto Maple Leafs"
     }
   }
 }
