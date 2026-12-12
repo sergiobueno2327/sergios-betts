@@ -14,6 +14,13 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
+    "603308:Boston Bruins": {
+      "athlete": "Nikita Zadorov",
+      "date": "2026-12-12T15:07Z",
+      "id": "603308",
+      "status": "Out",
+      "team": "Boston Bruins"
+    },
     "603205:Boston Bruins": {
       "athlete": "Will Borgen",
       "date": "2026-12-11T14:28Z",
@@ -25,13 +32,6 @@
       "athlete": "Tanner Jeannot",
       "date": "2026-12-11T14:28Z",
       "id": "603209",
-      "status": "Day-To-Day",
-      "team": "Boston Bruins"
-    },
-    "603101:Boston Bruins": {
-      "athlete": "Nikita Zadorov",
-      "date": "2026-12-11T01:18Z",
-      "id": "603101",
       "status": "Day-To-Day",
       "team": "Boston Bruins"
     },
@@ -98,11 +98,11 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "603246:Carolina Hurricanes": {
+    "603305:Carolina Hurricanes": {
       "athlete": "Nikolaj Ehlers",
-      "date": "2026-12-11T21:54Z",
-      "id": "603246",
-      "status": "Out",
+      "date": "2026-12-12T14:53Z",
+      "id": "603305",
+      "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
     },
     "603233:Chicago Blackhawks": {
@@ -259,17 +259,17 @@
       "status": "Injured Reserve",
       "team": "Edmonton Oilers"
     },
+    "603308:Florida Panthers": {
+      "athlete": "Garnet Hathaway",
+      "date": "2026-12-12T15:00Z",
+      "id": "603308",
+      "status": "Out",
+      "team": "Florida Panthers"
+    },
     "603201:Florida Panthers": {
       "athlete": "Lars Eller",
       "date": "2026-12-11T14:28Z",
       "id": "603201",
-      "status": "Day-To-Day",
-      "team": "Florida Panthers"
-    },
-    "603203:Florida Panthers": {
-      "athlete": "Garnet Hathaway",
-      "date": "2026-12-11T14:28Z",
-      "id": "603203",
       "status": "Day-To-Day",
       "team": "Florida Panthers"
     },
@@ -279,6 +279,13 @@
       "id": "600278",
       "status": "Injured Reserve",
       "team": "Florida Panthers"
+    },
+    "603306:Los Angeles Kings": {
+      "athlete": "Quinton Byfield",
+      "date": "2026-12-12T14:53Z",
+      "id": "603306",
+      "status": "Day-To-Day",
+      "team": "Los Angeles Kings"
     },
     "603236:Minnesota Wild": {
       "athlete": "Nick Foligno",
@@ -490,11 +497,11 @@
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
     },
-    "603243:Philadelphia Flyers": {
+    "603307:Philadelphia Flyers": {
       "athlete": "Porter Martone",
-      "date": "2026-12-11T20:09Z",
-      "id": "603243",
-      "status": "Out",
+      "date": "2026-12-12T14:53Z",
+      "id": "603307",
+      "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
     },
     "602679:Philadelphia Flyers": {
