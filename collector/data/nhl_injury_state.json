@@ -420,26 +420,12 @@
       "status": "Out",
       "team": "Detroit Red Wings"
     },
-    "602689:Chicago Blackhawks": {
-      "athlete": "Patrick Kane",
-      "date": "2026-12-07T17:37Z",
-      "id": "602689",
-      "status": "Injured Reserve",
-      "team": "Chicago Blackhawks"
-    },
     "602692:St. Louis Blues": {
       "athlete": "Dillon Dube",
       "date": "2026-12-07T18:05Z",
       "id": "602692",
       "status": "Injured Reserve",
       "team": "St. Louis Blues"
-    },
-    "602696:Chicago Blackhawks": {
-      "athlete": "Bowen Byram",
-      "date": "2026-12-07T18:26Z",
-      "id": "602696",
-      "status": "Injured Reserve",
-      "team": "Chicago Blackhawks"
     },
     "602700:Dallas Stars": {
       "athlete": "Lian Bichsel",
@@ -574,40 +560,12 @@
       "status": "Out",
       "team": "Anaheim Ducks"
     },
-    "603086:Colorado Avalanche": {
-      "athlete": "Scott Wedgewood",
-      "date": "2026-12-10T19:28Z",
-      "id": "603086",
-      "status": "Out",
-      "team": "Colorado Avalanche"
-    },
     "603100:Tampa Bay Lightning": {
       "athlete": "Sam O'Reilly",
       "date": "2026-12-11T00:36Z",
       "id": "603100",
       "status": "Injured Reserve",
       "team": "Tampa Bay Lightning"
-    },
-    "603219:New Jersey Devils": {
-      "athlete": "Evan Rodrigues",
-      "date": "2026-12-11T17:44Z",
-      "id": "603219",
-      "status": "Out",
-      "team": "New Jersey Devils"
-    },
-    "603224:Montreal Canadiens": {
-      "athlete": "Ivan Demidov",
-      "date": "2026-12-11T18:18Z",
-      "id": "603224",
-      "status": "Out",
-      "team": "Montreal Canadiens"
-    },
-    "603236:Minnesota Wild": {
-      "athlete": "Nick Foligno",
-      "date": "2026-12-11T19:08Z",
-      "id": "603236",
-      "status": "Out",
-      "team": "Minnesota Wild"
     },
     "603244:San Jose Sharks": {
       "athlete": "Igor Chernyshov",
@@ -672,13 +630,6 @@
       "status": "Injured Reserve",
       "team": "Dallas Stars"
     },
-    "603349:St. Louis Blues": {
-      "athlete": "Robert Thomas",
-      "date": "2026-12-12T18:36Z",
-      "id": "603349",
-      "status": "Out",
-      "team": "St. Louis Blues"
-    },
     "603351:Colorado Avalanche": {
       "athlete": "Nathan MacKinnon",
       "date": "2026-12-12T18:52Z",
@@ -686,32 +637,11 @@
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
-    "603364:Pittsburgh Penguins": {
-      "athlete": "Trevor van Riemsdyk",
-      "date": "2026-12-12T20:08Z",
-      "id": "603364",
-      "status": "Out",
-      "team": "Pittsburgh Penguins"
-    },
-    "603365:Winnipeg Jets": {
-      "athlete": "Alex Iafallo",
-      "date": "2026-12-12T20:10Z",
-      "id": "603365",
-      "status": "Out",
-      "team": "Winnipeg Jets"
-    },
     "603368:Minnesota Wild": {
       "athlete": "Kirill Kaprizov",
       "date": "2026-12-12T20:29Z",
       "id": "603368",
       "status": "Injured Reserve",
-      "team": "Minnesota Wild"
-    },
-    "603369:Minnesota Wild": {
-      "athlete": "Jonas Brodin",
-      "date": "2026-12-12T20:32Z",
-      "id": "603369",
-      "status": "Out",
       "team": "Minnesota Wild"
     },
     "603370:Minnesota Wild": {
@@ -735,20 +665,6 @@
       "status": "Injured Reserve",
       "team": "Boston Bruins"
     },
-    "603390:Detroit Red Wings": {
-      "athlete": "John Gibson",
-      "date": "2026-12-12T23:34Z",
-      "id": "603390",
-      "status": "Out",
-      "team": "Detroit Red Wings"
-    },
-    "603392:Toronto Maple Leafs": {
-      "athlete": "Oliver Ekman-Larsson",
-      "date": "2026-12-12T23:47Z",
-      "id": "603392",
-      "status": "Out",
-      "team": "Toronto Maple Leafs"
-    },
     "603399:Tampa Bay Lightning": {
       "athlete": "Nikita Kucherov",
       "date": "2026-12-13T00:43Z",
@@ -763,19 +679,110 @@
       "status": "Out",
       "team": "Tampa Bay Lightning"
     },
-    "603401:Los Angeles Kings": {
-      "athlete": "Quinton Byfield",
-      "date": "2026-12-13T01:11Z",
-      "id": "603401",
+    "603410:Florida Panthers": {
+      "athlete": "Matthew Tkachuk",
+      "date": "2026-12-13T02:08Z",
+      "id": "603410",
+      "status": "Day-To-Day",
+      "team": "Florida Panthers"
+    },
+    "603425:Chicago Blackhawks": {
+      "athlete": "Bowen Byram",
+      "date": "2026-12-13T03:26Z",
+      "id": "603425",
+      "status": "Injured Reserve",
+      "team": "Chicago Blackhawks"
+    },
+    "603426:Chicago Blackhawks": {
+      "athlete": "Patrick Kane",
+      "date": "2026-12-13T03:28Z",
+      "id": "603426",
+      "status": "Injured Reserve",
+      "team": "Chicago Blackhawks"
+    },
+    "603436:Dallas Stars": {
+      "athlete": "Tyler Myers",
+      "date": "2026-12-13T04:15Z",
+      "id": "603436",
       "status": "Out",
+      "team": "Dallas Stars"
+    },
+    "603449:Colorado Avalanche": {
+      "athlete": "Brock Nelson",
+      "date": "2026-12-13T06:12Z",
+      "id": "603449",
+      "status": "Day-To-Day",
+      "team": "Colorado Avalanche"
+    },
+    "603502:Minnesota Wild": {
+      "athlete": "Nick Foligno",
+      "date": "2026-12-13T14:25Z",
+      "id": "603502",
+      "status": "Day-To-Day",
+      "team": "Minnesota Wild"
+    },
+    "603503:Toronto Maple Leafs": {
+      "athlete": "Oliver Ekman-Larsson",
+      "date": "2026-12-13T14:25Z",
+      "id": "603503",
+      "status": "Day-To-Day",
+      "team": "Toronto Maple Leafs"
+    },
+    "603504:Minnesota Wild": {
+      "athlete": "Jonas Brodin",
+      "date": "2026-12-13T14:25Z",
+      "id": "603504",
+      "status": "Day-To-Day",
+      "team": "Minnesota Wild"
+    },
+    "603505:Detroit Red Wings": {
+      "athlete": "John Gibson",
+      "date": "2026-12-13T14:25Z",
+      "id": "603505",
+      "status": "Day-To-Day",
+      "team": "Detroit Red Wings"
+    },
+    "603506:Pittsburgh Penguins": {
+      "athlete": "Trevor van Riemsdyk",
+      "date": "2026-12-13T14:25Z",
+      "id": "603506",
+      "status": "Day-To-Day",
+      "team": "Pittsburgh Penguins"
+    },
+    "603507:New Jersey Devils": {
+      "athlete": "Evan Rodrigues",
+      "date": "2026-12-13T14:25Z",
+      "id": "603507",
+      "status": "Day-To-Day",
+      "team": "New Jersey Devils"
+    },
+    "603508:Winnipeg Jets": {
+      "athlete": "Alex Iafallo",
+      "date": "2026-12-13T14:25Z",
+      "id": "603508",
+      "status": "Day-To-Day",
+      "team": "Winnipeg Jets"
+    },
+    "603509:St. Louis Blues": {
+      "athlete": "Robert Thomas",
+      "date": "2026-12-13T14:25Z",
+      "id": "603509",
+      "status": "Day-To-Day",
+      "team": "St. Louis Blues"
+    },
+    "603510:Los Angeles Kings": {
+      "athlete": "Quinton Byfield",
+      "date": "2026-12-13T14:25Z",
+      "id": "603510",
+      "status": "Day-To-Day",
       "team": "Los Angeles Kings"
     },
-    "603403:Dallas Stars": {
-      "athlete": "Tyler Myers",
-      "date": "2026-12-13T01:46Z",
-      "id": "603403",
+    "603511:Montreal Canadiens": {
+      "athlete": "Ivan Demidov",
+      "date": "2026-12-13T14:25Z",
+      "id": "603511",
       "status": "Day-To-Day",
-      "team": "Dallas Stars"
+      "team": "Montreal Canadiens"
     }
   }
 }
