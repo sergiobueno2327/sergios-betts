@@ -476,13 +476,6 @@
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
     },
-    "602746:Chicago Blackhawks": {
-      "athlete": "Kevin Korchinski",
-      "date": "2026-12-08T16:57Z",
-      "id": "602746",
-      "status": "Injured Reserve",
-      "team": "Chicago Blackhawks"
-    },
     "602843:Colorado Avalanche": {
       "athlete": "Josh Manson",
       "date": "2026-12-09T01:59Z",
@@ -588,13 +581,6 @@
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
     },
-    "603305:Carolina Hurricanes": {
-      "athlete": "Nikolaj Ehlers",
-      "date": "2026-12-12T14:53Z",
-      "id": "603305",
-      "status": "Day-To-Day",
-      "team": "Carolina Hurricanes"
-    },
     "603307:Philadelphia Flyers": {
       "athlete": "Porter Martone",
       "date": "2026-12-12T14:53Z",
@@ -622,13 +608,6 @@
       "id": "603340",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
-    },
-    "603341:Dallas Stars": {
-      "athlete": "Kyle Capobianco",
-      "date": "2026-12-12T18:08Z",
-      "id": "603341",
-      "status": "Injured Reserve",
-      "team": "Dallas Stars"
     },
     "603351:Colorado Avalanche": {
       "athlete": "Nathan MacKinnon",
@@ -721,13 +700,6 @@
       "status": "Day-To-Day",
       "team": "Minnesota Wild"
     },
-    "603503:Toronto Maple Leafs": {
-      "athlete": "Oliver Ekman-Larsson",
-      "date": "2026-12-13T14:25Z",
-      "id": "603503",
-      "status": "Day-To-Day",
-      "team": "Toronto Maple Leafs"
-    },
     "603504:Minnesota Wild": {
       "athlete": "Jonas Brodin",
       "date": "2026-12-13T14:25Z",
@@ -783,6 +755,20 @@
       "id": "603511",
       "status": "Day-To-Day",
       "team": "Montreal Canadiens"
+    },
+    "603530:Toronto Maple Leafs": {
+      "athlete": "Oliver Ekman-Larsson",
+      "date": "2026-12-13T16:13Z",
+      "id": "603530",
+      "status": "Injured Reserve",
+      "team": "Toronto Maple Leafs"
+    },
+    "603543:Boston Bruins": {
+      "athlete": "Hampus Lindholm",
+      "date": "2026-12-13T17:12Z",
+      "id": "603543",
+      "status": "Out",
+      "team": "Boston Bruins"
     }
   }
 }
