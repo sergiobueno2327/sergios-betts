@@ -21,13 +21,6 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "594142:San Jose Sharks": {
-      "athlete": "Kyle Keyser",
-      "date": "2026-09-28T22:10Z",
-      "id": "594142",
-      "status": "Injured Reserve",
-      "team": "San Jose Sharks"
-    },
     "594156:New York Rangers": {
       "athlete": "Adam Sykora",
       "date": "2026-09-29T01:35Z",
@@ -504,13 +497,6 @@
       "status": "Injured Reserve",
       "team": "Calgary Flames"
     },
-    "603054:New York Islanders": {
-      "athlete": "Ryan Pulock",
-      "date": "2026-12-10T16:19Z",
-      "id": "603054",
-      "status": "Out",
-      "team": "New York Islanders"
-    },
     "603057:Winnipeg Jets": {
       "athlete": "Dylan DeMelo",
       "date": "2026-12-10T16:38Z",
@@ -769,6 +755,27 @@
       "id": "603543",
       "status": "Out",
       "team": "Boston Bruins"
+    },
+    "603544:New York Islanders": {
+      "athlete": "Ryan Pulock",
+      "date": "2026-12-13T17:45Z",
+      "id": "603544",
+      "status": "Out",
+      "team": "New York Islanders"
+    },
+    "603545:Philadelphia Flyers": {
+      "athlete": "Cam York",
+      "date": "2026-12-13T17:54Z",
+      "id": "603545",
+      "status": "Day-To-Day",
+      "team": "Philadelphia Flyers"
+    },
+    "603546:Philadelphia Flyers": {
+      "athlete": "Travis Konecny",
+      "date": "2026-12-13T18:00Z",
+      "id": "603546",
+      "status": "Day-To-Day",
+      "team": "Philadelphia Flyers"
     }
   }
 }
