@@ -595,20 +595,6 @@
       "status": "Out",
       "team": "New Jersey Devils"
     },
-    "603221:Tampa Bay Lightning": {
-      "athlete": "Anthony Cirelli",
-      "date": "2026-12-11T18:05Z",
-      "id": "603221",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
-    "603222:Tampa Bay Lightning": {
-      "athlete": "Nikita Kucherov",
-      "date": "2026-12-11T18:13Z",
-      "id": "603222",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
     "603224:Montreal Canadiens": {
       "athlete": "Ivan Demidov",
       "date": "2026-12-11T18:18Z",
@@ -650,13 +636,6 @@
       "id": "603305",
       "status": "Day-To-Day",
       "team": "Carolina Hurricanes"
-    },
-    "603306:Los Angeles Kings": {
-      "athlete": "Quinton Byfield",
-      "date": "2026-12-12T14:53Z",
-      "id": "603306",
-      "status": "Day-To-Day",
-      "team": "Los Angeles Kings"
     },
     "603307:Philadelphia Flyers": {
       "athlete": "Porter Martone",
@@ -769,6 +748,34 @@
       "id": "603392",
       "status": "Out",
       "team": "Toronto Maple Leafs"
+    },
+    "603399:Tampa Bay Lightning": {
+      "athlete": "Nikita Kucherov",
+      "date": "2026-12-13T00:43Z",
+      "id": "603399",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "603400:Tampa Bay Lightning": {
+      "athlete": "Anthony Cirelli",
+      "date": "2026-12-13T00:46Z",
+      "id": "603400",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "603401:Los Angeles Kings": {
+      "athlete": "Quinton Byfield",
+      "date": "2026-12-13T01:11Z",
+      "id": "603401",
+      "status": "Out",
+      "team": "Los Angeles Kings"
+    },
+    "603403:Dallas Stars": {
+      "athlete": "Tyler Myers",
+      "date": "2026-12-13T01:46Z",
+      "id": "603403",
+      "status": "Day-To-Day",
+      "team": "Dallas Stars"
     }
   }
 }
