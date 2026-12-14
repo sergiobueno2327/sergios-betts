@@ -105,24 +105,10 @@
       "status": "Injured Reserve",
       "team": "Chicago Blackhawks"
     },
-    "603449:Colorado Avalanche": {
-      "athlete": "Brock Nelson",
-      "date": "2026-12-13T06:12Z",
-      "id": "603449",
-      "status": "Day-To-Day",
-      "team": "Colorado Avalanche"
-    },
     "603351:Colorado Avalanche": {
       "athlete": "Nathan MacKinnon",
       "date": "2026-12-12T18:52Z",
       "id": "603351",
-      "status": "Injured Reserve",
-      "team": "Colorado Avalanche"
-    },
-    "603340:Colorado Avalanche": {
-      "athlete": "Zachary L'Heureux",
-      "date": "2026-12-12T17:58Z",
-      "id": "603340",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
@@ -244,20 +230,6 @@
       "id": "603510",
       "status": "Day-To-Day",
       "team": "Los Angeles Kings"
-    },
-    "603502:Minnesota Wild": {
-      "athlete": "Nick Foligno",
-      "date": "2026-12-13T14:25Z",
-      "id": "603502",
-      "status": "Day-To-Day",
-      "team": "Minnesota Wild"
-    },
-    "603504:Minnesota Wild": {
-      "athlete": "Jonas Brodin",
-      "date": "2026-12-13T14:25Z",
-      "id": "603504",
-      "status": "Day-To-Day",
-      "team": "Minnesota Wild"
     },
     "603370:Minnesota Wild": {
       "athlete": "Yakov Trenin",
@@ -434,11 +406,11 @@
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
     },
-    "603637:Philadelphia Flyers": {
+    "603657:Philadelphia Flyers": {
       "athlete": "Porter Martone",
-      "date": "2026-12-14T15:46Z",
-      "id": "603637",
-      "status": "Day-To-Day",
+      "date": "2026-12-14T19:14Z",
+      "id": "603657",
+      "status": "Out",
       "team": "Philadelphia Flyers"
     },
     "602679:Philadelphia Flyers": {
@@ -482,6 +454,13 @@
       "id": "593985",
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
+    },
+    "603661:San Jose Sharks": {
+      "athlete": "Tyler Toffoli",
+      "date": "2026-12-14T19:30Z",
+      "id": "603661",
+      "status": "Out",
+      "team": "San Jose Sharks"
     },
     "603244:San Jose Sharks": {
       "athlete": "Igor Chernyshov",
@@ -669,13 +648,6 @@
       "athlete": "Jake DeBrusk",
       "date": "2026-12-12T20:38Z",
       "id": "603371",
-      "status": "Injured Reserve",
-      "team": "Vancouver Canucks"
-    },
-    "602704:Vancouver Canucks": {
-      "athlete": "Brendan Gallagher",
-      "date": "2026-12-07T18:39Z",
-      "id": "602704",
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
     },
