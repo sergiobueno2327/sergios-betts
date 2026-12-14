@@ -581,13 +581,6 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
-    "603335:Florida Panthers": {
-      "athlete": "Lars Eller",
-      "date": "2026-12-12T17:29Z",
-      "id": "603335",
-      "status": "Out",
-      "team": "Florida Panthers"
-    },
     "603340:Colorado Avalanche": {
       "athlete": "Zachary L'Heureux",
       "date": "2026-12-12T17:58Z",
@@ -629,20 +622,6 @@
       "id": "603383",
       "status": "Injured Reserve",
       "team": "Boston Bruins"
-    },
-    "603399:Tampa Bay Lightning": {
-      "athlete": "Nikita Kucherov",
-      "date": "2026-12-13T00:43Z",
-      "id": "603399",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
-    "603400:Tampa Bay Lightning": {
-      "athlete": "Anthony Cirelli",
-      "date": "2026-12-13T00:46Z",
-      "id": "603400",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
     },
     "603410:Florida Panthers": {
       "athlete": "Matthew Tkachuk",
@@ -742,13 +721,6 @@
       "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
     },
-    "603543:Boston Bruins": {
-      "athlete": "Hampus Lindholm",
-      "date": "2026-12-13T17:12Z",
-      "id": "603543",
-      "status": "Out",
-      "team": "Boston Bruins"
-    },
     "603544:New York Islanders": {
       "athlete": "Ryan Pulock",
       "date": "2026-12-13T17:45Z",
@@ -763,12 +735,33 @@
       "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
     },
-    "603546:Philadelphia Flyers": {
-      "athlete": "Travis Konecny",
-      "date": "2026-12-13T18:00Z",
-      "id": "603546",
+    "603635:Florida Panthers": {
+      "athlete": "Lars Eller",
+      "date": "2026-12-14T14:56Z",
+      "id": "603635",
       "status": "Day-To-Day",
-      "team": "Philadelphia Flyers"
+      "team": "Florida Panthers"
+    },
+    "603636:Tampa Bay Lightning": {
+      "athlete": "Nikita Kucherov",
+      "date": "2026-12-14T14:57Z",
+      "id": "603636",
+      "status": "Day-To-Day",
+      "team": "Tampa Bay Lightning"
+    },
+    "603637:Boston Bruins": {
+      "athlete": "Hampus Lindholm",
+      "date": "2026-12-14T14:57Z",
+      "id": "603637",
+      "status": "Day-To-Day",
+      "team": "Boston Bruins"
+    },
+    "603638:Tampa Bay Lightning": {
+      "athlete": "Anthony Cirelli",
+      "date": "2026-12-14T14:57Z",
+      "id": "603638",
+      "status": "Day-To-Day",
+      "team": "Tampa Bay Lightning"
     }
   }
 }
