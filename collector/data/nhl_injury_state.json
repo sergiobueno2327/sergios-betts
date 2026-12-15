@@ -595,27 +595,6 @@
       "status": "Out",
       "team": "Dallas Stars"
     },
-    "603507:New Jersey Devils": {
-      "athlete": "Evan Rodrigues",
-      "date": "2026-12-13T14:25Z",
-      "id": "603507",
-      "status": "Day-To-Day",
-      "team": "New Jersey Devils"
-    },
-    "603508:Winnipeg Jets": {
-      "athlete": "Alex Iafallo",
-      "date": "2026-12-13T14:25Z",
-      "id": "603508",
-      "status": "Day-To-Day",
-      "team": "Winnipeg Jets"
-    },
-    "603530:Toronto Maple Leafs": {
-      "athlete": "Oliver Ekman-Larsson",
-      "date": "2026-12-13T16:13Z",
-      "id": "603530",
-      "status": "Injured Reserve",
-      "team": "Toronto Maple Leafs"
-    },
     "603544:New York Islanders": {
       "athlete": "Ryan Pulock",
       "date": "2026-12-13T17:45Z",
@@ -636,13 +615,6 @@
       "id": "603662",
       "status": "Injured Reserve",
       "team": "San Jose Sharks"
-    },
-    "603663:Vegas Golden Knights": {
-      "athlete": "Brett Howden",
-      "date": "2026-12-14T20:36Z",
-      "id": "603663",
-      "status": "Out",
-      "team": "Vegas Golden Knights"
     },
     "603665:Pittsburgh Penguins": {
       "athlete": "Trevor van Riemsdyk",
@@ -665,13 +637,6 @@
       "status": "Day-To-Day",
       "team": "Edmonton Oilers"
     },
-    "603688:San Jose Sharks": {
-      "athlete": "Tyler Toffoli",
-      "date": "2026-12-15T14:24Z",
-      "id": "603688",
-      "status": "Day-To-Day",
-      "team": "San Jose Sharks"
-    },
     "603689:Philadelphia Flyers": {
       "athlete": "Porter Martone",
       "date": "2026-12-15T14:24Z",
@@ -691,13 +656,6 @@
       "date": "2026-12-15T16:02Z",
       "id": "603701",
       "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
-    "603708:Tampa Bay Lightning": {
-      "athlete": "Sam O'Reilly",
-      "date": "2026-12-15T16:53Z",
-      "id": "603708",
-      "status": "Injured Reserve",
       "team": "Tampa Bay Lightning"
     },
     "603710:Detroit Red Wings": {
@@ -720,6 +678,13 @@
       "id": "603717",
       "status": "Out",
       "team": "St. Louis Blues"
+    },
+    "603751:Vegas Golden Knights": {
+      "athlete": "Brett Howden",
+      "date": "2026-12-15T19:06Z",
+      "id": "603751",
+      "status": "Injured Reserve",
+      "team": "Vegas Golden Knights"
     }
   }
 }
