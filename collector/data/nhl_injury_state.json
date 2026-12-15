@@ -539,13 +539,6 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
-    "603351:Colorado Avalanche": {
-      "athlete": "Nathan MacKinnon",
-      "date": "2026-12-12T18:52Z",
-      "id": "603351",
-      "status": "Injured Reserve",
-      "team": "Colorado Avalanche"
-    },
     "603368:Minnesota Wild": {
       "athlete": "Kirill Kaprizov",
       "date": "2026-12-12T20:29Z",
@@ -685,6 +678,20 @@
       "id": "603751",
       "status": "Injured Reserve",
       "team": "Vegas Golden Knights"
+    },
+    "603755:Vegas Golden Knights": {
+      "athlete": "Victor Olofsson",
+      "date": "2026-12-15T20:22Z",
+      "id": "603755",
+      "status": "Day-To-Day",
+      "team": "Vegas Golden Knights"
+    },
+    "603756:Colorado Avalanche": {
+      "athlete": "Nathan MacKinnon",
+      "date": "2026-12-15T20:25Z",
+      "id": "603756",
+      "status": "Injured Reserve",
+      "team": "Colorado Avalanche"
     }
   }
 }
