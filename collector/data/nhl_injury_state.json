@@ -336,13 +336,6 @@
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
     },
-    "602237:New Jersey Devils": {
-      "athlete": "Jesper Bratt",
-      "date": "2026-12-04T17:07Z",
-      "id": "602237",
-      "status": "Injured Reserve",
-      "team": "New Jersey Devils"
-    },
     "602305:Detroit Red Wings": {
       "athlete": "Mason Appleton",
       "date": "2026-12-05T03:26Z",
@@ -483,13 +476,6 @@
       "status": "Injured Reserve",
       "team": "Boston Bruins"
     },
-    "603002:Calgary Flames": {
-      "athlete": "Jonathan Huberdeau",
-      "date": "2026-12-09T23:29Z",
-      "id": "603002",
-      "status": "Injured Reserve",
-      "team": "Calgary Flames"
-    },
     "603057:Winnipeg Jets": {
       "athlete": "Dylan DeMelo",
       "date": "2026-12-10T16:38Z",
@@ -531,13 +517,6 @@
       "id": "603083",
       "status": "Out",
       "team": "Anaheim Ducks"
-    },
-    "603100:Tampa Bay Lightning": {
-      "athlete": "Sam O'Reilly",
-      "date": "2026-12-11T00:36Z",
-      "id": "603100",
-      "status": "Injured Reserve",
-      "team": "Tampa Bay Lightning"
     },
     "603250:New Jersey Devils": {
       "athlete": "Cody Glass",
@@ -616,13 +595,6 @@
       "status": "Out",
       "team": "Dallas Stars"
     },
-    "603505:Detroit Red Wings": {
-      "athlete": "John Gibson",
-      "date": "2026-12-13T14:25Z",
-      "id": "603505",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
-    },
     "603507:New Jersey Devils": {
       "athlete": "Evan Rodrigues",
       "date": "2026-12-13T14:25Z",
@@ -637,13 +609,6 @@
       "status": "Day-To-Day",
       "team": "Winnipeg Jets"
     },
-    "603510:Los Angeles Kings": {
-      "athlete": "Quinton Byfield",
-      "date": "2026-12-13T14:25Z",
-      "id": "603510",
-      "status": "Day-To-Day",
-      "team": "Los Angeles Kings"
-    },
     "603530:Toronto Maple Leafs": {
       "athlete": "Oliver Ekman-Larsson",
       "date": "2026-12-13T16:13Z",
@@ -657,27 +622,6 @@
       "id": "603544",
       "status": "Out",
       "team": "New York Islanders"
-    },
-    "603636:Tampa Bay Lightning": {
-      "athlete": "Nikita Kucherov",
-      "date": "2026-12-14T14:57Z",
-      "id": "603636",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
-    "603637:Boston Bruins": {
-      "athlete": "Hampus Lindholm",
-      "date": "2026-12-14T14:57Z",
-      "id": "603637",
-      "status": "Day-To-Day",
-      "team": "Boston Bruins"
-    },
-    "603638:Tampa Bay Lightning": {
-      "athlete": "Anthony Cirelli",
-      "date": "2026-12-14T14:57Z",
-      "id": "603638",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
     },
     "603647:Florida Panthers": {
       "athlete": "Matthew Tkachuk",
@@ -734,6 +678,48 @@
       "id": "603689",
       "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
+    },
+    "603700:Tampa Bay Lightning": {
+      "athlete": "Nikita Kucherov",
+      "date": "2026-12-15T15:58Z",
+      "id": "603700",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "603701:Tampa Bay Lightning": {
+      "athlete": "Anthony Cirelli",
+      "date": "2026-12-15T16:02Z",
+      "id": "603701",
+      "status": "Day-To-Day",
+      "team": "Tampa Bay Lightning"
+    },
+    "603708:Tampa Bay Lightning": {
+      "athlete": "Sam O'Reilly",
+      "date": "2026-12-15T16:53Z",
+      "id": "603708",
+      "status": "Injured Reserve",
+      "team": "Tampa Bay Lightning"
+    },
+    "603710:Detroit Red Wings": {
+      "athlete": "John Gibson",
+      "date": "2026-12-15T17:04Z",
+      "id": "603710",
+      "status": "Out",
+      "team": "Detroit Red Wings"
+    },
+    "603714:Boston Bruins": {
+      "athlete": "Hampus Lindholm",
+      "date": "2026-12-15T17:17Z",
+      "id": "603714",
+      "status": "Out",
+      "team": "Boston Bruins"
+    },
+    "603717:St. Louis Blues": {
+      "athlete": "Robert Thomas",
+      "date": "2026-12-15T17:28Z",
+      "id": "603717",
+      "status": "Out",
+      "team": "St. Louis Blues"
     }
   }
 }
