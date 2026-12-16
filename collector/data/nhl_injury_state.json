@@ -49,13 +49,6 @@
       "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
     },
-    "594179:Edmonton Oilers": {
-      "athlete": "Frederik Andersen",
-      "date": "2026-09-29T17:53Z",
-      "id": "594179",
-      "status": "Injured Reserve",
-      "team": "Edmonton Oilers"
-    },
     "594184:New York Rangers": {
       "athlete": "Aidan Thompson",
       "date": "2026-09-29T16:39Z",
@@ -713,6 +706,13 @@
       "id": "603888",
       "status": "Day-To-Day",
       "team": "St. Louis Blues"
+    },
+    "603900:Edmonton Oilers": {
+      "athlete": "Frederik Andersen",
+      "date": "2026-12-16T23:07Z",
+      "id": "603900",
+      "status": "Injured Reserve",
+      "team": "Edmonton Oilers"
     }
   }
 }
