@@ -399,13 +399,6 @@
       "status": "Injured Reserve",
       "team": "Philadelphia Flyers"
     },
-    "602686:Detroit Red Wings": {
-      "athlete": "Michael Rasmussen",
-      "date": "2026-12-07T17:30Z",
-      "id": "602686",
-      "status": "Out",
-      "team": "Detroit Red Wings"
-    },
     "602692:St. Louis Blues": {
       "athlete": "Dillon Dube",
       "date": "2026-12-07T18:05Z",
@@ -595,13 +588,6 @@
       "status": "Out",
       "team": "New York Islanders"
     },
-    "603647:Florida Panthers": {
-      "athlete": "Matthew Tkachuk",
-      "date": "2026-12-14T17:34Z",
-      "id": "603647",
-      "status": "Out",
-      "team": "Florida Panthers"
-    },
     "603662:San Jose Sharks": {
       "athlete": "Igor Chernyshov",
       "date": "2026-12-14T19:55Z",
@@ -637,33 +623,12 @@
       "status": "Day-To-Day",
       "team": "Philadelphia Flyers"
     },
-    "603700:Tampa Bay Lightning": {
-      "athlete": "Nikita Kucherov",
-      "date": "2026-12-15T15:58Z",
-      "id": "603700",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
-    "603710:Detroit Red Wings": {
-      "athlete": "John Gibson",
-      "date": "2026-12-15T17:04Z",
-      "id": "603710",
-      "status": "Out",
-      "team": "Detroit Red Wings"
-    },
     "603714:Boston Bruins": {
       "athlete": "Hampus Lindholm",
       "date": "2026-12-15T17:17Z",
       "id": "603714",
       "status": "Out",
       "team": "Boston Bruins"
-    },
-    "603717:St. Louis Blues": {
-      "athlete": "Robert Thomas",
-      "date": "2026-12-15T17:28Z",
-      "id": "603717",
-      "status": "Out",
-      "team": "St. Louis Blues"
     },
     "603751:Vegas Golden Knights": {
       "athlete": "Brett Howden",
@@ -686,12 +651,54 @@
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
     },
-    "603763:Tampa Bay Lightning": {
+    "603765:Calgary Flames": {
+      "athlete": "Jonathan Huberdeau",
+      "date": "2026-12-16T03:14Z",
+      "id": "603765",
+      "status": "Day-To-Day",
+      "team": "Calgary Flames"
+    },
+    "603766:Tampa Bay Lightning": {
       "athlete": "Andrei Vasilevskiy",
-      "date": "2026-12-16T01:29Z",
-      "id": "603763",
-      "status": "Out",
+      "date": "2026-12-16T03:29Z",
+      "id": "603766",
+      "status": "Day-To-Day",
       "team": "Tampa Bay Lightning"
+    },
+    "603822:Detroit Red Wings": {
+      "athlete": "John Gibson",
+      "date": "2026-12-16T14:26Z",
+      "id": "603822",
+      "status": "Day-To-Day",
+      "team": "Detroit Red Wings"
+    },
+    "603823:Tampa Bay Lightning": {
+      "athlete": "Nikita Kucherov",
+      "date": "2026-12-16T14:26Z",
+      "id": "603823",
+      "status": "Day-To-Day",
+      "team": "Tampa Bay Lightning"
+    },
+    "603824:Florida Panthers": {
+      "athlete": "Matthew Tkachuk",
+      "date": "2026-12-16T14:26Z",
+      "id": "603824",
+      "status": "Day-To-Day",
+      "team": "Florida Panthers"
+    },
+    "603825:Detroit Red Wings": {
+      "athlete": "Michael Rasmussen",
+      "date": "2026-12-16T14:26Z",
+      "id": "603825",
+      "status": "Day-To-Day",
+      "team": "Detroit Red Wings"
+    },
+    "603826:St. Louis Blues": {
+      "athlete": "Robert Thomas",
+      "date": "2026-12-16T14:26Z",
+      "id": "603826",
+      "status": "Day-To-Day",
+      "team": "St. Louis Blues"
     }
   }
 }
