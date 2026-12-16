@@ -685,6 +685,13 @@
       "id": "603756",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
+    },
+    "603763:Tampa Bay Lightning": {
+      "athlete": "Andrei Vasilevskiy",
+      "date": "2026-12-16T01:29Z",
+      "id": "603763",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
     }
   }
 }
