@@ -609,13 +609,6 @@
       "status": "Day-To-Day",
       "team": "Edmonton Oilers"
     },
-    "603689:Philadelphia Flyers": {
-      "athlete": "Porter Martone",
-      "date": "2026-12-15T14:24Z",
-      "id": "603689",
-      "status": "Day-To-Day",
-      "team": "Philadelphia Flyers"
-    },
     "603714:Boston Bruins": {
       "athlete": "Hampus Lindholm",
       "date": "2026-12-15T17:17Z",
@@ -643,13 +636,6 @@
       "id": "603756",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
-    },
-    "603765:Calgary Flames": {
-      "athlete": "Jonathan Huberdeau",
-      "date": "2026-12-16T03:14Z",
-      "id": "603765",
-      "status": "Day-To-Day",
-      "team": "Calgary Flames"
     },
     "603766:Tampa Bay Lightning": {
       "athlete": "Andrei Vasilevskiy",
@@ -686,19 +672,47 @@
       "status": "Day-To-Day",
       "team": "Detroit Red Wings"
     },
-    "603826:St. Louis Blues": {
-      "athlete": "Robert Thomas",
-      "date": "2026-12-16T14:26Z",
-      "id": "603826",
-      "status": "Day-To-Day",
-      "team": "St. Louis Blues"
-    },
     "603864:Pittsburgh Penguins": {
       "athlete": "Egor Chinakhov",
       "date": "2026-12-16T16:58Z",
       "id": "603864",
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
+    },
+    "603869:Calgary Flames": {
+      "athlete": "Jonathan Huberdeau",
+      "date": "2026-12-16T18:14Z",
+      "id": "603869",
+      "status": "Day-To-Day",
+      "team": "Calgary Flames"
+    },
+    "603870:Philadelphia Flyers": {
+      "athlete": "Porter Martone",
+      "date": "2026-12-16T18:16Z",
+      "id": "603870",
+      "status": "Day-To-Day",
+      "team": "Philadelphia Flyers"
+    },
+    "603878:Colorado Avalanche": {
+      "athlete": "Logan O'Connor",
+      "date": "2026-12-16T18:36Z",
+      "id": "603878",
+      "status": "Out",
+      "team": "Colorado Avalanche"
+    },
+    "603883:Pittsburgh Penguins": {
+      "athlete": "Owen Pickering",
+      "date": "2026-12-16T18:54Z",
+      "id": "603883",
+      "status": "Out",
+      "team": "Pittsburgh Penguins"
+    },
+    "603888:St. Louis Blues": {
+      "athlete": "Robert Thomas",
+      "date": "2026-12-16T19:00Z",
+      "id": "603888",
+      "status": "Day-To-Day",
+      "team": "St. Louis Blues"
     }
   }
 }
