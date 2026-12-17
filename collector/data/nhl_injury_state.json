@@ -469,13 +469,6 @@
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
     },
-    "603324:Montreal Canadiens": {
-      "athlete": "Kaiden Guhle",
-      "date": "2026-12-12T16:15Z",
-      "id": "603324",
-      "status": "Injured Reserve",
-      "team": "Montreal Canadiens"
-    },
     "603368:Minnesota Wild": {
       "athlete": "Kirill Kaprizov",
       "date": "2026-12-12T20:29Z",
@@ -545,20 +538,6 @@
       "id": "603665",
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
-    },
-    "603669:Edmonton Oilers": {
-      "athlete": "Trent Frederic",
-      "date": "2026-12-15T03:57Z",
-      "id": "603669",
-      "status": "Day-To-Day",
-      "team": "Edmonton Oilers"
-    },
-    "603714:Boston Bruins": {
-      "athlete": "Hampus Lindholm",
-      "date": "2026-12-15T17:17Z",
-      "id": "603714",
-      "status": "Out",
-      "team": "Boston Bruins"
     },
     "603751:Vegas Golden Knights": {
       "athlete": "Brett Howden",
@@ -672,26 +651,12 @@
       "status": "Out",
       "team": "Colorado Avalanche"
     },
-    "603958:Montreal Canadiens": {
-      "athlete": "Ivan Demidov",
-      "date": "2026-12-17T14:37Z",
-      "id": "603958",
-      "status": "Day-To-Day",
-      "team": "Montreal Canadiens"
-    },
     "603963:Tampa Bay Lightning": {
       "athlete": "Andrei Vasilevskiy",
       "date": "2026-12-17T16:00Z",
       "id": "603963",
       "status": "Out",
       "team": "Tampa Bay Lightning"
-    },
-    "603965:Boston Bruins": {
-      "athlete": "David Pastrnak",
-      "date": "2026-12-17T16:05Z",
-      "id": "603965",
-      "status": "Injured Reserve",
-      "team": "Boston Bruins"
     },
     "603967:Tampa Bay Lightning": {
       "athlete": "Nikita Kucherov",
@@ -721,12 +686,40 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
-    "603977:Utah Mammoth": {
+    "603979:Montreal Canadiens": {
+      "athlete": "Kaiden Guhle",
+      "date": "2026-12-17T17:46Z",
+      "id": "603979",
+      "status": "Injured Reserve",
+      "team": "Montreal Canadiens"
+    },
+    "603982:Edmonton Oilers": {
+      "athlete": "Trent Frederic",
+      "date": "2026-12-17T18:15Z",
+      "id": "603982",
+      "status": "Out",
+      "team": "Edmonton Oilers"
+    },
+    "603986:Montreal Canadiens": {
+      "athlete": "Ivan Demidov",
+      "date": "2026-12-17T18:27Z",
+      "id": "603986",
+      "status": "Out",
+      "team": "Montreal Canadiens"
+    },
+    "603990:Utah Mammoth": {
       "athlete": "Mikhail Sergachev",
-      "date": "2026-12-17T17:40Z",
-      "id": "603977",
+      "date": "2026-12-17T18:42Z",
+      "id": "603990",
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
+    },
+    "603992:Boston Bruins": {
+      "athlete": "Hampus Lindholm",
+      "date": "2026-12-17T19:34Z",
+      "id": "603992",
+      "status": "Injured Reserve",
+      "team": "Boston Bruins"
     }
   }
 }
