@@ -182,13 +182,6 @@
       "status": "Injured Reserve",
       "team": "New York Rangers"
     },
-    "600787:Detroit Red Wings": {
-      "athlete": "Sam Montembeault",
-      "date": "2026-11-23T02:02Z",
-      "id": "600787",
-      "status": "Injured Reserve",
-      "team": "Detroit Red Wings"
-    },
     "600894:Chicago Blackhawks": {
       "athlete": "Connor Bedard",
       "date": "2026-11-24T02:56Z",
@@ -349,13 +342,6 @@
       "id": "602412",
       "status": "Injured Reserve",
       "team": "New York Rangers"
-    },
-    "602415:Colorado Avalanche": {
-      "athlete": "Mackenzie Blackwood",
-      "date": "2026-12-05T22:05Z",
-      "id": "602415",
-      "status": "Out",
-      "team": "Colorado Avalanche"
     },
     "602422:Buffalo Sabres": {
       "athlete": "Mattias Samuelsson",
@@ -588,13 +574,6 @@
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
     },
-    "603667:Montreal Canadiens": {
-      "athlete": "Ivan Demidov",
-      "date": "2026-12-15T00:17Z",
-      "id": "603667",
-      "status": "Out",
-      "team": "Montreal Canadiens"
-    },
     "603669:Edmonton Oilers": {
       "athlete": "Trent Frederic",
       "date": "2026-12-15T03:57Z",
@@ -614,13 +593,6 @@
       "date": "2026-12-15T19:06Z",
       "id": "603751",
       "status": "Injured Reserve",
-      "team": "Vegas Golden Knights"
-    },
-    "603755:Vegas Golden Knights": {
-      "athlete": "Victor Olofsson",
-      "date": "2026-12-15T20:22Z",
-      "id": "603755",
-      "status": "Day-To-Day",
       "team": "Vegas Golden Knights"
     },
     "603756:Colorado Avalanche": {
@@ -657,13 +629,6 @@
       "id": "603824",
       "status": "Day-To-Day",
       "team": "Florida Panthers"
-    },
-    "603825:Detroit Red Wings": {
-      "athlete": "Michael Rasmussen",
-      "date": "2026-12-16T14:26Z",
-      "id": "603825",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
     },
     "603864:Pittsburgh Penguins": {
       "athlete": "Egor Chinakhov",
@@ -706,6 +671,62 @@
       "id": "603900",
       "status": "Injured Reserve",
       "team": "Edmonton Oilers"
+    },
+    "603904:Colorado Avalanche": {
+      "athlete": "Trent Miner",
+      "date": "2026-12-17T02:01Z",
+      "id": "603904",
+      "status": "Out",
+      "team": "Colorado Avalanche"
+    },
+    "603908:Vancouver Canucks": {
+      "athlete": "Elias Pettersson",
+      "date": "2026-12-17T03:13Z",
+      "id": "603908",
+      "status": "Day-To-Day",
+      "team": "Vancouver Canucks"
+    },
+    "603915:Anaheim Ducks": {
+      "athlete": "Jeff Malott",
+      "date": "2026-12-17T05:15Z",
+      "id": "603915",
+      "status": "Day-To-Day",
+      "team": "Anaheim Ducks"
+    },
+    "603953:Detroit Red Wings": {
+      "athlete": "Michael Rasmussen",
+      "date": "2026-12-17T13:57Z",
+      "id": "603953",
+      "status": "Out",
+      "team": "Detroit Red Wings"
+    },
+    "603955:Vegas Golden Knights": {
+      "athlete": "Victor Olofsson",
+      "date": "2026-12-17T14:12Z",
+      "id": "603955",
+      "status": "Day-To-Day",
+      "team": "Vegas Golden Knights"
+    },
+    "603956:Vancouver Canucks": {
+      "athlete": "Tom Willander",
+      "date": "2026-12-17T14:12Z",
+      "id": "603956",
+      "status": "Day-To-Day",
+      "team": "Vancouver Canucks"
+    },
+    "603957:Colorado Avalanche": {
+      "athlete": "Mackenzie Blackwood",
+      "date": "2026-12-17T14:35Z",
+      "id": "603957",
+      "status": "Out",
+      "team": "Colorado Avalanche"
+    },
+    "603958:Montreal Canadiens": {
+      "athlete": "Ivan Demidov",
+      "date": "2026-12-17T14:37Z",
+      "id": "603958",
+      "status": "Day-To-Day",
+      "team": "Montreal Canadiens"
     }
   }
 }
