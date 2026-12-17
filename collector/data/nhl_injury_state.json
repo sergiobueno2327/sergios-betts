@@ -574,13 +574,6 @@
       "status": "Out",
       "team": "Pittsburgh Penguins"
     },
-    "603888:St. Louis Blues": {
-      "athlete": "Robert Thomas",
-      "date": "2026-12-16T19:00Z",
-      "id": "603888",
-      "status": "Day-To-Day",
-      "team": "St. Louis Blues"
-    },
     "603900:Edmonton Oilers": {
       "athlete": "Frederik Andersen",
       "date": "2026-12-16T23:07Z",
@@ -603,6 +596,13 @@
       "team": "Vancouver Canucks"
     },
     "603953:Detroit Red Wings": {
+      "athlete": "Sam Montembeault",
+      "date": "2026-12-17T14:30Z",
+      "id": "603953",
+      "status": "Injured Reserve",
+      "team": "Detroit Red Wings"
+    },
+    "603953:Detroit Red Wings#2": {
       "athlete": "Michael Rasmussen",
       "date": "2026-12-17T13:57Z",
       "id": "603953",
@@ -635,13 +635,6 @@
       "date": "2026-12-17T16:00Z",
       "id": "603963",
       "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
-    "603967:Tampa Bay Lightning": {
-      "athlete": "Nikita Kucherov",
-      "date": "2026-12-17T16:10Z",
-      "id": "603967",
-      "status": "Day-To-Day",
       "team": "Tampa Bay Lightning"
     },
     "603968:Pittsburgh Penguins": {
