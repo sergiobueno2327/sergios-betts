@@ -21,13 +21,6 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "594156:New York Rangers": {
-      "athlete": "Adam Sykora",
-      "date": "2026-09-29T01:35Z",
-      "id": "594156",
-      "status": "Injured Reserve",
-      "team": "New York Rangers"
-    },
     "594162:Toronto Maple Leafs": {
       "athlete": "Elvis Merzlikins",
       "date": "2026-09-29T14:24Z",
@@ -336,13 +329,6 @@
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
     },
-    "602591:Edmonton Oilers": {
-      "athlete": "Mattias Janmark",
-      "date": "2026-12-06T20:47Z",
-      "id": "602591",
-      "status": "Injured Reserve",
-      "team": "Edmonton Oilers"
-    },
     "602668:Tampa Bay Lightning": {
       "athlete": "Emil Lilleberg",
       "date": "2026-12-07T15:54Z",
@@ -616,13 +602,6 @@
       "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
-    "603915:Anaheim Ducks": {
-      "athlete": "Jeff Malott",
-      "date": "2026-12-17T05:15Z",
-      "id": "603915",
-      "status": "Day-To-Day",
-      "team": "Anaheim Ducks"
-    },
     "603953:Detroit Red Wings": {
       "athlete": "Michael Rasmussen",
       "date": "2026-12-17T13:57Z",
@@ -693,13 +672,6 @@
       "status": "Injured Reserve",
       "team": "Montreal Canadiens"
     },
-    "603982:Edmonton Oilers": {
-      "athlete": "Trent Frederic",
-      "date": "2026-12-17T18:15Z",
-      "id": "603982",
-      "status": "Out",
-      "team": "Edmonton Oilers"
-    },
     "603986:Montreal Canadiens": {
       "athlete": "Ivan Demidov",
       "date": "2026-12-17T18:27Z",
@@ -720,6 +692,27 @@
       "id": "603992",
       "status": "Injured Reserve",
       "team": "Boston Bruins"
+    },
+    "603996:Edmonton Oilers": {
+      "athlete": "Mattias Janmark",
+      "date": "2026-12-17T20:47Z",
+      "id": "603996",
+      "status": "Injured Reserve",
+      "team": "Edmonton Oilers"
+    },
+    "603997:Edmonton Oilers": {
+      "athlete": "Trent Frederic",
+      "date": "2026-12-17T20:50Z",
+      "id": "603997",
+      "status": "Injured Reserve",
+      "team": "Edmonton Oilers"
+    },
+    "603998:Anaheim Ducks": {
+      "athlete": "Jeff Malott",
+      "date": "2026-12-17T21:16Z",
+      "id": "603998",
+      "status": "Injured Reserve",
+      "team": "Anaheim Ducks"
     }
   }
 }
