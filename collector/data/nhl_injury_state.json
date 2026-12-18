@@ -616,13 +616,6 @@
       "status": "Day-To-Day",
       "team": "Dallas Stars"
     },
-    "604060:Detroit Red Wings": {
-      "athlete": "John Gibson",
-      "date": "2026-12-18T13:55Z",
-      "id": "604060",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
-    },
     "604061:Tampa Bay Lightning": {
       "athlete": "Andrei Vasilevskiy",
       "date": "2026-12-18T13:55Z",
@@ -734,6 +727,13 @@
       "id": "604126",
       "status": "Out",
       "team": "Calgary Flames"
+    },
+    "604131:Pittsburgh Penguins": {
+      "athlete": "Evgeni Malkin",
+      "date": "2026-12-18T23:32Z",
+      "id": "604131",
+      "status": "Out",
+      "team": "Pittsburgh Penguins"
     }
   }
 }
