@@ -259,13 +259,6 @@
    "status": "Injured Reserve",
    "team": "Boston Bruins"
   },
-  "602012:Ottawa Senators": {
-   "athlete": "William Eklund",
-   "date": "2026-12-02T17:56Z",
-   "id": "602012",
-   "status": "Injured Reserve",
-   "team": "Ottawa Senators"
-  },
   "602031:Seattle Kraken": {
    "athlete": "Berkly Catton",
    "date": "2026-12-02T19:01Z",
@@ -483,27 +476,6 @@
    "status": "Injured Reserve",
    "team": "Boston Bruins"
   },
-  "603425:Chicago Blackhawks": {
-   "athlete": "Bowen Byram",
-   "date": "2026-12-13T03:26Z",
-   "id": "603425",
-   "status": "Injured Reserve",
-   "team": "Chicago Blackhawks"
-  },
-  "603426:Chicago Blackhawks": {
-   "athlete": "Patrick Kane",
-   "date": "2026-12-13T03:28Z",
-   "id": "603426",
-   "status": "Injured Reserve",
-   "team": "Chicago Blackhawks"
-  },
-  "603436:Dallas Stars": {
-   "athlete": "Tyler Myers",
-   "date": "2026-12-13T04:15Z",
-   "id": "603436",
-   "status": "Out",
-   "team": "Dallas Stars"
-  },
   "603544:New York Islanders": {
    "athlete": "Ryan Pulock",
    "date": "2026-12-13T17:45Z",
@@ -623,20 +595,6 @@
    "status": "Out",
    "team": "Colorado Avalanche"
   },
-  "603963:Tampa Bay Lightning": {
-   "athlete": "Andrei Vasilevskiy",
-   "date": "2026-12-17T16:00Z",
-   "id": "603963",
-   "status": "Out",
-   "team": "Tampa Bay Lightning"
-  },
-  "603968:Pittsburgh Penguins": {
-   "athlete": "Blake Lizotte",
-   "date": "2026-12-17T16:18Z",
-   "id": "603968",
-   "status": "Out",
-   "team": "Pittsburgh Penguins"
-  },
   "603971:Washington Capitals": {
    "athlete": "Boone Jenner",
    "date": "2026-12-17T16:38Z",
@@ -693,12 +651,89 @@
    "status": "Injured Reserve",
    "team": "Anaheim Ducks"
   },
-  "604005:Detroit Red Wings": {
-   "athlete": "John Gibson",
-   "date": "2026-12-17T23:54Z",
-   "id": "604005",
-   "status": "Out",
+  "604009:Detroit Red Wings": {
+   "athlete": "Nate Danielson",
+   "date": "2026-12-18T02:02Z",
+   "id": "604009",
+   "status": "Day-To-Day",
    "team": "Detroit Red Wings"
+  },
+  "604010:Pittsburgh Penguins": {
+   "athlete": "Rickard Rakell",
+   "date": "2026-12-18T02:30Z",
+   "id": "604010",
+   "status": "Day-To-Day",
+   "team": "Pittsburgh Penguins"
+  },
+  "604011:St. Louis Blues": {
+   "athlete": "Pavel Buchnevich",
+   "date": "2026-12-18T02:58Z",
+   "id": "604011",
+   "status": "Day-To-Day",
+   "team": "St. Louis Blues"
+  },
+  "604013:Los Angeles Kings": {
+   "athlete": "Darcy Kuemper",
+   "date": "2026-12-18T03:32Z",
+   "id": "604013",
+   "status": "Day-To-Day",
+   "team": "Los Angeles Kings"
+  },
+  "604015:Edmonton Oilers": {
+   "athlete": "Shakir Mukhamadullin",
+   "date": "2026-12-18T04:15Z",
+   "id": "604015",
+   "status": "Day-To-Day",
+   "team": "Edmonton Oilers"
+  },
+  "604059:Dallas Stars": {
+   "athlete": "Tyler Myers",
+   "date": "2026-12-18T13:55Z",
+   "id": "604059",
+   "status": "Day-To-Day",
+   "team": "Dallas Stars"
+  },
+  "604060:Detroit Red Wings": {
+   "athlete": "John Gibson",
+   "date": "2026-12-18T13:55Z",
+   "id": "604060",
+   "status": "Day-To-Day",
+   "team": "Detroit Red Wings"
+  },
+  "604061:Tampa Bay Lightning": {
+   "athlete": "Andrei Vasilevskiy",
+   "date": "2026-12-18T13:55Z",
+   "id": "604061",
+   "status": "Day-To-Day",
+   "team": "Tampa Bay Lightning"
+  },
+  "604062:Pittsburgh Penguins": {
+   "athlete": "Blake Lizotte",
+   "date": "2026-12-18T13:55Z",
+   "id": "604062",
+   "status": "Day-To-Day",
+   "team": "Pittsburgh Penguins"
+  },
+  "604064:Chicago Blackhawks": {
+   "athlete": "Patrick Kane",
+   "date": "2026-12-18T14:06Z",
+   "id": "604064",
+   "status": "Injured Reserve",
+   "team": "Chicago Blackhawks"
+  },
+  "604066:Chicago Blackhawks": {
+   "athlete": "Bowen Byram",
+   "date": "2026-12-18T14:09Z",
+   "id": "604066",
+   "status": "Injured Reserve",
+   "team": "Chicago Blackhawks"
+  },
+  "604068:Ottawa Senators": {
+   "athlete": "William Eklund",
+   "date": "2026-12-18T14:15Z",
+   "id": "604068",
+   "status": "Injured Reserve",
+   "team": "Ottawa Senators"
   }
  }
 }
