@@ -259,13 +259,6 @@
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
     },
-    "602226:Pittsburgh Penguins": {
-      "athlete": "Elmer Soderblom",
-      "date": "2026-12-04T16:08Z",
-      "id": "602226",
-      "status": "Injured Reserve",
-      "team": "Pittsburgh Penguins"
-    },
     "602236:New Jersey Devils": {
       "athlete": "Johnathan Kovacevic",
       "date": "2026-12-04T17:06Z",
@@ -560,13 +553,6 @@
       "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
-    "603957:Colorado Avalanche": {
-      "athlete": "Mackenzie Blackwood",
-      "date": "2026-12-17T14:35Z",
-      "id": "603957",
-      "status": "Out",
-      "team": "Colorado Avalanche"
-    },
     "603976:Montreal Canadiens": {
       "athlete": "Chris Kreider",
       "date": "2026-12-17T17:24Z",
@@ -623,33 +609,12 @@
       "status": "Day-To-Day",
       "team": "Detroit Red Wings"
     },
-    "604010:Pittsburgh Penguins": {
-      "athlete": "Rickard Rakell",
-      "date": "2026-12-18T02:30Z",
-      "id": "604010",
-      "status": "Day-To-Day",
-      "team": "Pittsburgh Penguins"
-    },
     "604011:St. Louis Blues": {
       "athlete": "Pavel Buchnevich",
       "date": "2026-12-18T02:58Z",
       "id": "604011",
       "status": "Day-To-Day",
       "team": "St. Louis Blues"
-    },
-    "604013:Los Angeles Kings": {
-      "athlete": "Darcy Kuemper",
-      "date": "2026-12-18T03:32Z",
-      "id": "604013",
-      "status": "Day-To-Day",
-      "team": "Los Angeles Kings"
-    },
-    "604015:Edmonton Oilers": {
-      "athlete": "Shakir Mukhamadullin",
-      "date": "2026-12-18T04:15Z",
-      "id": "604015",
-      "status": "Day-To-Day",
-      "team": "Edmonton Oilers"
     },
     "604059:Dallas Stars": {
       "athlete": "Tyler Myers",
@@ -671,13 +636,6 @@
       "id": "604061",
       "status": "Day-To-Day",
       "team": "Tampa Bay Lightning"
-    },
-    "604062:Pittsburgh Penguins": {
-      "athlete": "Blake Lizotte",
-      "date": "2026-12-18T13:55Z",
-      "id": "604062",
-      "status": "Day-To-Day",
-      "team": "Pittsburgh Penguins"
     },
     "604064:Chicago Blackhawks": {
       "athlete": "Patrick Kane",
@@ -728,13 +686,6 @@
       "status": "Out",
       "team": "Washington Capitals"
     },
-    "604084:Seattle Kraken": {
-      "athlete": "Jared McCann",
-      "date": "2026-12-18T16:56Z",
-      "id": "604084",
-      "status": "Injured Reserve",
-      "team": "Seattle Kraken"
-    },
     "604088:Boston Bruins": {
       "athlete": "Will Borgen",
       "date": "2026-12-18T17:30Z",
@@ -748,6 +699,41 @@
       "id": "604089",
       "status": "Day-To-Day",
       "team": "Boston Bruins"
+    },
+    "604092:Pittsburgh Penguins": {
+      "athlete": "Blake Lizotte",
+      "date": "2026-12-18T18:28Z",
+      "id": "604092",
+      "status": "Injured Reserve",
+      "team": "Pittsburgh Penguins"
+    },
+    "604094:Pittsburgh Penguins": {
+      "athlete": "Rickard Rakell",
+      "date": "2026-12-18T18:29Z",
+      "id": "604094",
+      "status": "Injured Reserve",
+      "team": "Pittsburgh Penguins"
+    },
+    "604098:Edmonton Oilers": {
+      "athlete": "Shakir Mukhamadullin",
+      "date": "2026-12-18T18:38Z",
+      "id": "604098",
+      "status": "Day-To-Day",
+      "team": "Edmonton Oilers"
+    },
+    "604100:Colorado Avalanche": {
+      "athlete": "Mackenzie Blackwood",
+      "date": "2026-12-18T18:47Z",
+      "id": "604100",
+      "status": "Out",
+      "team": "Colorado Avalanche"
+    },
+    "604106:Los Angeles Kings": {
+      "athlete": "Darcy Kuemper",
+      "date": "2026-12-18T19:06Z",
+      "id": "604106",
+      "status": "Injured Reserve",
+      "team": "Los Angeles Kings"
     }
   }
 }
