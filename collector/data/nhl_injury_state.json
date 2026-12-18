@@ -539,13 +539,6 @@
       "status": "Out",
       "team": "Detroit Red Wings"
     },
-    "603955:Vegas Golden Knights": {
-      "athlete": "Victor Olofsson",
-      "date": "2026-12-17T14:12Z",
-      "id": "603955",
-      "status": "Day-To-Day",
-      "team": "Vegas Golden Knights"
-    },
     "603956:Vancouver Canucks": {
       "athlete": "Tom Willander",
       "date": "2026-12-17T14:12Z",
@@ -734,6 +727,13 @@
       "id": "604106",
       "status": "Injured Reserve",
       "team": "Los Angeles Kings"
+    },
+    "604126:Calgary Flames": {
+      "athlete": "Zayne Parekh",
+      "date": "2026-12-18T20:15Z",
+      "id": "604126",
+      "status": "Out",
+      "team": "Calgary Flames"
     }
   }
 }
