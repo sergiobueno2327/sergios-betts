@@ -406,13 +406,6 @@
       "status": "Injured Reserve",
       "team": "Minnesota Wild"
     },
-    "603371:Vancouver Canucks": {
-      "athlete": "Jake DeBrusk",
-      "date": "2026-12-12T20:38Z",
-      "id": "603371",
-      "status": "Injured Reserve",
-      "team": "Vancouver Canucks"
-    },
     "603383:Boston Bruins": {
       "athlete": "Nikita Zadorov",
       "date": "2026-12-12T22:18Z",
@@ -602,13 +595,6 @@
       "status": "Injured Reserve",
       "team": "Pittsburgh Penguins"
     },
-    "604098:Edmonton Oilers": {
-      "athlete": "Shakir Mukhamadullin",
-      "date": "2026-12-18T18:38Z",
-      "id": "604098",
-      "status": "Day-To-Day",
-      "team": "Edmonton Oilers"
-    },
     "604100:Colorado Avalanche": {
       "athlete": "Mackenzie Blackwood",
       "date": "2026-12-18T18:47Z",
@@ -735,11 +721,32 @@
       "status": "Injured Reserve",
       "team": "New York Islanders"
     },
+    "604273:Edmonton Oilers": {
+      "athlete": "Shakir Mukhamadullin",
+      "date": "2026-12-19T20:12Z",
+      "id": "604273",
+      "status": "Out",
+      "team": "Edmonton Oilers"
+    },
     "604273:Vancouver Canucks": {
       "athlete": "Elias Pettersson",
       "date": "2026-12-19T19:48Z",
       "id": "604273",
       "status": "Out",
+      "team": "Vancouver Canucks"
+    },
+    "604275:Utah Mammoth": {
+      "athlete": "Logan Cooley",
+      "date": "2026-12-19T20:21Z",
+      "id": "604275",
+      "status": "Out",
+      "team": "Utah Mammoth"
+    },
+    "604277:Vancouver Canucks": {
+      "athlete": "Jake DeBrusk",
+      "date": "2026-12-19T20:48Z",
+      "id": "604277",
+      "status": "Injured Reserve",
       "team": "Vancouver Canucks"
     }
   }
