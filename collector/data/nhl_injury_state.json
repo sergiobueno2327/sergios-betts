@@ -189,13 +189,6 @@
       "status": "Injured Reserve",
       "team": "Utah Mammoth"
     },
-    "601255:New York Rangers": {
-      "athlete": "Gabe Perreault",
-      "date": "2026-11-26T19:38Z",
-      "id": "601255",
-      "status": "Injured Reserve",
-      "team": "New York Rangers"
-    },
     "601266:New York Islanders": {
       "athlete": "Kyle Palmieri",
       "date": "2026-11-27T15:49Z",
@@ -630,13 +623,6 @@
       "status": "Out",
       "team": "Boston Bruins"
     },
-    "604089:Boston Bruins": {
-      "athlete": "Charlie McAvoy",
-      "date": "2026-12-18T17:33Z",
-      "id": "604089",
-      "status": "Day-To-Day",
-      "team": "Boston Bruins"
-    },
     "604092:Pittsburgh Penguins": {
       "athlete": "Blake Lizotte",
       "date": "2026-12-18T18:28Z",
@@ -714,13 +700,6 @@
       "status": "Day-To-Day",
       "team": "New York Islanders"
     },
-    "604142:Minnesota Wild": {
-      "athlete": "Kirill Kaprizov",
-      "date": "2026-12-19T04:27Z",
-      "id": "604142",
-      "status": "Injured Reserve",
-      "team": "Minnesota Wild"
-    },
     "604166:New York Islanders": {
       "athlete": "Bo Horvat",
       "date": "2026-12-19T06:16Z",
@@ -755,6 +734,27 @@
       "id": "604203",
       "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
+    },
+    "604237:Tampa Bay Lightning": {
+      "athlete": "Yanni Gourde",
+      "date": "2026-12-19T16:58Z",
+      "id": "604237",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "604238:Tampa Bay Lightning": {
+      "athlete": "Andrei Vasilevskiy",
+      "date": "2026-12-19T17:00Z",
+      "id": "604238",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "604242:Dallas Stars": {
+      "athlete": "Tyler Seguin",
+      "date": "2026-12-19T17:31Z",
+      "id": "604242",
+      "status": "Out",
+      "team": "Dallas Stars"
     }
   }
 }
