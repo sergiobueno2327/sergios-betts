@@ -532,13 +532,6 @@
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
     },
-    "604011:St. Louis Blues": {
-      "athlete": "Pavel Buchnevich",
-      "date": "2026-12-18T02:58Z",
-      "id": "604011",
-      "status": "Day-To-Day",
-      "team": "St. Louis Blues"
-    },
     "604059:Dallas Stars": {
       "athlete": "Tyler Myers",
       "date": "2026-12-18T13:55Z",
@@ -566,13 +559,6 @@
       "id": "604082",
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
-    },
-    "604083:Washington Capitals": {
-      "athlete": "Boone Jenner",
-      "date": "2026-12-18T16:46Z",
-      "id": "604083",
-      "status": "Out",
-      "team": "Washington Capitals"
     },
     "604088:Boston Bruins": {
       "athlete": "Will Borgen",
@@ -679,13 +665,6 @@
       "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
     },
-    "604237:Tampa Bay Lightning": {
-      "athlete": "Yanni Gourde",
-      "date": "2026-12-19T16:58Z",
-      "id": "604237",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
     "604238:Tampa Bay Lightning": {
       "athlete": "Andrei Vasilevskiy",
       "date": "2026-12-19T17:00Z",
@@ -705,13 +684,6 @@
       "date": "2026-12-19T18:25Z",
       "id": "604250",
       "status": "Day-To-Day",
-      "team": "New York Rangers"
-    },
-    "604251:New York Rangers": {
-      "athlete": "Pavel Dorofeyev",
-      "date": "2026-12-19T18:26Z",
-      "id": "604251",
-      "status": "Injured Reserve",
       "team": "New York Rangers"
     },
     "604255:New York Islanders": {
@@ -748,6 +720,27 @@
       "id": "604277",
       "status": "Injured Reserve",
       "team": "Vancouver Canucks"
+    },
+    "604279:Tampa Bay Lightning": {
+      "athlete": "Yanni Gourde",
+      "date": "2026-12-19T22:18Z",
+      "id": "604279",
+      "status": "Out",
+      "team": "Tampa Bay Lightning"
+    },
+    "604280:Washington Capitals": {
+      "athlete": "Boone Jenner",
+      "date": "2026-12-19T22:27Z",
+      "id": "604280",
+      "status": "Injured Reserve",
+      "team": "Washington Capitals"
+    },
+    "604282:St. Louis Blues": {
+      "athlete": "Pavel Buchnevich",
+      "date": "2026-12-19T22:53Z",
+      "id": "604282",
+      "status": "Out",
+      "team": "St. Louis Blues"
     }
   }
 }
