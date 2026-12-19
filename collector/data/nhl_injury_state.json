@@ -532,13 +532,6 @@
       "status": "Injured Reserve",
       "team": "Detroit Red Wings"
     },
-    "603953:Detroit Red Wings#2": {
-      "athlete": "Michael Rasmussen",
-      "date": "2026-12-17T13:57Z",
-      "id": "603953",
-      "status": "Out",
-      "team": "Detroit Red Wings"
-    },
     "603956:Vancouver Canucks": {
       "athlete": "Tom Willander",
       "date": "2026-12-17T14:12Z",
@@ -594,13 +587,6 @@
       "id": "603998",
       "status": "Injured Reserve",
       "team": "Anaheim Ducks"
-    },
-    "604009:Detroit Red Wings": {
-      "athlete": "Nate Danielson",
-      "date": "2026-12-18T02:02Z",
-      "id": "604009",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
     },
     "604011:St. Louis Blues": {
       "athlete": "Pavel Buchnevich",
@@ -734,6 +720,13 @@
       "id": "604131",
       "status": "Out",
       "team": "Pittsburgh Penguins"
+    },
+    "604133:Detroit Red Wings": {
+      "athlete": "Nate Danielson",
+      "date": "2026-12-18T23:48Z",
+      "id": "604133",
+      "status": "Out",
+      "team": "Detroit Red Wings"
     }
   }
 }
