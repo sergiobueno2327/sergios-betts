@@ -231,13 +231,6 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "601762:Toronto Maple Leafs": {
-      "athlete": "Chris Tanev",
-      "date": "2026-11-30T16:35Z",
-      "id": "601762",
-      "status": "Injured Reserve",
-      "team": "Toronto Maple Leafs"
-    },
     "601890:Boston Bruins": {
       "athlete": "Elias Lindholm",
       "date": "2026-12-01T19:48Z",
@@ -412,13 +405,6 @@
       "id": "603251",
       "status": "Injured Reserve",
       "team": "New Jersey Devils"
-    },
-    "603368:Minnesota Wild": {
-      "athlete": "Kirill Kaprizov",
-      "date": "2026-12-12T20:29Z",
-      "id": "603368",
-      "status": "Injured Reserve",
-      "team": "Minnesota Wild"
     },
     "603370:Minnesota Wild": {
       "athlete": "Yakov Trenin",
@@ -602,27 +588,6 @@
       "status": "Day-To-Day",
       "team": "Dallas Stars"
     },
-    "604061:Tampa Bay Lightning": {
-      "athlete": "Andrei Vasilevskiy",
-      "date": "2026-12-18T13:55Z",
-      "id": "604061",
-      "status": "Day-To-Day",
-      "team": "Tampa Bay Lightning"
-    },
-    "604064:Chicago Blackhawks": {
-      "athlete": "Patrick Kane",
-      "date": "2026-12-18T14:06Z",
-      "id": "604064",
-      "status": "Injured Reserve",
-      "team": "Chicago Blackhawks"
-    },
-    "604066:Chicago Blackhawks": {
-      "athlete": "Bowen Byram",
-      "date": "2026-12-18T14:09Z",
-      "id": "604066",
-      "status": "Injured Reserve",
-      "team": "Chicago Blackhawks"
-    },
     "604068:Ottawa Senators": {
       "athlete": "William Eklund",
       "date": "2026-12-18T14:15Z",
@@ -727,6 +692,69 @@
       "id": "604133",
       "status": "Out",
       "team": "Detroit Red Wings"
+    },
+    "604137:Buffalo Sabres": {
+      "athlete": "Jason Zucker",
+      "date": "2026-12-19T02:43Z",
+      "id": "604137",
+      "status": "Day-To-Day",
+      "team": "Buffalo Sabres"
+    },
+    "604138:New York Rangers": {
+      "athlete": "Sean Durzi",
+      "date": "2026-12-19T03:11Z",
+      "id": "604138",
+      "status": "Day-To-Day",
+      "team": "New York Rangers"
+    },
+    "604141:New York Islanders": {
+      "athlete": "Mitchell Chaffee",
+      "date": "2026-12-19T04:23Z",
+      "id": "604141",
+      "status": "Day-To-Day",
+      "team": "New York Islanders"
+    },
+    "604142:Minnesota Wild": {
+      "athlete": "Kirill Kaprizov",
+      "date": "2026-12-19T04:27Z",
+      "id": "604142",
+      "status": "Injured Reserve",
+      "team": "Minnesota Wild"
+    },
+    "604166:New York Islanders": {
+      "athlete": "Bo Horvat",
+      "date": "2026-12-19T06:16Z",
+      "id": "604166",
+      "status": "Day-To-Day",
+      "team": "New York Islanders"
+    },
+    "604198:Chicago Blackhawks": {
+      "athlete": "Bowen Byram",
+      "date": "2026-12-19T15:03Z",
+      "id": "604198",
+      "status": "Injured Reserve",
+      "team": "Chicago Blackhawks"
+    },
+    "604200:Chicago Blackhawks": {
+      "athlete": "Patrick Kane",
+      "date": "2026-12-19T15:07Z",
+      "id": "604200",
+      "status": "Injured Reserve",
+      "team": "Chicago Blackhawks"
+    },
+    "604202:Chicago Blackhawks": {
+      "athlete": "Spencer Knight",
+      "date": "2026-12-19T15:13Z",
+      "id": "604202",
+      "status": "Day-To-Day",
+      "team": "Chicago Blackhawks"
+    },
+    "604203:Toronto Maple Leafs": {
+      "athlete": "Chris Tanev",
+      "date": "2026-12-19T15:17Z",
+      "id": "604203",
+      "status": "Injured Reserve",
+      "team": "Toronto Maple Leafs"
     }
   }
 }
