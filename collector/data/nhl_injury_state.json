@@ -420,13 +420,6 @@
       "status": "Injured Reserve",
       "team": "Boston Bruins"
     },
-    "603544:New York Islanders": {
-      "athlete": "Ryan Pulock",
-      "date": "2026-12-13T17:45Z",
-      "id": "603544",
-      "status": "Out",
-      "team": "New York Islanders"
-    },
     "603662:San Jose Sharks": {
       "athlete": "Igor Chernyshov",
       "date": "2026-12-14T19:55Z",
@@ -454,13 +447,6 @@
       "id": "603756",
       "status": "Injured Reserve",
       "team": "Colorado Avalanche"
-    },
-    "603824:Florida Panthers": {
-      "athlete": "Matthew Tkachuk",
-      "date": "2026-12-16T14:26Z",
-      "id": "603824",
-      "status": "Day-To-Day",
-      "team": "Florida Panthers"
     },
     "603864:Pittsburgh Penguins": {
       "athlete": "Egor Chinakhov",
@@ -497,26 +483,12 @@
       "status": "Out",
       "team": "Colorado Avalanche"
     },
-    "603908:Vancouver Canucks": {
-      "athlete": "Elias Pettersson",
-      "date": "2026-12-17T03:13Z",
-      "id": "603908",
-      "status": "Day-To-Day",
-      "team": "Vancouver Canucks"
-    },
     "603953:Detroit Red Wings": {
       "athlete": "Sam Montembeault",
       "date": "2026-12-17T14:30Z",
       "id": "603953",
       "status": "Injured Reserve",
       "team": "Detroit Red Wings"
-    },
-    "603956:Vancouver Canucks": {
-      "athlete": "Tom Willander",
-      "date": "2026-12-17T14:12Z",
-      "id": "603956",
-      "status": "Day-To-Day",
-      "team": "Vancouver Canucks"
     },
     "603976:Montreal Canadiens": {
       "athlete": "Chris Kreider",
@@ -587,13 +559,6 @@
       "id": "604068",
       "status": "Injured Reserve",
       "team": "Ottawa Senators"
-    },
-    "604078:New York Rangers": {
-      "athlete": "Pavel Dorofeyev",
-      "date": "2026-12-18T15:51Z",
-      "id": "604078",
-      "status": "Injured Reserve",
-      "team": "New York Rangers"
     },
     "604081:Buffalo Sabres": {
       "athlete": "Noah Ostlund",
@@ -686,13 +651,6 @@
       "status": "Day-To-Day",
       "team": "Buffalo Sabres"
     },
-    "604138:New York Rangers": {
-      "athlete": "Sean Durzi",
-      "date": "2026-12-19T03:11Z",
-      "id": "604138",
-      "status": "Day-To-Day",
-      "team": "New York Rangers"
-    },
     "604141:New York Islanders": {
       "athlete": "Mitchell Chaffee",
       "date": "2026-12-19T04:23Z",
@@ -749,12 +707,40 @@
       "status": "Out",
       "team": "Tampa Bay Lightning"
     },
-    "604242:Dallas Stars": {
+    "604246:Dallas Stars": {
       "athlete": "Tyler Seguin",
-      "date": "2026-12-19T17:31Z",
-      "id": "604242",
-      "status": "Out",
+      "date": "2026-12-19T18:10Z",
+      "id": "604246",
+      "status": "Injured Reserve",
       "team": "Dallas Stars"
+    },
+    "604250:New York Rangers": {
+      "athlete": "Sean Durzi",
+      "date": "2026-12-19T18:25Z",
+      "id": "604250",
+      "status": "Day-To-Day",
+      "team": "New York Rangers"
+    },
+    "604251:New York Rangers": {
+      "athlete": "Pavel Dorofeyev",
+      "date": "2026-12-19T18:26Z",
+      "id": "604251",
+      "status": "Injured Reserve",
+      "team": "New York Rangers"
+    },
+    "604255:New York Islanders": {
+      "athlete": "Ryan Pulock",
+      "date": "2026-12-19T18:35Z",
+      "id": "604255",
+      "status": "Injured Reserve",
+      "team": "New York Islanders"
+    },
+    "604273:Vancouver Canucks": {
+      "athlete": "Elias Pettersson",
+      "date": "2026-12-19T19:48Z",
+      "id": "604273",
+      "status": "Out",
+      "team": "Vancouver Canucks"
     }
   }
 }
