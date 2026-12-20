@@ -378,13 +378,6 @@
       "status": "Out",
       "team": "Anaheim Ducks"
     },
-    "603250:New Jersey Devils": {
-      "athlete": "Cody Glass",
-      "date": "2026-12-11T22:28Z",
-      "id": "603250",
-      "status": "Injured Reserve",
-      "team": "New Jersey Devils"
-    },
     "603251:New Jersey Devils": {
       "athlete": "Brett Pesce",
       "date": "2026-12-11T22:30Z",
@@ -574,20 +567,6 @@
       "status": "Out",
       "team": "Pittsburgh Penguins"
     },
-    "604141:New York Islanders": {
-      "athlete": "Mitchell Chaffee",
-      "date": "2026-12-19T04:23Z",
-      "id": "604141",
-      "status": "Day-To-Day",
-      "team": "New York Islanders"
-    },
-    "604166:New York Islanders": {
-      "athlete": "Bo Horvat",
-      "date": "2026-12-19T06:16Z",
-      "id": "604166",
-      "status": "Day-To-Day",
-      "team": "New York Islanders"
-    },
     "604198:Chicago Blackhawks": {
       "athlete": "Bowen Byram",
       "date": "2026-12-19T15:03Z",
@@ -623,13 +602,6 @@
       "status": "Injured Reserve",
       "team": "Dallas Stars"
     },
-    "604250:New York Rangers": {
-      "athlete": "Sean Durzi",
-      "date": "2026-12-19T18:25Z",
-      "id": "604250",
-      "status": "Day-To-Day",
-      "team": "New York Rangers"
-    },
     "604255:New York Islanders": {
       "athlete": "Ryan Pulock",
       "date": "2026-12-19T18:35Z",
@@ -658,26 +630,12 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "604306:Dallas Stars": {
-      "athlete": "Nils Lundkvist",
-      "date": "2026-12-20T04:04Z",
-      "id": "604306",
-      "status": "Day-To-Day",
-      "team": "Dallas Stars"
-    },
     "604388:Chicago Blackhawks": {
       "athlete": "Spencer Knight",
       "date": "2026-12-20T12:13Z",
       "id": "604388",
       "status": "Out",
       "team": "Chicago Blackhawks"
-    },
-    "604391:Dallas Stars": {
-      "athlete": "Tyler Myers",
-      "date": "2026-12-20T12:51Z",
-      "id": "604391",
-      "status": "Day-To-Day",
-      "team": "Dallas Stars"
     },
     "604392:St. Louis Blues": {
       "athlete": "Pavel Buchnevich",
@@ -721,13 +679,6 @@
       "status": "Day-To-Day",
       "team": "Calgary Flames"
     },
-    "604398:Detroit Red Wings": {
-      "athlete": "Nate Danielson",
-      "date": "2026-12-20T12:56Z",
-      "id": "604398",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
-    },
     "604402:Boston Bruins": {
       "athlete": "Will Borgen",
       "date": "2026-12-20T17:06Z",
@@ -762,6 +713,27 @@
       "id": "604427",
       "status": "Out",
       "team": "Winnipeg Jets"
+    },
+    "604431:Dallas Stars": {
+      "athlete": "Tyler Myers",
+      "date": "2026-12-20T21:53Z",
+      "id": "604431",
+      "status": "Out",
+      "team": "Dallas Stars"
+    },
+    "604439:New York Islanders": {
+      "athlete": "Bo Horvat",
+      "date": "2026-12-20T22:40Z",
+      "id": "604439",
+      "status": "Out",
+      "team": "New York Islanders"
+    },
+    "604440:New York Islanders": {
+      "athlete": "Mitchell Chaffee",
+      "date": "2026-12-20T22:45Z",
+      "id": "604440",
+      "status": "Out",
+      "team": "New York Islanders"
     }
   }
 }
