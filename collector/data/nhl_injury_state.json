@@ -427,13 +427,6 @@
       "status": "Injured Reserve",
       "team": "Vegas Golden Knights"
     },
-    "603756:Colorado Avalanche": {
-      "athlete": "Nathan MacKinnon",
-      "date": "2026-12-15T20:25Z",
-      "id": "603756",
-      "status": "Injured Reserve",
-      "team": "Colorado Avalanche"
-    },
     "603864:Pittsburgh Penguins": {
       "athlete": "Egor Chinakhov",
       "date": "2026-12-16T16:58Z",
@@ -672,20 +665,6 @@
       "status": "Day-To-Day",
       "team": "Dallas Stars"
     },
-    "604307:Winnipeg Jets": {
-      "athlete": "Stuart Skinner",
-      "date": "2026-12-20T04:07Z",
-      "id": "604307",
-      "status": "Day-To-Day",
-      "team": "Winnipeg Jets"
-    },
-    "604308:Winnipeg Jets": {
-      "athlete": "Nico Daws",
-      "date": "2026-12-20T04:11Z",
-      "id": "604308",
-      "status": "Day-To-Day",
-      "team": "Winnipeg Jets"
-    },
     "604388:Chicago Blackhawks": {
       "athlete": "Spencer Knight",
       "date": "2026-12-20T12:13Z",
@@ -776,6 +755,13 @@
       "id": "604412",
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
+    },
+    "604427:Winnipeg Jets": {
+      "athlete": "Nico Daws",
+      "date": "2026-12-20T21:35Z",
+      "id": "604427",
+      "status": "Out",
+      "team": "Winnipeg Jets"
     }
   }
 }
