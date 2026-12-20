@@ -294,13 +294,6 @@
       "status": "Injured Reserve",
       "team": "St. Louis Blues"
     },
-    "602700:Dallas Stars": {
-      "athlete": "Lian Bichsel",
-      "date": "2026-12-07T18:32Z",
-      "id": "602700",
-      "status": "Injured Reserve",
-      "team": "Dallas Stars"
-    },
     "602701:Dallas Stars": {
       "athlete": "Matt Duchene",
       "date": "2026-12-07T18:34Z",
@@ -672,13 +665,6 @@
       "status": "Injured Reserve",
       "team": "Washington Capitals"
     },
-    "604305:Dallas Stars": {
-      "athlete": "Mikko Rantanen",
-      "date": "2026-12-20T04:02Z",
-      "id": "604305",
-      "status": "Day-To-Day",
-      "team": "Dallas Stars"
-    },
     "604306:Dallas Stars": {
       "athlete": "Nils Lundkvist",
       "date": "2026-12-20T04:04Z",
@@ -699,13 +685,6 @@
       "id": "604308",
       "status": "Day-To-Day",
       "team": "Winnipeg Jets"
-    },
-    "604364:San Jose Sharks": {
-      "athlete": "Yaroslav Askarov",
-      "date": "2026-12-20T07:07Z",
-      "id": "604364",
-      "status": "Day-To-Day",
-      "team": "San Jose Sharks"
     },
     "604388:Chicago Blackhawks": {
       "athlete": "Spencer Knight",
@@ -735,13 +714,6 @@
       "status": "Day-To-Day",
       "team": "St. Louis Blues"
     },
-    "604393:Boston Bruins": {
-      "athlete": "Will Borgen",
-      "date": "2026-12-20T12:51Z",
-      "id": "604393",
-      "status": "Day-To-Day",
-      "team": "Boston Bruins"
-    },
     "604394:Vancouver Canucks": {
       "athlete": "Elias Pettersson",
       "date": "2026-12-20T12:51Z",
@@ -755,6 +727,13 @@
       "id": "604395",
       "status": "Day-To-Day",
       "team": "Edmonton Oilers"
+    },
+    "604395:Philadelphia Flyers": {
+      "athlete": "Owen Tippett",
+      "date": "2026-12-20T16:12Z",
+      "id": "604395",
+      "status": "Out",
+      "team": "Philadelphia Flyers"
     },
     "604396:Utah Mammoth": {
       "athlete": "Logan Cooley",
@@ -776,6 +755,27 @@
       "id": "604398",
       "status": "Day-To-Day",
       "team": "Detroit Red Wings"
+    },
+    "604402:Boston Bruins": {
+      "athlete": "Will Borgen",
+      "date": "2026-12-20T17:06Z",
+      "id": "604402",
+      "status": "Out",
+      "team": "Boston Bruins"
+    },
+    "604403:Dallas Stars": {
+      "athlete": "Mikko Rantanen",
+      "date": "2026-12-20T17:25Z",
+      "id": "604403",
+      "status": "Injured Reserve",
+      "team": "Dallas Stars"
+    },
+    "604407:San Jose Sharks": {
+      "athlete": "Yaroslav Askarov",
+      "date": "2026-12-20T17:47Z",
+      "id": "604407",
+      "status": "Injured Reserve",
+      "team": "San Jose Sharks"
     }
   }
 }
