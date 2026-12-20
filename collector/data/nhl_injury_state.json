@@ -700,13 +700,6 @@
       "status": "Day-To-Day",
       "team": "Dallas Stars"
     },
-    "604392:Buffalo Sabres": {
-      "athlete": "Jason Zucker",
-      "date": "2026-12-20T15:06Z",
-      "id": "604392",
-      "status": "Out",
-      "team": "Buffalo Sabres"
-    },
     "604392:St. Louis Blues": {
       "athlete": "Pavel Buchnevich",
       "date": "2026-12-20T12:51Z",
@@ -770,12 +763,19 @@
       "status": "Injured Reserve",
       "team": "Dallas Stars"
     },
-    "604407:San Jose Sharks": {
+    "604408:San Jose Sharks": {
       "athlete": "Yaroslav Askarov",
-      "date": "2026-12-20T17:47Z",
-      "id": "604407",
+      "date": "2026-12-20T17:52Z",
+      "id": "604408",
       "status": "Injured Reserve",
       "team": "San Jose Sharks"
+    },
+    "604412:Buffalo Sabres": {
+      "athlete": "Jason Zucker",
+      "date": "2026-12-20T19:35Z",
+      "id": "604412",
+      "status": "Injured Reserve",
+      "team": "Buffalo Sabres"
     }
   }
 }
