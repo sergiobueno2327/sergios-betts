@@ -651,13 +651,6 @@
       "status": "Day-To-Day",
       "team": "Vancouver Canucks"
     },
-    "604395:Edmonton Oilers": {
-      "athlete": "Shakir Mukhamadullin",
-      "date": "2026-12-20T12:51Z",
-      "id": "604395",
-      "status": "Day-To-Day",
-      "team": "Edmonton Oilers"
-    },
     "604395:Philadelphia Flyers": {
       "athlete": "Owen Tippett",
       "date": "2026-12-20T16:12Z",
@@ -707,13 +700,6 @@
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
     },
-    "604427:Winnipeg Jets": {
-      "athlete": "Nico Daws",
-      "date": "2026-12-20T21:35Z",
-      "id": "604427",
-      "status": "Out",
-      "team": "Winnipeg Jets"
-    },
     "604431:Dallas Stars": {
       "athlete": "Tyler Myers",
       "date": "2026-12-20T21:53Z",
@@ -721,19 +707,40 @@
       "status": "Out",
       "team": "Dallas Stars"
     },
-    "604439:New York Islanders": {
+    "604446:Edmonton Oilers": {
+      "athlete": "Shakir Mukhamadullin",
+      "date": "2026-12-20T23:44Z",
+      "id": "604446",
+      "status": "Out",
+      "team": "Edmonton Oilers"
+    },
+    "604447:New York Islanders": {
       "athlete": "Bo Horvat",
-      "date": "2026-12-20T22:40Z",
-      "id": "604439",
+      "date": "2026-12-20T23:51Z",
+      "id": "604447",
       "status": "Out",
       "team": "New York Islanders"
     },
-    "604440:New York Islanders": {
+    "604449:New York Islanders": {
       "athlete": "Mitchell Chaffee",
-      "date": "2026-12-20T22:45Z",
-      "id": "604440",
+      "date": "2026-12-21T00:03Z",
+      "id": "604449",
       "status": "Out",
       "team": "New York Islanders"
+    },
+    "604451:Winnipeg Jets": {
+      "athlete": "Nico Daws",
+      "date": "2026-12-21T01:41Z",
+      "id": "604451",
+      "status": "Out",
+      "team": "Winnipeg Jets"
+    },
+    "604452:Winnipeg Jets": {
+      "athlete": "Kyle Connor",
+      "date": "2026-12-21T01:43Z",
+      "id": "604452",
+      "status": "Day-To-Day",
+      "team": "Winnipeg Jets"
     }
   }
 }
