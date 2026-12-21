@@ -357,13 +357,6 @@
       "status": "Injured Reserve",
       "team": "Seattle Kraken"
     },
-    "603069:St. Louis Blues": {
-      "athlete": "Tyler Tucker",
-      "date": "2026-12-10T17:10Z",
-      "id": "603069",
-      "status": "Injured Reserve",
-      "team": "St. Louis Blues"
-    },
     "603079:New York Rangers": {
       "athlete": "Eeli Tolvanen",
       "date": "2026-12-10T18:18Z",
@@ -588,13 +581,6 @@
       "status": "Injured Reserve",
       "team": "Toronto Maple Leafs"
     },
-    "604238:Tampa Bay Lightning": {
-      "athlete": "Andrei Vasilevskiy",
-      "date": "2026-12-19T17:00Z",
-      "id": "604238",
-      "status": "Out",
-      "team": "Tampa Bay Lightning"
-    },
     "604246:Dallas Stars": {
       "athlete": "Tyler Seguin",
       "date": "2026-12-19T18:10Z",
@@ -700,20 +686,6 @@
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
     },
-    "604431:Dallas Stars": {
-      "athlete": "Tyler Myers",
-      "date": "2026-12-20T21:53Z",
-      "id": "604431",
-      "status": "Out",
-      "team": "Dallas Stars"
-    },
-    "604446:Edmonton Oilers": {
-      "athlete": "Shakir Mukhamadullin",
-      "date": "2026-12-20T23:44Z",
-      "id": "604446",
-      "status": "Out",
-      "team": "Edmonton Oilers"
-    },
     "604447:New York Islanders": {
       "athlete": "Bo Horvat",
       "date": "2026-12-20T23:51Z",
@@ -735,12 +707,89 @@
       "status": "Out",
       "team": "Winnipeg Jets"
     },
-    "604452:Winnipeg Jets": {
+    "604459:Winnipeg Jets": {
       "athlete": "Kyle Connor",
-      "date": "2026-12-21T01:43Z",
-      "id": "604452",
+      "date": "2026-12-21T01:55Z",
+      "id": "604459",
       "status": "Day-To-Day",
       "team": "Winnipeg Jets"
+    },
+    "604460:Winnipeg Jets": {
+      "athlete": "Elias Salomonsson",
+      "date": "2026-12-21T02:00Z",
+      "id": "604460",
+      "status": "Day-To-Day",
+      "team": "Winnipeg Jets"
+    },
+    "604461:Detroit Red Wings": {
+      "athlete": "Ben Chiarot",
+      "date": "2026-12-21T02:04Z",
+      "id": "604461",
+      "status": "Day-To-Day",
+      "team": "Detroit Red Wings"
+    },
+    "604463:Anaheim Ducks": {
+      "athlete": "Ryan Poehling",
+      "date": "2026-12-21T02:32Z",
+      "id": "604463",
+      "status": "Day-To-Day",
+      "team": "Anaheim Ducks"
+    },
+    "604463:Buffalo Sabres": {
+      "athlete": "Jiri Kulich",
+      "date": "2026-12-21T02:41Z",
+      "id": "604463",
+      "status": "Out",
+      "team": "Buffalo Sabres"
+    },
+    "604464:Buffalo Sabres": {
+      "athlete": "Beck Malenstyn",
+      "date": "2026-12-21T02:44Z",
+      "id": "604464",
+      "status": "Day-To-Day",
+      "team": "Buffalo Sabres"
+    },
+    "604465:New York Islanders": {
+      "athlete": "Ilya Sorokin",
+      "date": "2026-12-21T03:21Z",
+      "id": "604465",
+      "status": "Day-To-Day",
+      "team": "New York Islanders"
+    },
+    "604473:Dallas Stars": {
+      "athlete": "Tyler Myers",
+      "date": "2026-12-21T05:17Z",
+      "id": "604473",
+      "status": "Day-To-Day",
+      "team": "Dallas Stars"
+    },
+    "604474:Tampa Bay Lightning": {
+      "athlete": "Andrei Vasilevskiy",
+      "date": "2026-12-21T05:17Z",
+      "id": "604474",
+      "status": "Day-To-Day",
+      "team": "Tampa Bay Lightning"
+    },
+    "604475:Edmonton Oilers": {
+      "athlete": "Shakir Mukhamadullin",
+      "date": "2026-12-21T05:17Z",
+      "id": "604475",
+      "status": "Day-To-Day",
+      "team": "Edmonton Oilers"
+    },
+    "604505:Vegas Golden Knights": {
+      "athlete": "Victor Olofsson",
+      "date": "2026-12-21T14:19Z",
+      "id": "604505",
+      "status": "Day-To-Day",
+      "team": "Vegas Golden Knights"
+    },
+    "604506:Edmonton Oilers": {
+      "athlete": "Tristan Jarry",
+      "date": "2026-12-21T15:09Z",
+      "id": "604506",
+      "status": "Injured Reserve",
+      "team": "Edmonton Oilers"
     }
   }
 }
