@@ -483,13 +483,6 @@
       "status": "Injured Reserve",
       "team": "Boston Bruins"
     },
-    "603996:Edmonton Oilers": {
-      "athlete": "Mattias Janmark",
-      "date": "2026-12-17T20:47Z",
-      "id": "603996",
-      "status": "Injured Reserve",
-      "team": "Edmonton Oilers"
-    },
     "603997:Edmonton Oilers": {
       "athlete": "Trent Frederic",
       "date": "2026-12-17T20:50Z",
@@ -552,13 +545,6 @@
       "id": "604106",
       "status": "Injured Reserve",
       "team": "Los Angeles Kings"
-    },
-    "604131:Pittsburgh Penguins": {
-      "athlete": "Evgeni Malkin",
-      "date": "2026-12-18T23:32Z",
-      "id": "604131",
-      "status": "Out",
-      "team": "Pittsburgh Penguins"
     },
     "604198:Chicago Blackhawks": {
       "athlete": "Bowen Byram",
@@ -623,13 +609,6 @@
       "status": "Out",
       "team": "Chicago Blackhawks"
     },
-    "604392:St. Louis Blues": {
-      "athlete": "Pavel Buchnevich",
-      "date": "2026-12-20T12:51Z",
-      "id": "604392",
-      "status": "Day-To-Day",
-      "team": "St. Louis Blues"
-    },
     "604394:Vancouver Canucks": {
       "athlete": "Elias Pettersson",
       "date": "2026-12-20T12:51Z",
@@ -686,13 +665,6 @@
       "status": "Injured Reserve",
       "team": "Buffalo Sabres"
     },
-    "604447:New York Islanders": {
-      "athlete": "Bo Horvat",
-      "date": "2026-12-20T23:51Z",
-      "id": "604447",
-      "status": "Out",
-      "team": "New York Islanders"
-    },
     "604449:New York Islanders": {
       "athlete": "Mitchell Chaffee",
       "date": "2026-12-21T00:03Z",
@@ -720,13 +692,6 @@
       "id": "604460",
       "status": "Day-To-Day",
       "team": "Winnipeg Jets"
-    },
-    "604461:Detroit Red Wings": {
-      "athlete": "Ben Chiarot",
-      "date": "2026-12-21T02:04Z",
-      "id": "604461",
-      "status": "Day-To-Day",
-      "team": "Detroit Red Wings"
     },
     "604463:Anaheim Ducks": {
       "athlete": "Ryan Poehling",
@@ -784,12 +749,26 @@
       "status": "Day-To-Day",
       "team": "Vegas Golden Knights"
     },
-    "604506:Edmonton Oilers": {
-      "athlete": "Tristan Jarry",
-      "date": "2026-12-21T15:09Z",
-      "id": "604506",
+    "604510:Pittsburgh Penguins": {
+      "athlete": "Evgeni Malkin",
+      "date": "2026-12-21T15:54Z",
+      "id": "604510",
+      "status": "Day-To-Day",
+      "team": "Pittsburgh Penguins"
+    },
+    "604526:New York Islanders": {
+      "athlete": "Bo Horvat",
+      "date": "2026-12-21T16:36Z",
+      "id": "604526",
       "status": "Injured Reserve",
-      "team": "Edmonton Oilers"
+      "team": "New York Islanders"
+    },
+    "604540:Detroit Red Wings": {
+      "athlete": "Ben Chiarot",
+      "date": "2026-12-21T17:08Z",
+      "id": "604540",
+      "status": "Day-To-Day",
+      "team": "Detroit Red Wings"
     }
   }
 }
