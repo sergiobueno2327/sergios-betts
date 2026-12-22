@@ -609,13 +609,6 @@
    "status": "Out",
    "team": "Chicago Blackhawks"
   },
-  "604394:Vancouver Canucks": {
-   "athlete": "Elias Pettersson",
-   "date": "2026-12-20T12:51Z",
-   "id": "604394",
-   "status": "Day-To-Day",
-   "team": "Vancouver Canucks"
-  },
   "604395:Philadelphia Flyers": {
    "athlete": "Owen Tippett",
    "date": "2026-12-20T16:12Z",
@@ -714,13 +707,6 @@
    "status": "Day-To-Day",
    "team": "Buffalo Sabres"
   },
-  "604465:New York Islanders": {
-   "athlete": "Ilya Sorokin",
-   "date": "2026-12-21T03:21Z",
-   "id": "604465",
-   "status": "Day-To-Day",
-   "team": "New York Islanders"
-  },
   "604473:Dallas Stars": {
    "athlete": "Tyler Myers",
    "date": "2026-12-21T05:17Z",
@@ -769,6 +755,20 @@
    "id": "604560",
    "status": "Out",
    "team": "Philadelphia Flyers"
+  },
+  "604566:New York Islanders": {
+   "athlete": "Ilya Sorokin",
+   "date": "2026-12-22T00:04Z",
+   "id": "604566",
+   "status": "Day-To-Day",
+   "team": "New York Islanders"
+  },
+  "604567:Vancouver Canucks": {
+   "athlete": "Elias Pettersson",
+   "date": "2026-12-22T01:42Z",
+   "id": "604567",
+   "status": "Out",
+   "team": "Vancouver Canucks"
   }
  }
 }
