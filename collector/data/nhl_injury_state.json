@@ -259,13 +259,6 @@
    "status": "Injured Reserve",
    "team": "Detroit Red Wings"
   },
-  "602369:Tampa Bay Lightning": {
-   "athlete": "Brandon Hagel",
-   "date": "2026-12-05T16:12Z",
-   "id": "602369",
-   "status": "Injured Reserve",
-   "team": "Tampa Bay Lightning"
-  },
   "602372:Edmonton Oilers": {
    "athlete": "Zach Hyman",
    "date": "2026-12-05T16:23Z",
@@ -455,13 +448,6 @@
    "status": "Injured Reserve",
    "team": "Detroit Red Wings"
   },
-  "603976:Montreal Canadiens": {
-   "athlete": "Chris Kreider",
-   "date": "2026-12-17T17:24Z",
-   "id": "603976",
-   "status": "Injured Reserve",
-   "team": "Montreal Canadiens"
-  },
   "603979:Montreal Canadiens": {
    "athlete": "Kaiden Guhle",
    "date": "2026-12-17T17:46Z",
@@ -566,13 +552,6 @@
    "id": "604203",
    "status": "Injured Reserve",
    "team": "Toronto Maple Leafs"
-  },
-  "604246:Dallas Stars": {
-   "athlete": "Tyler Seguin",
-   "date": "2026-12-19T18:10Z",
-   "id": "604246",
-   "status": "Injured Reserve",
-   "team": "Dallas Stars"
   },
   "604255:New York Islanders": {
    "athlete": "Ryan Pulock",
@@ -679,13 +658,6 @@
    "status": "Day-To-Day",
    "team": "Anaheim Ducks"
   },
-  "604463:Buffalo Sabres": {
-   "athlete": "Jiri Kulich",
-   "date": "2026-12-21T02:41Z",
-   "id": "604463",
-   "status": "Out",
-   "team": "Buffalo Sabres"
-  },
   "604464:Buffalo Sabres": {
    "athlete": "Beck Malenstyn",
    "date": "2026-12-21T02:44Z",
@@ -693,33 +665,12 @@
    "status": "Day-To-Day",
    "team": "Buffalo Sabres"
   },
-  "604473:Dallas Stars": {
-   "athlete": "Tyler Myers",
-   "date": "2026-12-21T05:17Z",
-   "id": "604473",
-   "status": "Day-To-Day",
-   "team": "Dallas Stars"
-  },
-  "604474:Tampa Bay Lightning": {
-   "athlete": "Andrei Vasilevskiy",
-   "date": "2026-12-21T05:17Z",
-   "id": "604474",
-   "status": "Day-To-Day",
-   "team": "Tampa Bay Lightning"
-  },
   "604475:Edmonton Oilers": {
    "athlete": "Shakir Mukhamadullin",
    "date": "2026-12-21T05:17Z",
    "id": "604475",
    "status": "Day-To-Day",
    "team": "Edmonton Oilers"
-  },
-  "604510:Pittsburgh Penguins": {
-   "athlete": "Evgeni Malkin",
-   "date": "2026-12-21T15:54Z",
-   "id": "604510",
-   "status": "Day-To-Day",
-   "team": "Pittsburgh Penguins"
   },
   "604526:New York Islanders": {
    "athlete": "Bo Horvat",
@@ -734,13 +685,6 @@
    "id": "604540",
    "status": "Day-To-Day",
    "team": "Detroit Red Wings"
-  },
-  "604566:New York Islanders": {
-   "athlete": "Ilya Sorokin",
-   "date": "2026-12-22T00:04Z",
-   "id": "604566",
-   "status": "Day-To-Day",
-   "team": "New York Islanders"
   },
   "604587:Vancouver Canucks": {
    "athlete": "Elias Pettersson",
@@ -769,6 +713,55 @@
    "id": "604590",
    "status": "Day-To-Day",
    "team": "Philadelphia Flyers"
+  },
+  "604616:New York Islanders": {
+   "athlete": "Ilya Sorokin",
+   "date": "2026-12-22T16:03Z",
+   "id": "604616",
+   "status": "Out",
+   "team": "New York Islanders"
+  },
+  "604618:Pittsburgh Penguins": {
+   "athlete": "Evgeni Malkin",
+   "date": "2026-12-22T17:07Z",
+   "id": "604618",
+   "status": "Out",
+   "team": "Pittsburgh Penguins"
+  },
+  "604619:Pittsburgh Penguins": {
+   "athlete": "Samuel Girard",
+   "date": "2026-12-22T17:11Z",
+   "id": "604619",
+   "status": "Out",
+   "team": "Pittsburgh Penguins"
+  },
+  "604621:Buffalo Sabres": {
+   "athlete": "Ukko-Pekka Luukkonen",
+   "date": "2026-12-22T17:21Z",
+   "id": "604621",
+   "status": "Out",
+   "team": "Buffalo Sabres"
+  },
+  "604623:Buffalo Sabres": {
+   "athlete": "Jiri Kulich",
+   "date": "2026-12-22T17:26Z",
+   "id": "604623",
+   "status": "Out",
+   "team": "Buffalo Sabres"
+  },
+  "604625:Tampa Bay Lightning": {
+   "athlete": "Brandon Hagel",
+   "date": "2026-12-22T17:32Z",
+   "id": "604625",
+   "status": "Injured Reserve",
+   "team": "Tampa Bay Lightning"
+  },
+  "604626:Dallas Stars": {
+   "athlete": "Tyler Seguin",
+   "date": "2026-12-22T17:35Z",
+   "id": "604626",
+   "status": "Injured Reserve",
+   "team": "Dallas Stars"
   }
  }
 }
