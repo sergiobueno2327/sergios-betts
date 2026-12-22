@@ -609,20 +609,6 @@
    "status": "Out",
    "team": "Chicago Blackhawks"
   },
-  "604395:Philadelphia Flyers": {
-   "athlete": "Owen Tippett",
-   "date": "2026-12-20T16:12Z",
-   "id": "604395",
-   "status": "Out",
-   "team": "Philadelphia Flyers"
-  },
-  "604396:Utah Mammoth": {
-   "athlete": "Logan Cooley",
-   "date": "2026-12-20T12:51Z",
-   "id": "604396",
-   "status": "Day-To-Day",
-   "team": "Utah Mammoth"
-  },
   "604397:Calgary Flames": {
    "athlete": "Zayne Parekh",
    "date": "2026-12-20T12:51Z",
@@ -749,13 +735,6 @@
    "status": "Day-To-Day",
    "team": "Detroit Red Wings"
   },
-  "604560:Philadelphia Flyers": {
-   "athlete": "Matvei Michkov",
-   "date": "2026-12-21T21:50Z",
-   "id": "604560",
-   "status": "Out",
-   "team": "Philadelphia Flyers"
-  },
   "604566:New York Islanders": {
    "athlete": "Ilya Sorokin",
    "date": "2026-12-22T00:04Z",
@@ -763,12 +742,33 @@
    "status": "Day-To-Day",
    "team": "New York Islanders"
   },
-  "604567:Vancouver Canucks": {
+  "604587:Vancouver Canucks": {
    "athlete": "Elias Pettersson",
-   "date": "2026-12-22T01:42Z",
-   "id": "604567",
+   "date": "2026-12-22T05:11Z",
+   "id": "604587",
    "status": "Out",
    "team": "Vancouver Canucks"
+  },
+  "604588:Philadelphia Flyers": {
+   "athlete": "Owen Tippett",
+   "date": "2026-12-22T13:31Z",
+   "id": "604588",
+   "status": "Day-To-Day",
+   "team": "Philadelphia Flyers"
+  },
+  "604589:Vegas Golden Knights": {
+   "athlete": "Victor Olofsson",
+   "date": "2026-12-22T13:31Z",
+   "id": "604589",
+   "status": "Day-To-Day",
+   "team": "Vegas Golden Knights"
+  },
+  "604590:Philadelphia Flyers": {
+   "athlete": "Matvei Michkov",
+   "date": "2026-12-22T13:31Z",
+   "id": "604590",
+   "status": "Day-To-Day",
+   "team": "Philadelphia Flyers"
   }
  }
 }
